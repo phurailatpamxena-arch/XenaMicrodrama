@@ -1,0 +1,35 @@
+{
+  "_comment": "Tune these after running: python run_daily.py --dump  (see README, 'Calibrating to your phone')",
+
+  "app_package": "",
+  "app_package_hints": ["kukutv", "kuku.tv", "kuku_tv", "kuku", "aravali"],
+  "app_start_wait_seconds": 8,
+
+  "tabs_to_visit": [""],
+  "max_vertical_scrolls": 60,
+  "stop_after_scrolls_without_new": 5,
+  "max_rails_per_screen": 6,
+  "max_horizontal_swipes": 8,
+
+  "open_details": true,
+  "max_details_per_run": 400,
+  "detail_wait_seconds": 2.5,
+
+  "nav_stopwords": [
+    "home", "search", "explore", "discover", "for you", "my list", "library", "profile", "account",
+    "settings", "see all", "view all", "more", "watch now", "play", "subscribe", "premium", "vip",
+    "download app", "log in", "login", "sign in", "rewards", "shorts", "continue watching", "my shows",
+    "trending", "new", "hot", "top 10", "coins", "store", "notifications", "share", "back"
+  ],
+
+  "region_map": {
+    "North": ["Hindi", "Bhojpuri", "Gujarati", "Marathi", "Punjabi", "Haryanvi", "Rajasthani"],
+    "South": ["Tamil", "Telugu", "Kannada", "Malayalam"],
+    "East": ["Bengali", "Odia", "Assamese"]
+  },
+
+  "non_indian_languages": [
+    "English", "Spanish", "Portuguese", "Korean", "Chinese", "Japanese", "Indonesian", "Thai",
+    "Vietnamese", "Arabic", "French", "German", "Turkish", "Russian", "Filipino"
+  ]
+}

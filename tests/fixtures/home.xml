@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes' ?>
+<hierarchy rotation="0">
+  <node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="com.example.kukutv" content-desc="" clickable="false" scrollable="false" bounds="[0,0][1080,2400]">
+    <node index="0" text="" resource-id="feed" class="androidx.recyclerview.widget.RecyclerView" package="com.example.kukutv" content-desc="" clickable="false" scrollable="true" bounds="[0,150][1080,2200]">
+      <node index="0" text="Trending in Hindi" resource-id="rail_title" class="android.widget.TextView" content-desc="" clickable="false" scrollable="false" bounds="[40,160][700,230]" />
+      <node index="1" text="" resource-id="rail" class="androidx.recyclerview.widget.RecyclerView" content-desc="" clickable="false" scrollable="true" bounds="[0,240][1080,760]">
+        <node index="0" text="" resource-id="card" class="android.view.ViewGroup" content-desc="" clickable="true" scrollable="false" bounds="[40,240][360,760]">
+          <node index="0" text="" class="android.widget.ImageView" content-desc="" clickable="false" scrollable="false" bounds="[40,240][360,690]" />
+          <node index="1" text="New" class="android.widget.TextView" content-desc="" clickable="false" scrollable="false" bounds="[50,250][120,290]" />
+          <node index="2" text="Love ki Century" class="android.widget.TextView" content-desc="" clickable="false" scrollable="false" bounds="[40,690][360,730]" />
+          <node index="3" text="60 Episodes" class="android.widget.TextView" content-desc="" clickable="false" scrollable="false" bounds="[40,730][360,760]" />
+        </node>
+        <node index="1" text="" resource-id="card" class="android.view.ViewGroup" content-desc="" clickable="true" scrollable="false" bounds="[380,240][700,760]">
+          <node index="0" text="AI" class="android.widget.TextView" content-desc="" clickable="false" scrollable="false" bounds="[390,250][440,290]" />
+          <node index="1" text="Daayan Dulha Le Jayegi" class="android.widget.TextView" content-desc="" clickable="false" scrollable="false" bounds="[380,690][700,730]" />
+          <node index="2" text="12.5M" class="android.widget.TextView" content-desc="" clickable="false" scrollable="false" bounds="[380,730][700,760]" />
+        </node>
+        <node index="2" text="" resource-id="card" class="android.view.ViewGroup" content-desc="I Married a Broken Soldier, He Was a Duke" clickable="true" scrollable="false" bounds="[720,240][1040,760]" />
+      </node>
+      <node index="2" text="Tamil Dramas" resource-id="rail_title" class="android.widget.TextView" content-desc="" clickable="false" scrollable="false" bounds="[40,800][700,870]" />
+      <node index="3" text="" resource-id="rail" class="androidx.recyclerview.widget.RecyclerView" content-desc="" clickable="false" scrollable="true" bounds="[0,880][1080,1400]">
+        <node index="0" text="" class="android.view.ViewGroup" content-desc="" clickable="true" scrollable="false" bounds="[40,880][360,1400]">
+          <node index="0" text="காதல் கல்யாணம்" class="android.widget.TextView" content-desc="" clickable="false" scrollable="false" bounds="[40,1330][360,1370]" />
+        </node>
+        <node index="1" text="" class="android.view.ViewGroup" content-desc="" clickable="true" scrollable="false" bounds="[380,880][700,1400]">
+          <node index="0" text="Mechanic Annayya" class="android.widget.TextView" content-desc="" clickable="false" scrollable="false" bounds="[380,1330][700,1370]" />
+        </node>
+        <node index="2" text="" class="android.view.ViewGroup" content-desc="" clickable="true" scrollable="false" bounds="[720,880][1040,1400]">
+          <node index="0" text="El Repartidor Multimillonario" class="android.widget.TextView" content-desc="" clickable="false" scrollable="false" bounds="[720,1330][1040,1370]" />
+          <node index="1" text="Dubbed" class="android.widget.TextView" content-desc="" clickable="false" scrollable="false" bounds="[720,1370][1040,1400]" />
+        </node>
+      </node>
+    </node>
+    <node index="1" text="" class="android.widget.LinearLayout" content-desc="" clickable="false" scrollable="false" bounds="[0,2200][1080,2400]">
+      <node index="0" text="Home" class="android.widget.TextView" content-desc="" clickable="true" scrollable="false" bounds="[0,2200][270,2400]" />
+      <node index="1" text="Search" class="android.widget.TextView" content-desc="" clickable="true" scrollable="false" bounds="[270,2200][540,2400]" />
+      <node index="2" text="My List" class="android.widget.TextView" content-desc="" clickable="true" scrollable="false" bounds="[540,2200][810,2400]" />
+      <node index="3" text="Profile" class="android.widget.TextView" content-desc="" clickable="true" scrollable="false" bounds="[810,2200][1080,2400]" />
+    </node>
+  </node>
+</hierarchy>

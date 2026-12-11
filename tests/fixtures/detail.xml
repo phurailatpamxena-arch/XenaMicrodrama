@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes' ?>
+<hierarchy rotation="0">
+  <node index="0" text="" class="android.widget.FrameLayout" content-desc="" clickable="false" scrollable="false" bounds="[0,0][1080,2400]">
+    <node index="0" text="Daayan Dulha Le Jayegi" class="android.widget.TextView" content-desc="" clickable="false" scrollable="false" bounds="[40,1200][1040,1280]" />
+    <node index="1" text="Hindi" class="android.widget.TextView" content-desc="" clickable="false" scrollable="false" bounds="[40,1290][200,1330]" />
+    <node index="2" text="Horror" class="android.widget.TextView" content-desc="" clickable="false" scrollable="false" bounds="[210,1290][380,1330]" />
+    <node index="3" text="Romance" class="android.widget.TextView" content-desc="" clickable="false" scrollable="false" bounds="[390,1290][560,1330]" />
+    <node index="4" text="AI Generated" class="android.widget.TextView" content-desc="" clickable="false" scrollable="false" bounds="[570,1290][800,1330]" />
+    <node index="5" text="EP 1 / 72" class="android.widget.TextView" content-desc="" clickable="false" scrollable="false" bounds="[40,1340][300,1380]" />
+    <node index="6" text="A cursed groom, a village bride and a daayan who will stop at nothing to take him away on the wedding night." class="android.widget.TextView" content-desc="" clickable="false" scrollable="false" bounds="[40,1390][1040,1520]" />
+    <node index="7" text="Released 12 Nov 2026" class="android.widget.TextView" content-desc="" clickable="false" scrollable="false" bounds="[40,1530][600,1570]" />
+  </node>
+</hierarchy>
