@@ -11,7 +11,7 @@ from openpyxl.utils import get_column_letter
 from . import now_ist
 from .config import ROOT
 from .report import BODY_FONT, TITLE_FONT, _autowidth, _write_table
-from .site_daily import DAILY, HISTORY, SHOWS, SHOW_FIELDS, live_fetched
+from .site_daily import DAILY, HISTORY, SHOWS, SHOW_FIELDS, live_fetched, normalise
 from .store import read_csv, write_csv
 
 OUT = ROOT / "output"
@@ -42,6 +42,7 @@ def _iso_week(d):
 
 def build() -> str:
     shows = read_csv(SHOWS)
+    normalise({s['slug']: s for s in shows})
     history = read_csv(HISTORY)
     daily = read_csv(DAILY)
     live = live_fetched(shows)
@@ -54,8 +55,10 @@ def build() -> str:
     ws.sheet_view.showGridLines = False
     ws["A1"] = "KUKU TV (kukutv.app) content tracker"
     ws["A1"].font = Font(bold=True, size=14, name="Arial", color="1F3864")
-    ws["A2"] = (f"Generated {now_ist()} IST | Shows on site: {len(on_site)} | Analysed: {len(live)}"
-                + (f" ({len(on_site) - len(live)} still queued)" if len(on_site) > len(live) else ""))
+    not_found = sum(1 for s in on_site if s.get("page_status") == "not_found")
+    queued = sum(1 for s in on_site if not s.get("last_fetched"))
+    ws["A2"] = (f"Generated {now_ist()} IST | In sitemap: {len(on_site)} | Live shows analysed: {len(live)} | "
+                f"Listed but 'Show Not Found': {not_found}" + (f" | Still queued: {queued}" if queued else ""))
     ws["A2"].font = BODY_FONT
     ws["A3"] = ("AI = the site's 'This content is AI-generated' warning. Indian/Non-Indian = KUKU's indianContext score "
                 "(>=60 Indian, <=40 Non-Indian, else Mixed). Region by language: North = Hindi, Bhojpuri, Gujarati, "

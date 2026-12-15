@@ -134,6 +134,8 @@ def _lang(code: str) -> str:
 
 
 def parse_show_page(page: str, slug: str) -> dict:
+    if re.search(r"<title>\s*Show Not Found", page, re.I):
+        return {"page_status": "not_found", "parsed_from": "none"}
     ld = _tvseries(page)
     show = _show_object(_flight_text(page), slug) or {}
     meta = show.get("metaData") or {}
@@ -176,11 +178,17 @@ def parse_show_page(page: str, slug: str) -> dict:
         "updated_at": (show.get("updatedAt") or "")[:10],
         "synopsis": (show.get("descriptionSecondary") or ld.get("description") or "")[:300],
         "parsed_from": "page_data" if show else ("json_ld" if ld else "none"),
+        "page_status": "ok" if (show or ld) else "unparsed",
     }
 
 
 def fetch_show(entry: dict) -> dict:
-    page = _get(entry["url"])
+    try:
+        page = _get(entry["url"])
+    except urllib.error.HTTPError as e:
+        if e.code != 404:
+            raise
+        page = "<title>Show Not Found</title>"
     rec = parse_show_page(page, entry["slug"])
     rec.update({"slug": entry["slug"], "url": entry["url"], "sitemap_lastmod": entry.get("sitemap_lastmod", "")})
     return rec

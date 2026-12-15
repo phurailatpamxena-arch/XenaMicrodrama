@@ -1,15 +1,16 @@
-name: Daily kukutv.app scrape
+name: Master daily microdrama scrape
 
-# Every day: read kukutv.app's sitemaps, fetch new / updated / stale show pages (capped, ~1.2 s apart),
-# update data/site/*.csv and rebuild output/kukutv_report.xlsx, then commit them to this repo.
+# One job for every platform, daily at 9 PM IST:
+#   QuickTV catalogue -> KukuTV popular strip -> KukuTV catalogue (incremental, capped) -> reports
+# Results are committed to data/ and output/ in this repo.
 
 on:
   schedule:
-    - cron: "0 22 * * *"   # 03:30 IST every day
+    - cron: "30 15 * * *"   # 15:30 UTC = 21:00 IST
   workflow_dispatch:
     inputs:
-      max_pages:
-        description: "Max show pages to fetch this run"
+      kuku_max_pages:
+        description: "Max kukutv.app show pages this run"
         default: "2500"
 
 permissions:
@@ -33,19 +34,19 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Crawl kukutv.app and build report
-        run: python run_site_daily.py --max-pages "${{ github.event.inputs.max_pages || '2500' }}" --max-minutes 240
+      - name: Scrape all platforms and build reports
+        run: python master_scrape.py --kuku-max-pages "${{ github.event.inputs.kuku_max_pages || '2500' }}" --kuku-max-minutes 230
 
       - name: Commit results
         if: always()
         run: |
           git config user.name "kuku-tracker-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/site output
+          git add data output
           if git diff --cached --quiet; then
             echo "No changes"
           else
-            git commit -m "data: kukutv.app daily scrape $(TZ=Asia/Kolkata date +%F)"
+            git commit -m "data: master microdrama scrape $(TZ=Asia/Kolkata date +%F)"
             git pull --rebase -X theirs origin main
             git push
           fi

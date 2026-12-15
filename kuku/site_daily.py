@@ -30,7 +30,7 @@ SHOW_FIELDS = [
     "is_premium", "monetization", "content_rating", "indian_context", "ip_source", "vo_type", "country_of_origin",
     "language_label", "alternate_languages", "labels", "published_on", "created_on", "updated_at", "synopsis",
     "url", "kuku_id", "first_seen", "last_seen", "last_fetched", "sitemap_lastmod", "lastmod_at_fetch",
-    "on_site", "removed_on",
+    "on_site", "removed_on", "page_status",
 ]
 HISTORY_FIELDS = ["date", "slug", "title", "episodes", "views"]
 DAILY_FIELDS = ["date", "dimension", "category", "shows"]
@@ -63,6 +63,7 @@ def run(region_map, max_pages=2500, max_minutes=240, delay=1.2, refresh_days=7, 
         raise RuntimeError(f"Only {len(entries)} shows in sitemaps; site layout may have changed. Aborting so data isn't marked removed.")
 
     master = {r["slug"]: r for r in read_csv(SHOWS)}
+    normalise(master)
     in_sitemap = {e["slug"] for e in entries}
 
     # sitemap bookkeeping for every show
@@ -107,6 +108,13 @@ def run(region_map, max_pages=2500, max_minutes=240, delay=1.2, refresh_days=7, 
             time.sleep(delay * 3)
             continue
         m = master[e["slug"]]
+        if rec.get("page_status") != "ok":
+            # listed in the sitemap but the page says 'Show Not Found' (or has no show data): not live
+            m["page_status"] = rec.get("page_status", "unparsed")
+            m["last_fetched"], m["lastmod_at_fetch"] = today, e["sitemap_lastmod"]
+            fetched += 1
+            time.sleep(delay)
+            continue
         for k in SHOW_FIELDS:
             if k in rec and k not in ("slug", "url"):
                 m[k] = rec[k]
@@ -127,6 +135,7 @@ def run(region_map, max_pages=2500, max_minutes=240, delay=1.2, refresh_days=7, 
     stats = {"date": today, "in_sitemap": len(entries), "fetched": fetched, "failed": failed,
              "new_shows": sum(1 for m in master.values() if m.get("first_seen") == today),
              "removed": removed_today,
+             "not_found_pages": sum(1 for m in master.values() if m.get("page_status") == "not_found"),
              "never_fetched_left": sum(1 for m in master.values() if m.get("on_site") == "yes" and not m.get("last_fetched"))}
     log(f"Done: {stats}")
     return stats
@@ -140,7 +149,18 @@ def _save(master, history):
 
 
 def live_fetched(rows):
-    return [r for r in rows if r.get("on_site") == "yes" and r.get("last_fetched")]
+    """Shows on the site whose page was fetched and parsed (excludes sitemap entries that say 'Show Not Found')."""
+    return [r for r in rows if r.get("on_site") == "yes" and r.get("last_fetched") and r.get("title")
+            and r.get("page_status", "ok") in ("ok", "")]
+
+
+def normalise(master: dict):
+    """Rows fetched before page_status existed: an empty title after a fetch means the page had no show."""
+    for m in master.values():
+        if m.get("last_fetched") and not m.get("title") and not m.get("page_status"):
+            m["page_status"] = "not_found"
+        elif m.get("title") and not m.get("page_status"):
+            m["page_status"] = "ok"
 
 
 def _append_daily_splits(master, today):

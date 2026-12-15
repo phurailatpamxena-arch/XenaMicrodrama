@@ -1,8 +1,31 @@
 # KUKU TV content tracker
 
+## Master daily scrape: all platforms, 9 PM IST (GitHub Actions)
+
+`.github/workflows/master-daily-scrape.yml` runs `master_scrape.py` every day at 21:00 IST and commits the results to this repo:
+
+| Platform | Source | Per run |
+|---|---|---|
+| **QuickTV** | `quicktvdramas.in/api/catalogue`, the full catalogue in one request | all ~550 series |
+| **KukuTV** | the kukufm.com "Popular on Kuku TV" strip, plus kukutv.app sitemaps and show pages | new/updated/stale shows, capped at 2,500 pages |
+| **Story TV** | no public web catalogue (storytv.asia is a landing page), so it needs the phone scraper | picked up from `data/storytv/shows.csv` if present |
+
+**Main output:** `output/microdrama_master_report.xlsx`. It has these sheets:
+- **Comparison:** each split, with platforms side by side.
+- **Upload Frequency:** shows published per month, and new shows detected per day.
+- **Daily Trend:** each platform's split shares over time.
+- **All Shows:** every show from every platform.
+
+Each platform also has its own data under `data/<platform>/`, and KukuTV has a detailed report at `output/kukutv_report.xlsx`.
+
+To run it by hand: Actions tab → *Master daily microdrama scrape* → *Run workflow*. Or locally: `python master_scrape.py`.
+
+KukuTV note: about 20–30% of the URLs in kukutv.app's sitemaps open a "Show Not Found" page. Those are counted separately and left out of the splits.
+
+
 ## Daily kukutv.app scrape (runs in GitHub, no phone needed)
 
-`.github/workflows/daily-kukutv-site.yml` runs every day at 03:30 IST in GitHub Actions:
+This is the KukuTV step of the master job:
 
 1. It reads kukutv.app's sitemaps (all ~4,900 shows, with last-updated dates).
 2. It fetches show pages 1.2 s apart, up to 2,500 pages or 4 hours per run. Order: shows never fetched, then shows the site has updated, then shows not refreshed for 7+ days. The first full pass therefore takes about 2 days; after that, mostly new or updated shows are fetched.
