@@ -1,5 +1,26 @@
 # KUKU TV content tracker
 
+## Daily kukutv.app scrape (runs in GitHub, no phone needed)
+
+`.github/workflows/daily-kukutv-site.yml` runs every day at 03:30 IST in GitHub Actions:
+
+1. It reads kukutv.app's sitemaps (all ~4,900 shows, with last-updated dates).
+2. It fetches show pages 1.2 s apart, up to 2,500 pages or 4 hours per run. Order: shows never fetched, then shows the site has updated, then shows not refreshed for 7+ days. The first full pass therefore takes about 2 days; after that, mostly new or updated shows are fetched.
+3. It reads each show's own page data: language, genre, tropes, the "This content is AI-generated" warning, KUKU's `indianContext` score, original vs acquired, publish date, episode and view counts. Cast, crew and creator names are not collected.
+4. It commits these files:
+   - `data/site/shows.csv`: one row per show, with first-seen and removed dates.
+   - `data/site/episode_history.csv`: a row each time a show's episode count changes.
+   - `data/site/daily_splits.csv`: the split counts for each day.
+   - `output/kukutv_report.xlsx`: Summary splits with charts, Upload Frequency, Daily Trend and all Shows.
+
+To run it by hand, open the repo's *Actions* tab → *Daily kukutv.app scrape* → *Run workflow*.
+To run it locally: `python run_site_daily.py --max-pages 20`. For a one-off sample file: `python scrape_site.py --limit 50`.
+
+Note: kukutv.app's robots.txt asks generic crawlers not to fetch show pages (only the sitemaps are allowed),
+so the crawl is deliberately slow and capped.
+
+## Phone app scrape (optional, laptop)
+
 Scrapes the **KUKU TV Android app** every day from your laptop: it reads the app's screens over USB/Wi-Fi with
 ADB, classifies every title, and pushes an Excel report and CSVs to this GitHub repo.
 
