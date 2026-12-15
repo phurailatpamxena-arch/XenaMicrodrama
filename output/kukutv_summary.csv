@@ -1,0 +1,76 @@
+﻿dimension,category,shows,share
+AI-generated vs Non-AI,Non-AI,3213,0.8972
+AI-generated vs Non-AI,AI-generated,368,0.1028
+Region: North vs South content supply,North,1609,0.4493
+Region: North vs South content supply,South,1526,0.4261
+Region: North vs South content supply,Other / International,259,0.0723
+Region: North vs South content supply,East,187,0.0522
+Indian vs Non-Indian,Indian,2567,0.7168
+Indian vs Non-Indian,Non-Indian,472,0.1318
+Indian vs Non-Indian,Unclear,333,0.093
+Indian vs Non-Indian,Mixed / adapted,209,0.0584
+Original vs Acquired,Original,2186,0.6104
+Original vs Acquired,Acquired (licensed),1119,0.3125
+Original vs Acquired,Unknown,276,0.0771
+By genre,Family Drama,813,0.227
+By genre,Billionaire,483,0.1349
+By genre,Revenge,473,0.1321
+By genre,Romance,242,0.0676
+By genre,Thriller,236,0.0659
+By genre,Crime,206,0.0575
+By genre,Drama,176,0.0491
+By genre,Supernatural,167,0.0466
+By genre,Politics,149,0.0416
+By genre,Fantasy,147,0.041
+By genre,Mystery,96,0.0268
+By genre,Forbidden Love,77,0.0215
+By genre,Hidden Talent,62,0.0173
+By genre,Rebirth,59,0.0165
+By genre,Mythology,52,0.0145
+By genre,Sci-Fi,44,0.0123
+By genre,Sports,33,0.0092
+By genre,Action,20,0.0056
+By genre,Period drama,12,0.0034
+By genre,Horror,9,0.0025
+By genre,Love,6,0.0017
+By genre,Entertainment,6,0.0017
+By genre,Reality,3,0.0008
+By genre,Paranormal,3,0.0008
+By genre,Adventure,3,0.0008
+By genre,Spirituality,1,0.0003
+By genre,Docu-drama,1,0.0003
+By genre,Historical,1,0.0003
+By genre,Comedy,1,0.0003
+By language,Hindi,1451,0.4052
+By language,Telugu,408,0.1139
+By language,Tamil,400,0.1117
+By language,Malayalam,377,0.1053
+By language,Kannada,341,0.0952
+By language,Bengali,187,0.0522
+By language,English,102,0.0285
+By language,Spanish,65,0.0182
+By language,Gujarati,39,0.0109
+By language,Punjabi,31,0.0087
+By language,Bhojpuri,30,0.0084
+By language,Rajasthani,25,0.007
+By language,Thai,25,0.007
+By language,Arabic,22,0.0061
+By language,Marathi,22,0.0061
+By language,German,12,0.0034
+By language,Haryanvi,11,0.0031
+By language,French,10,0.0028
+By language,Bahasa-Indonesia,10,0.0028
+By language,Japanese,8,0.0022
+By language,Korean,4,0.0011
+By language,Oriya,1,0.0003
+By content type,Series,2856,0.7975
+By content type,Story,609,0.1701
+By content type,Unknown,115,0.0321
+By content type,Movie,1,0.0003
+By release status,Completed,3055,0.8531
+By release status,Ongoing,245,0.0684
+By release status,Unknown,234,0.0653
+By release status,Coming Soon,35,0.0098
+By release status,Daily,12,0.0034
+North vs South only,North,1609,0.5132
+North vs South only,South,1526,0.4868

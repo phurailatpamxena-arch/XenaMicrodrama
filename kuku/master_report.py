@@ -19,16 +19,20 @@ UNIFIED = ["platform", "show_id", "title", "language", "region", "origin", "ai_g
            "published", "first_seen", "on_site", "url"]
 
 
+from .site_daily import live_fetched, normalise
+
+
 def load_platforms() -> dict[str, list[dict]]:
     out = {}
     kuku = read_csv(DATA / "site" / "shows.csv")
+    normalise({r["slug"]: r for r in kuku})
     if kuku:
         out["KukuTV"] = [{
             "platform": "KukuTV", "show_id": r["slug"], "title": r["title"], "language": r["language"],
             "region": r["region"], "origin": r["origin"], "ai_generated": r["ai_generated"], "genre": r["genre"],
             "episodes": r["episodes"], "published": r["published_on"], "first_seen": r["first_seen"],
             "on_site": r["on_site"], "url": r["url"],
-        } for r in kuku if r.get("on_site") == "yes" and r.get("last_fetched")]
+        } for r in live_fetched(kuku)]
     qt = read_csv(DATA / "quicktv" / "shows.csv")
     if qt:
         out["QuickTV"] = [{

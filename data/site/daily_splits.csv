@@ -1,0 +1,78 @@
+﻿date,dimension,category,shows
+2026-12-15,total,live shows analysed,4867
+2026-12-15,ai_generated,Non-AI,4499
+2026-12-15,ai_generated,AI-generated,368
+2026-12-15,region,North,1609
+2026-12-15,region,South,1526
+2026-12-15,region,Unknown,1286
+2026-12-15,region,Other / International,259
+2026-12-15,region,East,187
+2026-12-15,origin,Indian,2567
+2026-12-15,origin,Unclear,1619
+2026-12-15,origin,Non-Indian,472
+2026-12-15,origin,Mixed / adapted,209
+2026-12-15,ip_type,Original,2186
+2026-12-15,ip_type,Unknown,1562
+2026-12-15,ip_type,Acquired (licensed),1119
+2026-12-15,genre,Unknown,1286
+2026-12-15,genre,Family Drama,813
+2026-12-15,genre,Billionaire,483
+2026-12-15,genre,Revenge,473
+2026-12-15,genre,Romance,242
+2026-12-15,genre,Thriller,236
+2026-12-15,genre,Crime,206
+2026-12-15,genre,Drama,176
+2026-12-15,genre,Supernatural,167
+2026-12-15,genre,Politics,149
+2026-12-15,genre,Fantasy,147
+2026-12-15,genre,Mystery,96
+2026-12-15,genre,Forbidden Love,77
+2026-12-15,genre,Hidden Talent,62
+2026-12-15,genre,Rebirth,59
+2026-12-15,genre,Mythology,52
+2026-12-15,genre,Sci-Fi,44
+2026-12-15,genre,Sports,33
+2026-12-15,genre,Action,20
+2026-12-15,genre,Period drama,12
+2026-12-15,genre,Horror,9
+2026-12-15,genre,Entertainment,6
+2026-12-15,genre,Love,6
+2026-12-15,genre,Paranormal,3
+2026-12-15,genre,Adventure,3
+2026-12-15,genre,Reality,3
+2026-12-15,genre,Docu-drama,1
+2026-12-15,genre,Spirituality,1
+2026-12-15,genre,Comedy,1
+2026-12-15,genre,Historical,1
+2026-12-15,language,Hindi,1451
+2026-12-15,language,Unknown,1286
+2026-12-15,language,Telugu,408
+2026-12-15,language,Tamil,400
+2026-12-15,language,Malayalam,377
+2026-12-15,language,Kannada,341
+2026-12-15,language,Bengali,187
+2026-12-15,language,English,102
+2026-12-15,language,Spanish,65
+2026-12-15,language,Gujarati,39
+2026-12-15,language,Punjabi,31
+2026-12-15,language,Bhojpuri,30
+2026-12-15,language,Thai,25
+2026-12-15,language,Rajasthani,25
+2026-12-15,language,Marathi,22
+2026-12-15,language,Arabic,22
+2026-12-15,language,German,12
+2026-12-15,language,Haryanvi,11
+2026-12-15,language,Bahasa-Indonesia,10
+2026-12-15,language,French,10
+2026-12-15,language,Japanese,8
+2026-12-15,language,Korean,4
+2026-12-15,language,Oriya,1
+2026-12-15,content_type,Series,2856
+2026-12-15,content_type,Unknown,1401
+2026-12-15,content_type,Story,609
+2026-12-15,content_type,Movie,1
+2026-12-15,completion,Completed,3055
+2026-12-15,completion,Unknown,1520
+2026-12-15,completion,Ongoing,245
+2026-12-15,completion,Coming Soon,35
+2026-12-15,completion,Daily,12
