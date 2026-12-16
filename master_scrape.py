@@ -26,7 +26,7 @@ def main() -> int:
     ap.add_argument("--only", choices=["quicktv", "kukutv", "report"], help="run a single step")
     ap.add_argument("--kuku-max-pages", type=int, default=2500)
     ap.add_argument("--kuku-max-minutes", type=float, default=230)
-    ap.add_argument("--kuku-delay", type=float, default=1.2)
+    ap.add_argument("--kuku-delay", type=float, default=2.0)
     args = ap.parse_args()
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     region_map = load_config()["region_map"]

@@ -30,14 +30,28 @@ LANG_NAMES = {
 }
 
 
-def _get(url: str, timeout=60, retries=3) -> str:
+class RateLimited(Exception):
+    """kukutv.app answered 'Too Many Requests' (it redirects to /error?code=429 instead of sending a 429)."""
+
+
+def _is_rate_limited(final_url: str, page: str = "") -> bool:
+    u = final_url or ""
+    return "code=429" in u or "TOO_MANY_REQUESTS" in u or ("/error" in u and "Too+Many" in u)
+
+
+def _get(url: str, timeout=60, retries=3, check_rate_limit=False) -> str:
     last = None
     for attempt in range(retries):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "en-IN,en;q=0.9"})
             with urllib.request.urlopen(req, timeout=timeout) as r:
-                return r.read().decode("utf-8", "replace")
+                page = r.read().decode("utf-8", "replace")
+                if check_rate_limit and _is_rate_limited(r.geturl(), page):
+                    raise RateLimited(url)
+                return page
         except urllib.error.HTTPError as e:
+            if e.code == 429 and check_rate_limit:
+                raise RateLimited(url)
             if e.code == 404:
                 raise
             last = e
@@ -184,7 +198,7 @@ def parse_show_page(page: str, slug: str) -> dict:
 
 def fetch_show(entry: dict) -> dict:
     try:
-        page = _get(entry["url"])
+        page = _get(entry["url"], check_rate_limit=True)
     except urllib.error.HTTPError as e:
         if e.code != 404:
             raise

@@ -16,7 +16,7 @@ from collections import Counter
 
 from . import today_ist
 from .config import ROOT
-from .site_source import classify, fetch_show, list_shows
+from .site_source import RateLimited, classify, fetch_show, list_shows
 from .store import read_csv, write_csv
 
 SITE = ROOT / "data" / "site"
@@ -38,13 +38,15 @@ SPLIT_DIMENSIONS = ["ai_generated", "region", "origin", "ip_type", "genre", "lan
 
 
 def _build_queue(entries, master, today, refresh_days):
-    new, changed, stale = [], [], []
+    new, recheck, changed, stale = [], [], [], []
     from datetime import date
     t = date.fromisoformat(today)
     for e in entries:
         m = master.get(e["slug"])
         if m is None or not m.get("last_fetched"):
             new.append(e)
+        elif m.get("page_status") in ("not_found", "unparsed"):
+            recheck.append(e)  # may have been a rate-limit page, not a dead show
         elif e["sitemap_lastmod"] and e["sitemap_lastmod"] != m.get("lastmod_at_fetch"):
             changed.append(e)
         else:
@@ -52,10 +54,10 @@ def _build_queue(entries, master, today, refresh_days):
             if age >= refresh_days:
                 stale.append((age, e))
     stale.sort(key=lambda x: -x[0])
-    return new, changed, [e for _, e in stale]
+    return new, recheck, changed, [e for _, e in stale]
 
 
-def run(region_map, max_pages=2500, max_minutes=240, delay=1.2, refresh_days=7, log=print) -> dict:
+def run(region_map, max_pages=2500, max_minutes=240, delay=2.0, refresh_days=7, log=print) -> dict:
     today = today_ist()
     entries = list_shows()
     log(f"Sitemaps list {len(entries)} shows")
@@ -79,9 +81,10 @@ def run(region_map, max_pages=2500, max_minutes=240, delay=1.2, refresh_days=7, 
             m["on_site"], m["removed_on"] = "no", today
             removed_today += 1
 
-    new, changed, stale = _build_queue(entries, master, today, refresh_days)
-    queue = (new + changed + stale)[:max_pages]
-    log(f"Queue: {len(new)} never fetched, {len(changed)} updated, {len(stale)} due for refresh -> fetching {len(queue)}")
+    new, recheck, changed, stale = _build_queue(entries, master, today, refresh_days)
+    queue = (new + recheck + changed + stale)[:max_pages]
+    log(f"Queue: {len(new)} never fetched, {len(recheck)} not-found/unparsed to recheck, {len(changed)} updated, "
+        f"{len(stale)} due for refresh -> fetching {len(queue)}")
 
     hist_new = read_csv(HISTORY)
     last_hist = {}  # latest row per show from earlier days, to log only changes
@@ -92,14 +95,33 @@ def run(region_map, max_pages=2500, max_minutes=240, delay=1.2, refresh_days=7, 
     hist_new = [h for h in hist_new if not (h["date"] == today and h["slug"] in {e["slug"] for e in queue})]
 
     deadline = time.time() + max_minutes * 60
-    fetched = failed = 0
+    fetched = failed = rate_limits = 0
+    stopped = False
     for i, e in enumerate(queue, 1):
         if time.time() > deadline:
             log(f"Time budget reached after {fetched} pages; the rest waits for tomorrow")
             break
-        try:
-            rec = classify(fetch_show(e), region_map)
-        except Exception as ex:
+        rec = None
+        for backoff in (0, 60, 180, 600):
+            if backoff:
+                log(f"  rate-limited by kukutv.app; pausing {backoff}s (delay now {delay:.1f}s)")
+                time.sleep(backoff)
+            try:
+                rec = classify(fetch_show(e), region_map)
+                break
+            except RateLimited:
+                rate_limits += 1
+                delay = min(delay + 0.5, 6.0)  # slow down for the rest of the run
+                rec = None
+            except Exception as ex:
+                rec = ex
+                break
+        if rec is None:
+            log("Still rate-limited after backing off; stopping. The rest waits for the next run.")
+            stopped = True
+            break
+        if isinstance(rec, Exception):
+            ex = rec
             failed += 1
             log(f"  [{i}] {e['slug']}: FAILED {ex}")
             if failed >= 25 and failed > fetched:
@@ -133,6 +155,7 @@ def run(region_map, max_pages=2500, max_minutes=240, delay=1.2, refresh_days=7, 
     _save(master, hist_new)
     _append_daily_splits(master, today)
     stats = {"date": today, "in_sitemap": len(entries), "fetched": fetched, "failed": failed,
+             "rate_limited": rate_limits, "stopped_by_rate_limit": stopped,
              "new_shows": sum(1 for m in master.values() if m.get("first_seen") == today),
              "removed": removed_today,
              "not_found_pages": sum(1 for m in master.values() if m.get("page_status") == "not_found"),
