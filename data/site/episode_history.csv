@@ -4866,353 +4866,1287 @@
 2026-12-15,ziddi-aashiq-1,Ziddi Aashiq,42,2735937
 2026-12-15,ziddi-ishq,,,
 2026-12-15,zindagi-mil-gayi-dobara,,,
+2026-12-16,%E0%A4%86%E0%A4%96%E0%A4%BC%E0%A4%BF%E0%A4%B0%E0%A5%80-%E0%A4%96%E0%A4%BC%E0%A4%B8%E0%A4%AE,आख़िरी ख़सम,40,22453
+2026-12-16,%E0%A4%86%E0%A4%96%E0%A4%BC%E0%A4%BF%E0%A4%B0%E0%A5%80-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A7%E0%A4%BE%E0%A4%A8,आख़िरी प्रधान,45,16832
+2026-12-16,%E0%A4%93%E0%A4%B3%E0%A4%96-%E0%A4%B0%E0%A5%8B-%E0%A4%96%E0%A5%87%E0%A4%B2,ओळख रो खेल,45,17
+2026-12-16,%E0%A4%95%E0%A4%B0%E0%A5%8B%E0%A4%A1%E0%A4%BE%E0%A4%81-%E0%A4%95%E0%A4%BE-%E0%A4%9A%E0%A5%82%E0%A4%A8%E0%A4%BE-,करोडाँ का चूना ,53,10642
+2026-12-16,%E0%A4%95%E0%A4%BF%E0%A4%B0%E0%A4%BE%E0%A4%8F-%E0%A4%95%E0%A4%BE-%E0%A4%96%E0%A4%B8%E0%A4%AE,किराए का खसम,46,102918
+2026-12-16,%E0%A4%9B%E0%A5%8B%E0%A4%B0%E0%A4%BE-%E0%A4%A1%E0%A4%BF%E0%A4%B2%E0%A5%80%E0%A4%B5%E0%A4%B0%E0%A5%80-%E0%A4%86%E0%A4%B2%E0%A4%BE,छोरा डिलीवरी आला,44,3139
+2026-12-16,%E0%A4%A7%E0%A4%BE%E0%A4%95%E0%A5%9C-%E0%A4%B0%E0%A4%B8%E0%A5%8B%E0%A4%87%E0%A4%AF%E0%A4%BE,धाकड़ रसोइया,36,7938
+2026-12-16,%E0%A4%AA%E0%A5%88%E0%A4%B8%E0%A5%87-%E0%A4%86%E0%A4%B2%E0%A4%BE-%E0%A4%95%E0%A5%88%E0%A4%A6%E0%A5%80-,पैसे आला कैदी ,41,17416
+2026-12-16,%E0%A4%AA%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B0-%E0%A4%95%E0%A5%80-%E0%A4%B0%E0%A4%BE%E0%A4%B9-%E0%A4%AE%E0%A5%87%E0%A4%82,प्यार की राह में,45,16635
+2026-12-16,%E0%A4%AB%E0%A4%B0%E0%A5%8D%E0%A4%9C%E0%A5%80-%E0%A4%AC%E0%A5%89%E0%A4%AF%E0%A4%AB%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%82%E0%A4%A1-%E0%A4%95%E0%A4%BE-%E0%A4%AC%E0%A4%A6%E0%A4%B2%E0%A4%BE,फर्जी बॉयफ्रेंड का बदला,60,45762
+2026-12-16,%E0%A4%AB%E0%A5%8D%E0%A4%B2%E0%A4%BE%E0%A4%87%E0%A4%9F-%E0%A4%86%E0%A4%B2%E0%A4%BE-%E0%A4%95%E0%A4%B0%E0%A5%8B%E0%A5%9C%E0%A4%AA%E0%A4%A4%E0%A4%BF-,फ्लाइट आला करोड़पति ,48,12768
+2026-12-16,%E0%A4%AC%E0%A4%BF%E0%A4%A8%E0%A4%BE-%E0%A4%AC%E0%A4%A4%E0%A4%BE%E0%A4%8F-%E0%A4%AB%E0%A5%87%E0%A4%B0%E0%A4%BE,बिना बताए फेरा,51,95928
+2026-12-16,%E0%A4%AE%E0%A4%9C%E0%A4%A6%E0%A5%82%E0%A4%B0-%E0%A4%95%E0%A5%80-%E0%A4%98%E0%A4%B0-%E0%A4%86%E0%A4%B2%E0%A5%80-%E0%A4%AA%E0%A5%88%E0%A4%B8%E0%A5%87-%E0%A4%86%E0%A4%B2%E0%A5%80-,मजदूर की घर आली पैसे आली ,46,28944
+2026-12-16,%E0%A4%AF%E0%A4%BE-%E0%A4%97%E0%A4%BC%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A4%BE%E0%A4%B0%E0%A5%80-%E0%A4%AA%E0%A4%A1%E0%A4%BC%E0%A5%87%E0%A4%97%E0%A5%80-%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A5%80,या ग़द्दारी पड़ेगी भारी,50,52185
+2026-12-16,%E0%A4%B8%E0%A4%AC%E0%A5%8D%E0%A4%A4%E0%A5%87-%E0%A4%AC%E0%A4%A1%E0%A4%BC%E0%A4%BE-%E0%A4%9A%E0%A5%8C%E0%A4%A7%E0%A4%B0%E0%A5%80,सब्ते बड़ा चौधरी,48,5097
+2026-12-16,%E0%A4%B8%E0%A4%BF%E0%A4%B0%E0%A4%AB%E0%A4%BF%E0%A4%B0%E0%A4%BE-%E0%A4%86%E0%A4%B6%E0%A4%BF%E0%A4%95,सिरफिरा आशिक,55,3086
+2026-12-16,%E0%A5%9E%E0%A4%B0%E0%A5%8D%E0%A4%9C%E0%A5%80-%E0%A4%86%E0%A4%B6%E0%A4%BF%E0%A4%95-%E0%A4%95%E0%A4%BE-%E0%A4%B0%E0%A4%BE%E0%A5%9B-,फ़र्जी आशिक का राज़ ,39,4468
+2026-12-16,%E0%A6%AD%E0%A6%BE%E0%A6%B2%E0%A7%8B%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%BE%E0%A6%B0-%E0%A6%A8%E0%A6%A4%E0%A7%81%E0%A6%A8-%E0%A6%A0%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%A8%E0%A6%BE,ভালোবাসার নতুন ঠিকানা,43,951545
+2026-12-16,%E0%AA%95%E0%AB%8D%E0%AA%B2%E0%AB%80%E0%AA%A8%E0%AA%B0-%E0%AA%95%E0%AB%87-%E0%AA%95%E0%AA%B0%E0%AB%8B%E0%AA%A1%E0%AA%AA%E0%AA%A4%E0%AA%BF,ક્લીનર કે કરોડપતિ?,48,65741
+2026-12-16,%E0%AA%B2%E0%AB%87%E0%AA%A1%E0%AB%80-%E0%AA%AC%E0%AB%8B%E0%AA%B8%E0%AA%A8%E0%AB%8B-%E0%AA%96%E0%AB%87%E0%AA%B2,લેડી બોસનો ખેલ,44,97002
+2026-12-16,%E0%B4%95%E0%B5%8B%E0%B4%9F%E0%B4%BF-%E0%B4%A4%E0%B4%BF%E0%B4%B3%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B4%82,കോടി തിളക്കം,46,547097
+2026-12-16,%E5%AE%8C%E7%92%A7%E3%81%AA%E5%BD%BC%E6%B0%8F%E3%82%92%E3%83%AC%E3%83%B3%E3%82%BF%E3%83%AB%E3%81%97%E3%81%9F%E3%82%89,完璧な彼氏をレンタルしたら,40,18261
+2026-12-16,%E8%90%BD%E3%81%A1%E3%81%93%E3%81%BC%E3%82%8C%E9%AD%94%E8%A1%93%E5%B8%AB%E3%80%81%E5%AE%9F%E3%81%AF%E9%AD%82%E5%96%B0%E3%82%89%E3%81%84%E3%81%A7%E3%81%97%E3%81%9F,落ちこぼれ魔術師、実は魂喰らいでした,20,5362
+2026-12-16,100-rupay-ka-boyfriend-ceo-nikla,"100 Rupay Ka Boyfriend, CEO Nikla",45,19084466
+2026-12-16,107-years-of-mystery,107 Years of Mystery,47,878988
+2026-12-16,15-saal-baad-wapas-aayi-waris,Waris Ki Wapasi,45,17965023
+2026-12-16,3-girls-1-love-system,3 Girls. 1 Love System,46,2678432
+2026-12-16,30-days-with-a-gangster,30 Days with a Gangster,48,520007
+2026-12-16,5-star-billionaire-waiter,5 Star Billionaire Waiter,52,857207
+2026-12-16,5-star-billionaire-waiter-1,5 Star Billionaire Waiter,52,9369
+2026-12-16,5-star-billionaire-waiter-2,5 Star Billionaire Waiter,52,1021597
+2026-12-16,5-star-ka-billionaire-naukar,5 Star Ka Billionaire Naukar,52,2220
+2026-12-16,5-star-ko-billionaire-naukar,5 Star ko Billionaire Naukar,52,159
+2026-12-16,6-feet-ka-darr-pyaar-ka-safar,"6 Feet Ka Darr, Pyaar Ka Safar",47,1727184
 2026-12-16,7-days-to-erase-you-from-my-heart,7 Days To Erase You From My Heart,43,647492
+2026-12-16,7-wishes,7 Wishes,20,107438
+2026-12-16,Die-Rache-der-versto%C3%9Fenen-Erbin,Die Rache der verstoßenen Erbin,60,156655
 2026-12-16,a-beam-of-light-in-the-darkness-mothers-love-1,A Beam of Light in the Darkness: Mother's Love,89,141951
+2026-12-16,a-beautiful-woman-1,A Beautiful Woman ,81,801271
+2026-12-16,a-brothers-debt,A Brother's Debt,47,1101782
+2026-12-16,a-delivery-boys-jackpot,A Delivery Boy's Jackpot,45,2270189
 2026-12-16,a-female-ceo-has-arrived-at-shogun,A female CEO has arrived at shogun,89,1736343
+2026-12-16,a-heartbeat-away-4,A Heartbeat Away ,63,34937
+2026-12-16,a-home-rewritten,A Home Rewritten,78,1037782
+2026-12-16,a-martyrs-last-wish,A Martyr's Last Wish,47,945093
+2026-12-16,a-soldiers-oath,A Soldier's Oath,54,388202
 2026-12-16,a-vow-of-joy-and-sorrow,A Vow of Joy And Sorrow,54,33644070
 2026-12-16,a-vow-of-joy-and-sorrow-1,A Vow Of Joy And Sorrow ,54,581478
+2026-12-16,a-vow-of-joy-and-sorrow-4,A Vow of Joy and Sorrow,54,1162385
+2026-12-16,a-vow-of-joy-and-sorrow-5,A Vow of Joy and Sorrow,54,1008344
+2026-12-16,a-vow-of-sorrow-and-joy,A Vow Of Sorrow And Joy,54,1787284
+2026-12-16,aa-billionaire-bachi-gayo,Aa Billionaire Bachi Gayo,44,1001
+2026-12-16,aa-karala-raatri,Aa Karala Raatri,48,526968
 2026-12-16,aa-nimisham-1,Aa Nimisham,45,932659
+2026-12-16,aaha-kalyanam,Aaha Kalyanam,51,1204686
+2026-12-16,aakhri-alvida, Aakhri Alvida,47,7335208
 2026-12-16,aakhri-dragon-samrat,Aakhri Dragon Samrat,61,1285
 2026-12-16,aasteen-ke-saanp,Aasteen Ke Saanp,45,2149462
+2026-12-16,aaya-toofan,Aaya Toofan,49,880842
+2026-12-16,abhaya-hastham,Abhaya Hastham,45,1453416
+2026-12-16,accha-banda,Yash - The saviour ,60,38645496
+2026-12-16,accidentally-yours-1,Accidentally Yours,25,49563
+2026-12-16,adheera-alpha,Adheera Alpha,40,745734
+2026-12-16,adhipathi-aryavera,Adhipathi Aryavera,42,191017
+2026-12-16,adhisaya-piravi,Adhisaya Piravi,67,2371444
 2026-12-16,adhure-se-hum,Adhure se Hum,45,4243758
+2026-12-16,adhuri-yaadein,Adhuri Yaadein,47,2630380
 2026-12-16,after-becoming-a-queen-i-beheaded-the-scumbag-1,"After becoming a queen, I beheaded the scumbag",100,333457
+2026-12-16,after-being-dumped-i-married-a-rich-heir-in-a-flash-3,"After Being Dumped, I Married a Rich Heir in a Flash",96,1060792
+2026-12-16,after-divorce-the-ex-wife-of-the-big-shot-stirs-up-the-world-4,"After Divorce, the Ex-wife of the Big Shot Stirs up the World",78,114328
+2026-12-16,after-dumping-that-scumbag-my-three-elder-brothers-spoil-me-like-crazy-1,MY THREE ELDER BROTHERS SPOIL ME LIKE CRAZY,78,540364
+2026-12-16,after-the-divorce-the-heiress-takes-it-all-1,"After the divorce, the heiress takes it all",44,290070
+2026-12-16,ageless-alphas-secret-bride,Ageless Alpha's Secret Bride,43,605175
+2026-12-16,agents-in-love-1,Agents In Love ,20,73743
+2026-12-16,agni-veeran,Agni Veeran ,44,1374493
+2026-12-16,agnyaathavaasi,Agnyaathavaasi,45,856463
+2026-12-16,ajnabi-ka-intezar-hai,Ajnabi ka Intezar Hai ,46,20220338
+2026-12-16,al-milyardir-fi-al-sijn,Al-Milyardir Fi Al-Sijn,41,2934
+2026-12-16,al-mudeer-wal-qalb,Al-Mudeer wal-Qalb,83,8408
+2026-12-16,ala-sravani-nivasamulo,Ala Sravani Nivasamulo,45,1700425
+2026-12-16,alibaba-aur-chalis-chor,Alibaba Ka Jaadui Khazana,55,4858917
+2026-12-16,alibaba-aur-marjeena,Alibaba Aur Marjeena,44,8845002
+2026-12-16,alien-preyasi,Alien Preyasi,20,63291
 2026-12-16,all-i-want-istum,All I want is…Tum,46,18684720
+2026-12-16,alludu-adhurs,Alludu Adhurs,45,2171683
+2026-12-16,aloo-bhindi-ka-pyaar,Aloo Bhindi Ka Pyaar,30,465615
 2026-12-16,alpha-she-wasnt-the-one-3,Alpha She Wasn't The One,70,75833
+2026-12-16,amaran-the-secret-commando,Amaran: The Secret Commando,45,638022
+2026-12-16,anaganaga-oka-raju,Anaganaga Oka Raju,45,1568968
+2026-12-16,anandvan-kothi,Anandvan Kothi,14,56389
+2026-12-16,andhadhun-revenge,Andhadhun Revenge,46,2611407
+2026-12-16,andhagaadu,Andhagaadu,47,1288073
+2026-12-16,ang-laga-de-re,Ang Laga De Re,50,2140861
+2026-12-16,anjaani-dulhan,Anjaani Dulhan,50,7379712
+2026-12-16,anjaani-ladki-billionaire-ki-bahu,Game Over,45,2609894
 2026-12-16,apsara-the-don,Apsara - The Don,20,2982
+2026-12-16,arabpati-gaonwala,Arabpati Gaonwala,45,23599324
 2026-12-16,arabpati-ka-badla-1,Arabpati Ka Badla,45,552522
+2026-12-16,arjun-the-cyber-robinhood,CTR+ALT+REVENGE,42,1228691
+2026-12-16,arrange-mein-romance,Arranged to Love,50,50984540
+2026-12-16,arya-veeran,Arya Veeran,42,183989
+2026-12-16,asrar-wa-erth,Asrar Wa Erth,50,843
+2026-12-16,astha-unlimited,Hanuman Series,62,57495
 2026-12-16,aunt-is-not-easy-to-provoke-2,Aunt is not easy to provoke,100,112840
+2026-12-16,autokarante-manavaatti,Autokarante Manavaatti,45,455673
 2026-12-16,autowala-billionaire-1,Autowala Billionaire,40,1396169
 2026-12-16,autowala-billionaire-2,autowala billionaire,40,722766
+2026-12-16,ava-zubin-ki-mad-love-story,Ava Zubin Ki Mad Love Story,44,2834817
+2026-12-16,aval-varuvaala,Aval Varuvaala ,45,2039850
 2026-12-16,avanum-naanum,Avanum Naanum,45,643219
+2026-12-16,avatar-the-chosen-pati,Avtar: The Chosen Pati,45,10880087
+2026-12-16,awdat-shen-lang,Awdat Shen Lang,86,1977
+2026-12-16,ayyo-pavam-rajakumaran,Ayyo Pavam Rajakumaran,94,1504013
+2026-12-16,azagana-ratchasan,Azagana Ratchasan,51,968370
+2026-12-16,azhagana-ratchasiye,Azhagana Ratchasiye,47,1680585
 2026-12-16,baazigaar-baaz,Baazigaar Baaz,39,26484185
+2026-12-16,babasaheb,Babasaheb,46,276005
+2026-12-16,baby-billionaire-and-oops-me,"Baby, Billionaire... and Oops, Me!",45,6243799
 2026-12-16,baby-onboard,BABY ONBOARD,42,338085
+2026-12-16,babymaking-on-divorce-day-1,Babymaking on Divorce Day,68,301532
+2026-12-16,bach-gaya-billionaire-1,Bach Gaya Billionaire,41,930
 2026-12-16,back-to-1994-1,BACK TO 1994,100,654564
 2026-12-16,bade-miyaan-deewane,Bade Miyaan Deewane,45,27510880
+2026-12-16,badmaash-billionaire,Badmaash Billionaire,20,534614
+2026-12-16,band-baja-billionaire,Band Baja Billionaire,41,2326126
+2026-12-16,bandhan-no-badshah,Bandhan No Badshah,45,1152
+2026-12-16,barbaad-billionaire,Barbaad Billionaire,62,25429191
 2026-12-16,battle-of-babes,Battle of Babes,44,372054
 2026-12-16,battle-of-the-babes,Battle of the Babes,44,37979986
+2026-12-16,battle-of-the-babes-1,Battle of the Babes,44,335724
+2026-12-16,battle-of-the-babes-2,Battle of the Babes,44,329053
 2026-12-16,batwara-2,Batwara,50,335303
 2026-12-16,became-the-ex-wifes-white-moonlight-after-my-death-1, Ex-Wife's White Moonlight After My Death,85,7438
+2026-12-16,bechare-raja-sahab,Bechare Raja Sahab,61,3735012
+2026-12-16,beeda-badshah,Beeda Badshah,47,2477348
+2026-12-16,bend-the-waist-2,Bend The Waist,86,215071
 2026-12-16,bepanah-ishq-4,Bepanah Ishq,47,4141929
+2026-12-16,beti-ka-boost,"Baap, Beti aur Black Money",52,9865002
+2026-12-16,betrayed-but-unbroken,"Betrayed, But Unbroken",53,8526268
+2026-12-16,betrayed-into-madness,Betrayed Into Madness,52,8625811
+2026-12-16,bff-vs-college-king-dil-ka-match,BFF vs College King: Dil Ka Match,20,62088
+2026-12-16,bhai-ni-beni-laadki,Bhai Ni Beni Laadki,48,6711
+2026-12-16,bhatiji-ki-dost-ceo-ki-deewangi,"Bhatiji Ki Dost, CEO Ki Deewangi",45,11062170
+2026-12-16,bhediya-ka-pyaar,Bhediye Ka Pyaar,54,4514705
+2026-12-16,bhikhari-boss-1,Bhikhari Boss,43,4184
+2026-12-16,bhola-danca-da-destruicao,Bhola: Dança da Destruição,48,336816
+2026-12-16,bhola-ka-tandav,Bhola ka Tandav,48,6619186
+2026-12-16,bhookha-bhediya-boyfriend,Vampire Ka Khooni Ishq,45,2933108
+2026-12-16,bichagadu-mayagadu,Bichagadu Mayagadu,54,2390688
+2026-12-16,billion-dollar-brother,Billion Dollar Brother,45,31143056
 2026-12-16,billion-dollar-brother-3,Billion Dollar Brother ,45,580578
+2026-12-16,billion-dollar-love,Billion Dollar Love,45,17722238
+2026-12-16,billion-dollar-sindhoora,Billion Dollar Sindhoora,45,359167
+2026-12-16,billion-dollar-sindoor-1,Billion Dollar Sindoor,45,278
+2026-12-16,billion-dollar-wala-blunder,Billion Dollar Wala Blunder,45,120666213
+2026-12-16,billion-dollar-wala-blunder-dobara,Billion Dollar Wali Galti,53,45013239
 2026-12-16,billion-dollar-wala-revenge,Billion Dollar Wala Revenge,52,24173828
+2026-12-16,billion-dollar-war,Billion Dollar War,46,319657
 2026-12-16,billionaire-bana-fake-boyfriend,Billionaire Bana Fake Boyfriend,45,1239619
 2026-12-16,billionaire-became-beggar-2,Billionaire Became Beggar ,40,632583
+2026-12-16,billionaire-boyfriend-1,Billionaire Boyfriend,49,2852752
+2026-12-16,billionaire-boyfriend-3,Billionaire Premi,49,1310582
+2026-12-16,billionaire-boyfriend-revenge,Billionaire Boyfriend Revenge,39,1815993
+2026-12-16,billionaire-boyfriends-revenge,Billionaire Boyfriend's Revenge,39,2937738
+2026-12-16,billionaire-daddy-the-hunt-is-on-3,BILLIONAIRE DADDY : THE HUNT IS ON,59,5222909
 2026-12-16,billionaire-heist-1,Billionaire Heist,42,5932747
+2026-12-16,billionaire-kadhalan,Billionaire Kadhalan,49,1711829
+2026-12-16,billionaire-ki-legacy-meri-kokh-se-shuru-hui,Secret Raat,45,6908709
 2026-12-16,billionaire-ki-waapsi-1,Billionaire Ki Waapsi,46,382153
+2026-12-16,billionaire-ki-wapasi,Billionaire Ki Wapasi,46,1090164
+2026-12-16,billionaire-lost-waris-1,Billionaire Lost Waris,47,816017
+2026-12-16,billionaire-lost-waris-2,Billionaire Lost Waris,47,656086
+2026-12-16,billionaire-on-board,Billionaire on Board ,46,1832077
+2026-12-16,billionaire-on-bus,Billionaire On Bus,41,3375805
+2026-12-16,billionaire-on-plane-5,Billionaire on Plane,48,6503654
+2026-12-16,billionaire-on-plane-6,Billionaire on Plane,48,103191
 2026-12-16,billionaire-shehzada,Billionaire Shehzada,87,2059771
 2026-12-16,billionaires-bold-beginning,Billionaire's Bold Beginning,47,31464914
+2026-12-16,billionaires-bold-beginning-1,Billionaire's Bold Beginning,54,2034832
+2026-12-16,billionaires-bold-beginning-2,Billionaire's Bold Beginning,54,1834402
+2026-12-16,billionaires-bold-beginning-3,Billionaire's Bold Beginning,54,3102184
+2026-12-16,billionaires-homecoming,Billionaire's Homecoming,51,806447
+2026-12-16,billionaires-quadruplet-trap,Billionaire's Quadruplet Trap,775,4798928
+2026-12-16,billionaires-quadruplet-trap-2,Die Falle der Vierlinge des Milliardärs,100,581783
 2026-12-16,billionaires-unknown-son,Billionaire's Unknown Son,43,9188146
+2026-12-16,billionaires-unknown-son-1,Billionaire's Unknown Son,43,532119
+2026-12-16,billionaires-unknown-son-3,Billionaire's Unknown Son,43,367623
 2026-12-16,billionaires-unknown-son-4,Billionaire's Unknown Son,43,383062
+2026-12-16,bitcoinwala-billionaire,Bitcoinwala Billionaire,60,2200595
+2026-12-16,biwi-no-3,Biwi No. 3,41,642322
+2026-12-16,black-day-the-untold-stories,Black Day : The Untold Stories ,48,455631
 2026-12-16,black-widow,Black Widow,81,829556
 2026-12-16,blind-love-deadly-truth,Blind Love Deadly Truth,46,17587713
+2026-12-16,blind-love-deadly-truth-3,Blind Love Deadly Truth ,46,268351
+2026-12-16,blood-never-lies,Blood Never Lies,82,464048
+2026-12-16,bluff-bharya-rich-mogudu,Bluff Bharya Rich Mogudu,50,10675576
 2026-12-16,bodhi-varma-return-of-the-beggar-dragon-3,Bodhi Varma: Return of the Beggar Dragon,50,11884333
 2026-12-16,bond-of-fate-2,Bond of Fate,47,3922375
+2026-12-16,bor-ashbe-ekkhuni-niye-jabe-tokkhuni,"Bor Ashbe Ekkhuni, Niye Jabe Tokkhuni",54,183735
+2026-12-16,border-ka-amar-yoddha,Border Ka Amar Yoddha ,64,8273
+2026-12-16,born-of-darkness,Born Of Darkness,91,2067034
 2026-12-16,born-to-be-a-legend,Born to Be a Legend,43,2225994
+2026-12-16,born-to-be-the-villain,Born to be the Villain,60,18069
 2026-12-16,born-to-rise,Born To Rise,47,4841360
 2026-12-16,born-to-smash,Born to Smash,46,3063154
+2026-12-16,born-to-strike,Born To Strike,71,1700914
+2026-12-16,borrowed-memories-1,Borrowed Memories,28,9065
+2026-12-16,boss-babe-bond,The CEO's Secret Bodyguard,49,13928126
 2026-12-16,boss-bani-maid,Boss Bani Maid,51,28502770
+2026-12-16,boss-daddy,Daddy Danger,45,6772794
 2026-12-16,boss-ishqq-aur-deal,Boss Ishqq aur Deal,46,20278383
+2026-12-16,boss-jokhon-bhikhari,Boss Jokhon Bhikhari,43,589891
+2026-12-16,boss-lady-reloaded,Boss Lady Reloaded,20,562178
+2026-12-16,boss-ya-bhediya-3,Boss v/s Wolf,45,7
+2026-12-16,bound-to-my-five-cursed-protectors,Bound to My Five Cursed Protectors,41,259848
+2026-12-16,bound-to-the-imperial-strategist,Bound To The Imperial Strategist,45,235636
+2026-12-16,brahma-ratchasan,Brahma Ratchasan,47,576778
+2026-12-16,brahmand-ka-rakshak,Brahmand Ka Rakshak,63,14581
+2026-12-16,brahmrakshas-4,Brahmrakshas,45,924340
+2026-12-16,breakup-to-billionaire,Breakup To Billionaire,40,3270324
 2026-12-16,breathe-with-you,Breathe With You,83,1637736
+2026-12-16,broken-parivaar,Broken Parivaar,50,1827539
+2026-12-16,brother-betrayal,Brother Betrayal,45,482434
+2026-12-16,brother-betrayal-2,Brother Betrayal,45,512272
+2026-12-16,brother-betrayal-3,Brother Betrayal,45,401816
 2026-12-16,brother-betrayal-4,Brother Betrayal,45,163153
 2026-12-16,brother-betrayal-5,Brother Betrayal (Gujarati),45,2623327
 2026-12-16,brother-ki-bride-ceo-ki-wife,"Brother Ki Bride, CEO Ki Wife",50,1501467
 2026-12-16,bulletproof-ishq,Bulletproof Ishq,46,14517755
+2026-12-16,burning-the-family-tree,Burning the Family Tree,47,2805924
+2026-12-16,cab-wala-crorepati-1,Cab Wala Crorepati,43,575
+2026-12-16,car-wale-ki-makkar-biwi,Car Wale Ki Makkar Biwi ,52,472839
+2026-12-16,casei-com-um-medico-letal,Casei com um Médico Letal,60,755775
 2026-12-16,catch-the-groom,Catch the Groom,44,1932696
+2026-12-16,ceo-kadhala,CEO Kadhala,42,781579
 2026-12-16,ceo-those-twins-look-like-you-2,CEO Those Twins Look Like You,96,2947540
 2026-12-16,ceo-those-twins-look-like-you-4,"CEO, Those Twins Look Like You",96,36460
 2026-12-16,ceos-lost-bride,CEO'S LOST BRIDE,45,5576780
+2026-12-16,ceos-lost-bride-1,Bride on the run,45,596157
 2026-12-16,ceos-magical-bodyguard,CEO's Magical Bodyguard,66,8439419
+2026-12-16,chai-love,Chai & Love,43,2495416
+2026-12-16,chaiwala-billionaire-1,Chaiwala Billionaire,40,440
 2026-12-16,chaiwala-hero,Chaiwala Hero,47,5186838
+2026-12-16,chaiwale-ki-ias-girlfriend,Chaiwale ki IAS Girlfriend,30,300816
+2026-12-16,chanakya-ka-chandragupt,Chanakya Ka Chandragupt,46,1983834
+2026-12-16,chandravansham-1,Chandravansham,42,235550
+2026-12-16,chashme-badoor,Chashme Badoor,59,363876
+2026-12-16,chayer-kape-shopno,Chayer Kape Shopno,45,244649
+2026-12-16,cheater-hendathi,Cheater Hendathi,53,2216375
+2026-12-16,cheating-takeoff,Cheating @ Takeoff,46,514205
+2026-12-16,chinese-new-year-the-hidden-dragon-returns-to-the-village,Chinese New Year: The Hidden Dragon Returns ,81,15117
 2026-12-16,chinese-new-year-the-hidden-dragon-returns-to-the-village-1,Chinese New Year: The Hidden Dragon Returns to the Village,81,896232
 2026-12-16,chuppa-rustom-damad,Chuppa Rustom Damad,45,26919632
+2026-12-16,chuppi,Chuppi ,45,4345324
+2026-12-16,cloaked-in-power-his-secret-identity-2,Cloaked in Power: His Secret Identity,100,340183
+2026-12-16,cloud-by-sea,Cloud By Sea,101,152250
 2026-12-16,clouds-by-the-sea,Clouds By The Sea,101,5023873
+2026-12-16,clouds-by-the-sea-3,Clouds by the sea,101,902232
 2026-12-16,clumsy-love,Clumsy Love,44,3728914
 2026-12-16,cm-ka-gareeb-beta,CM ka Gareeb Beta,44,4057570
+2026-12-16,code-of-revenge,CODE OF REVENGE ,45,14036944
 2026-12-16,cold-revenge,Cold Revenge,43,666071
 2026-12-16,cold-revenge-4,Cold Revenge,43,617389
+2026-12-16,cold-war-1,Cold War ,20,69194
+2026-12-16,commander-surya,Commando Surya,44,605272
+2026-12-16,commando-panther-1, Commando Panther,45,720059
+2026-12-16,commando-panther-2,Commando panther,45,785520
 2026-12-16,contract-husband-of-boss-wife,Contract Husband Of Boss Wife,100,7755263
+2026-12-16,contract-kalyana-1,Never Again,45,1401141
+2026-12-16,contract-love-1,Contract Love,45,13282651
+2026-12-16,contract-love-2,Contract Love,45,466784
 2026-12-16,contract-love-3,Contract Love,45,547114
+2026-12-16,contract-love-4,Contract Love,45,720007
+2026-12-16,contract-love-5,Contract Love,45,511842
+2026-12-16,contract-saiyaan,My Disabled CEO Husband,45,5910833
 2026-12-16,contract-wife,Contract Wife,45,6653504
+2026-12-16,coolie-aur-crorepati-dulhan,Coolie Aur Crorepati Dulhan,61,4361178
+2026-12-16,coolie-to-kodeeswaran,Coolie to Kodeeswaran,59,825950
 2026-12-16,coolies-diamond-bride,Coolie’s Diamond Bride,46,3471078
 2026-12-16,coolies-diamond-bride-1,Coolie's Diamond Bride,46,1537745
 2026-12-16,coolies-diamond-bride-2,Coolie's Diamond Bride,46,3027076
+2026-12-16,coracao-certo-rumo-errado,"Coração Certo, Rumo Errado",33,201083
+2026-12-16,corporate-khiladi,Corporate Khiladi,43,32579751
+2026-12-16,corporate-salaga,Corporate salaga,44,623019
+2026-12-16,countdown-king-3,Countdown King,68,1617239
 2026-12-16,cricket-champion-2,Cricket Champion,38,2754453
 2026-12-16,cricket-champion-3,Cricket Champion,38,3386331
+2026-12-16,criminal-lawyer,Criminal Lawyer,46,3205799
+2026-12-16,criminal-lawyer-telugu,Criminal Lawyer (Telugu),46,420476
 2026-12-16,cubicle-cupids-twist-3,Cubicle Cupid's Twist,87,619175
 2026-12-16,cultivating-the-heartless-path-my-junior-sister-went-mad,"Cultivating the Heartless Path, My Junior Sister Went Mad",86,381365
 2026-12-16,curse-daughter,Cursed Daughter ,55,307659
 2026-12-16,cursed-by-love,Cursed By Love,45,1685287
+2026-12-16,cursed-heir-hidden-god,"Cursed Heir, Hidden God",150,10990860
+2026-12-16,cursed-heir-hidden-god-1,"Cursed Heir, Hidden God",150,10862472
+2026-12-16,cursed-heir-hidden-god-2,"Cursed Heir, Hidden God",90,683749
+2026-12-16,dabangg-damad,Dabangg Damad,45,1175616
+2026-12-16,daddy-cool,Daddy cool,51,1039359
+2026-12-16,daddy-cool-beta-fool,Daring Daddy ka Revenge,70,649117
 2026-12-16,daddy-ke-dost-ki-dulhan,Daddy Ke Dost Ki Dulhan,57,3329413
+2026-12-16,damaad-returns,Super Damaad ,45,2363745
+2026-12-16,damn-youre-hot-professor-2,"Damn you're hot, Professor",45,795010
+2026-12-16,damn-youre-hot-professor-3,"Damn You’re Hot, Professor",45,296612
+2026-12-16,damn-youre-hot-professor-4,"Damn! You're Hot, Professor",45,435567
 2026-12-16,dangerous-dad-4,Dangerous Dad,45,3221891
 2026-12-16,dangerous-dad-6,Dangerous Dad,45,16566
+2026-12-16,dangerous-ishq,DANGEROUS ISHQ,22,79415
+2026-12-16,dare-to-dream-1,Dare to Dream,48,645301
 2026-12-16,daring-bodyguard,Daring Bodyguard,77,68029248
+2026-12-16,de-volta-ao-jogo-a-lenda,De Volta ao Jogo: A Lenda,20,44614
 2026-12-16,dear-ceo-goodbye,"Dear CEO, Goodbye",45,4267562
+2026-12-16,death-clock,Death Clock ,45,1702830
+2026-12-16,death-countdown,Death Countdown,60,523092
+2026-12-16,death-countdown-3,Death Countdown,60,527548
+2026-12-16,death-reloaded,Death Reloaded,61,1606739
+2026-12-16,defying-destiny-2,Defying Destiny,40,767778
 2026-12-16,defying-destiny-3,Taakatwar Yoddha,40,2034921
+2026-12-16,degreehin-daktar,Degreehin Daktar,50,228704
+2026-12-16,delivery-boy,Billionaire Delivery Boy,42,22735264
 2026-12-16,delivery-boy-vs-billionaires,Delivery Boy Vs Billionaires,51,9121945
 2026-12-16,delivery-girl-ka-secret-empire,Delivery Girl Ka Secret Empire,45,31100184
+2026-12-16,demons-blood,Demons Blood,20,41925
 2026-12-16,desperate-husband-revenge,Desperate Husband Revenge,62,219654
 2026-12-16,desperate-husbands-revenge-2,Desperate Husband's Revenge ,62,365936
+2026-12-16,desperate-husbands-revenge-3,Desperate Husband's Revenge,62,379256
 2026-12-16,destined-to-meet-you-5,Destined to Meet You,78,1150356
+2026-12-16,dhananjaya-the-supreme-archer,Dhananjaya: The Supreme Archer,45,326555
+2026-12-16,dharmyoddha-kalki,Dharmayoddha Kalki,27,44283
 2026-12-16,dhurandhar-arjun,Dhurandhar Arjun,50,9276948
 2026-12-16,dhurandhar-gendbaaz,God Of Cricket,49,10446801
 2026-12-16,dhurandhar-of-kashmir,Dhurandhar Of Kashmir,44,2293544
+2026-12-16,didir-mamata,Didi’r Mamata!,39,150690
 2026-12-16,digital-arrest,Revenge of a Best Friend,46,2340510
+2026-12-16,dil-ka-rishta-2,Dil Ka Rishta,46,5434002
+2026-12-16,dil-ki-deal-1,Dil ki Deal,41,4577111
+2026-12-16,dil-sambhal-ja-zara,Dil Sambhal ja Zara,45,2426089
+2026-12-16,dil-se-gareeb-bank-balance-se-king,Beghar Billionaire,46,135228798
+2026-12-16,dilruba-divya,Dilruba Divya,30,67761
 2026-12-16,disappeared-wife-1,Disappeared Wife,70,146141
+2026-12-16,disfarce-para-o-amor,Disfarce para o Amor,59,240815
+2026-12-16,ditched-by-snake-kissed-by-wolf-1,"Ditched by Snake, Kissed by Wolf",230,4949434
+2026-12-16,divorce-a-billionaire-to-marry-him-2,Divorce A Billionaire To Marry Him,73,1200791
 2026-12-16,divorce-a-billionaire-to-marry-him-4,Divorce a Billionaire to Marry Him,73,496693
 2026-12-16,divorced-billionaire-heiress-2,Divorced billionaire heiress,75,2070443
 2026-12-16,divorced-single-mother,Billionaire Beton Ka Badla,45,51580286
+2026-12-16,divorced-single-mother-6,Divorced Single Mother ,45,646926
+2026-12-16,divorced-single-mother-haryanvi,Divorced Single Mother (Haryanvi),45,1711059
 2026-12-16,divorcee-ka-swayamvar,Divorcee Ka Swayamvar,45,3791151
+2026-12-16,doctor-supreme,Doctor Supreme,95,3705376
 2026-12-16,don-dolly-aur-dulhaniya,Don Dolly Aur Dulhaniya,47,17675072
+2026-12-16,dont-come-im-fine-3,"Don't Come, I'm Fine",85,308754
+2026-12-16,dont-mess-with-blind-heiress-1,Don't Mess with Blind Heiress,75,129468
+2026-12-16,dont-mess-with-my-grandma,Don't Mess with My Grandma,44,2647200
+2026-12-16,dont-mess-with-super-dad-1,Don't Mess with Super Dad,91,2221782
 2026-12-16,dont-mess-with-super-dad-6,Don't Mess With Super Dad,90,27694818
 2026-12-16,double-life-ceo-chasing-love,Double Life CEO: Chasing Love,80,1896551
 2026-12-16,double-life-ceo-chasing-love-1,Double Life CEO: Chasing Love,80,5271588
+2026-12-16,dragon-arm,Dragon Arm,79,303013
+2026-12-16,dragon-arm-1,Dragon Arm ,79,25462652
+2026-12-16,dreams-and-deadlines,Dreams and Deadlines,25,59217
+2026-12-16,drishyam,DRISHYAM,59,3477672
+2026-12-16,drobsessive-fall-for-him-or-lose-your-mind,DR.OBSESSIVE: FALL FOR HIM OR LOSE YOUR MIND,45,17263
+2026-12-16,drowned-in-love,Drowned in Love ,44,526479
+2026-12-16,drowned-in-love-1,Drowned in Love,44,830831
 2026-12-16,drunken-fighter,Drunken Fighter,45,607817
 2026-12-16,dual-plants-decision,Dual Plants Decision,83,482497
 2026-12-16,dulhaniya-in-paradise,Dulhaniya In Paradise,53,21803284
+2026-12-16,dumping-mr-billionaire-1,Dumping Mr. Billionaire,45,627083
+2026-12-16,e-bandhana,E Bandhana,44,414924
+2026-12-16,ek-anjana-ek-anjani,Ek Aur Anjaani Shaadi,46,7465600
+2026-12-16,ek-anjana-ek-anjani-1,Ek Anjana Ek Anjani,39,3931811
+2026-12-16,ek-anjani-shadi-1,Ek Anjani Shaadi,51,6010250
+2026-12-16,ek-chehra-do-saazish,Ek Chehra Do Saazish,45,652154
+2026-12-16,ek-pregnancy-mera-dil-le-gayi,Love By Chance,45,20224473
+2026-12-16,ek-shraapit-love-story,Ek Shrapit Love Story,38,187703
+2026-12-16,ek-tarfa-pyaar,Ek Tarfa Pyaar,43,2850532
+2026-12-16,ek-thi-villain,Ek Thi Villain,46,5379033
+2026-12-16,el-mago-desterrado-la-reclama,El Mago Desterrado la Reclama,25,150362
+2026-12-16,el-repartidor-multimillonario,El Repartidor Multimillonario,500,54994812
+2026-12-16,el-sol-robado,El Sol Robado,28,8469
+2026-12-16,ellam-avan-seyal,Ellam Avan Seyal  ,48,1060777
 2026-12-16,emperor-yan,Emperor Yan,82,1230797
 2026-12-16,empire-1,Empire,35,791134
+2026-12-16,empire-of-tomorrow,Empire Of Tomorrow,83,3483549
+2026-12-16,enakena-vandha-devadhai,Enakena Vandha Devadhai,48,852455
+2026-12-16,enemies-with-benefits-the-ceos-matchmaker-strikes-4,Enemies with Benefits The CEO’s Matchmaker Strikes,65,875780
+2026-12-16,engeyum-kadhal,Engeyum Kadhal ,52,834081
+2026-12-16,engine-ar-encounter,Engine Ar Encounter,42,0
+2026-12-16,even-winners-pay-the-price-2,Zehn perfekte Würfe,20,31023
 2026-12-16,every-holiday-i-miss-my-wife-1,Every Holiday I Miss My Wife,54,384433
+2026-12-16,every-holiday-i-miss-my-wife-2,Every Holiday I miss my wife,54,195678
+2026-12-16,ex-ro-chakkar,Ex Ro Chakkar,56,43
 2026-12-16,fake-boyfriend-4,Fake boyfriend ,42,2737634
 2026-12-16,fake-boyfriend-5,Fake Boyfriend,42,2300296
 2026-12-16,fake-boyfriend-6,Fake boyfriend,42,856405
 2026-12-16,fake-husband-nika-ceo,"Fake husband, Nikla CEO",42,37334228
 2026-12-16,fake-shaadi,Fake Shaadi ,45,4444339
+2026-12-16,fake-waris,Fake Waris,45,4047023
 2026-12-16,fake-wife-1,Fake Wife,45,13820427
 2026-12-16,fake-wife-2,Fake Wife,45,6370030
 2026-12-16,fake-wife-3,Fake Wife,45,6314655
+2026-12-16,fakir-sultan,Fakir Badshah,45,5685091
+2026-12-16,falling-for-a-bar-dancer,Falling for a Bar Dancer,20,101090
+2026-12-16,falling-for-a-farm-king-2,Falling For a Farm King,48,1248713
 2026-12-16,falling-for-my-boss,Falling for My Boss,47,1511549
+2026-12-16,family-ki-taqdeer,Family ki Taqdeer,59,6958989
+2026-12-16,fat-to-fit,Mistaken Fatman,47,2461876
+2026-12-16,fathers-last-wish,Father's Last Wish,45,2354090
+2026-12-16,fearless-father-1,Fearless Father,43,211706
+2026-12-16,fearless-father-2,Fearless Father,43,197308
+2026-12-16,female-hater-purushan,Female Hater Purushan,20,61967
+2026-12-16,fi-hemayet-al-hares,Fi Hemayet Al-Hares,75,976
 2026-12-16,fight-for-love,Fight For Love,45,2178243
+2026-12-16,fighter-ceo-1,Fighter CEO,43,1020080
+2026-12-16,fighter-ceo-2,Fighter CEO,43,963016
+2026-12-16,final-betrayal-honeymoon-saga-2,Neeyum Njaanum,50,640270
+2026-12-16,final-boss,FINAL BOSS,45,847636
 2026-12-16,final-boss-season-2,Final Boss Season 2,50,2063359
 2026-12-16,final-breath-4,Final Breath,83,1494088
+2026-12-16,finding-us-again,Finding Us Again,45,4227392
 2026-12-16,firefighter-vs-billionaire,Firefighter vs Billionaire,50,4220471
+2026-12-16,first-class-billionaire-1,First Class Billionaire,48,959827
+2026-12-16,flash-marriage-to-the-president-mrs-gu-is-actually-a-hidden-tycoon-1,Flash Marriage to the President: Mrs. Gu is Actually a Hidden Tycoon,80,734391
+2026-12-16,flashback-fiancee-have-we-met-3,Flashback Fiancee : Have we Met,79,211366
+2026-12-16,flatmate-404-not-found-1,Adrishya Flatmate,46,14733
+2026-12-16,flatmate-se-forever,Flatmate se Forever,26,121774
+2026-12-16,fleeing-husband-please-love-me-all-over-again-5,Fleeing Husband Please Love Me All Over Again,68,283947
+2026-12-16,fleeing-husband-please-love-me-all-over-again-6,Fleeing Husband Please Love Me All Over Again!,68,68419
+2026-12-16,for-your-love,For Your Love ,45,1712433
+2026-12-16,forever-my-prince,Thukra ke mera pyaar,45,4845563
+2026-12-16,forgotten-roots,Forgotten Roots,46,219586
+2026-12-16,fortune-ka-funda,Fortune Ka Funda,45,65838507
+2026-12-16,from-billionaire-to-nothing-the-wifes-revenge,From Billionaire to Nothing: The Wife's Revenge,59,1009173
+2026-12-16,from-street-girl-to-billionaires-queen,From Street Girl to Billionaire's Queen,19,208502
+2026-12-16,from-uk-to-kochi,From UK to Kochi,42,1182251
+2026-12-16,frozen-wife,Frozen Wife,45,353348
 2026-12-16,future-se-aaya-kaun,Future Se Aaya Kaun,45,1221510
+2026-12-16,galat-raah-sahi-dil,"Galat Raah, Sahi Dil",33,2634539
+2026-12-16,game-changer-2,Game Changer ,56,1704818
 2026-12-16,game-of-swapping,Game Of Swapping,41,10230347
+2026-12-16,ganda-hendati-boyfriend,Ganda Hendati & Boyfriend,45,5735542
+2026-12-16,gaonwala-scientist,Gaonwala Scientist,40,1671560
+2026-12-16,gaonwala-super-husband,Gaonwala Super Husband,80,74293764
+2026-12-16,gaonwala-super-husband-2,Gaonwala Super Husband,46,24486
+2026-12-16,garage-er-gangster,Garage-er Gangster,42,239516
+2026-12-16,gareeb-dil-billionaire-1,Gareeb Dil Billionaire,49,827048
+2026-12-16,gareeb-nanny-ceo-ki-rani,Daddy aur Nanny,45,17137181
+2026-12-16,gazab-love-story-1,Gazab Love story,52,3031966
+2026-12-16,genius-delivery-boy,Genius Delivery Boy,45,1140422
+2026-12-16,genius-delivery-boy-2,Genius Delivery Boy,45,1001611
+2026-12-16,ghar-jamai-bana-arabpati-the-mentors-secret,Ghar Jamai Bana Arabpati: The Mentor's Secret ,20,307833
+2026-12-16,ghar-wapsi-ek-yoddha-ki-kahani,Ghar Wapsi: Ek Yoddha Ki Kahani ,43,3397413
+2026-12-16,ghayal-champion,Ghayal Champion,44,858506
 2026-12-16,girls-all-around-me,Girls All Around Me,45,1076269
+2026-12-16,give-me-a-hug-1,Give Me A Hug ,76,291649
+2026-12-16,goa-king,Goa King,29,285160
+2026-12-16,gold-diggerarmaan-chibber,Gold Digger..Armaan Chibber,50,11396252
+2026-12-16,golden-eyes-ab-kuch-nahi-chupega,Golden Eyes - Ab Kuch Nahi Chupega,20,297682
+2026-12-16,gone-yet-loved-by-him-2,"Gone, yet loved by him",30,258029
 2026-12-16,gone-yet-loved-by-him-5,"Gone, Yet Loved by Him",30,72082
+2026-12-16,gone-yet-loved-by-him-6,"Gone, Yet Loved By Him",30,137057
 2026-12-16,gopika-madhav,Gopika Madhav,48,2807362
+2026-12-16,gori-aur-gangster,Gori aur Gangster,55,8710841
+2026-12-16,got-you-mr-always-right-4,Got you! Mr. Always Right,69,226512
+2026-12-16,guardian-of-kalyug-ashvatthamas-rise,Guardian of Kalyug : Ashvatthama's Rise,50,440810
+2026-12-16,guru-vaarisu,Guru Vaarisu,46,1439737
+2026-12-16,hai-naa-bolo-bolo-part-1,"Hai Naa, Bolo Bolo Part 1",40,18439655
+2026-12-16,hai-naa-bolo-bolo-part-2,"Hai Naa, Bolo Bolo Part 2",39,2608183
+2026-12-16,halli-haida,Halli Haida,46,1261293
 2026-12-16,happily-ever-after,Happily Never After,35,2249088
 2026-12-16,happily-ever-legal,Happily Ever Legal,43,1557501
 2026-12-16,happily-never-after,Happily Never After,35,144524871
 2026-12-16,happily-never-after-1,Happily Never After,35,4681845
 2026-12-16,happily-never-after-2,Happily Never After,35,3323271
 2026-12-16,happily-never-after-4,Happily Never After,35,2968212
+2026-12-16,hashtag-love,Billionaire Wife On Wheel Chair,49,1032216
+2026-12-16,hasta-los-ganadores-pagan, Hasta los Ganadores Pagan,20,96119
+2026-12-16,hatim-tai-the-seven-seals-adventures,Hatim Tai - The Seven Seals Adventures,25,182022
+2026-12-16,heartbroken-server-king,Heartbroken Server King ,47,722198
+2026-12-16,hendati-re-strong-guru,"Hendati Re, Strong Guru!",20,63893
 2026-12-16,her-beauty-and-his-love,Her Beauty And His Love,45,310672
 2026-12-16,her-beauty-his-love,"Her Beauty, His Love ",45,1284861
 2026-12-16,her-beauty-his-love-1,"Her Beauty, His Love",45,310131
 2026-12-16,her-love-my-victory,"Her Love, My Victory",48,691331
+2026-12-16,her-luxury-affair-1,Her Luxury Affair,48,731510
 2026-12-16,her-luxury-affair-2,Her Luxury Affair,48,6806546
 2026-12-16,her-luxury-affair-3,Her Luxury Affair,48,2021630
+2026-12-16,her-sweet-revenge,Her Sweet Revenge,44,656151
+2026-12-16,hero-heroine-aur-hungama,Hero Heroine aur Hungama,44,2746929
+2026-12-16,heroine-ka-billionaire-naukar-1,Heroine Ka Billionaire Naukar,46,1799
 2026-12-16,hidden-crorepati,Hidden Crorepati,59,29295945
+2026-12-16,hidden-love-surges-5,Hidden Love Surges,85,126366
 2026-12-16,hidden-love-surges-7,Hidden Love Surges,85,439406
 2026-12-16,hidden-maharaja,Hidden Maharaja,44,33818365
 2026-12-16,hidden-rockstar,Hidden Rockstar,45,2316702
+2026-12-16,hidden-yoddha,Hidden Yoddha,20,86414
+2026-12-16,hiring-a-husband,Hiring a Husband,20,100626
+2026-12-16,hit-me-again,Hit me again,1373,26903984
+2026-12-16,hollow-peak,Hollow Peak,101,54966
+2026-12-16,hollywood-staged-romance-live-247-6,Hollywood Staged Romance Live 24/7,66,179014
+2026-12-16,homeless-paneer,Homeless Paneer,9,820537
+2026-12-16,hona-hi-tha,Hona Hi Tha,45,1689839
 2026-12-16,how-i-became-the-alpha-queen-3,HOW I BECAME THE ALPHA QUEEN,45,92823
+2026-12-16,how-to-catch-your-cheating-partner,Bewafa Wife,58,7588309
 2026-12-16,hukum-ka-ikka,Hukum Ka Ikka,41,19218252
+2026-12-16,husband-i-forgot,The Husband I Forgot ,52,1492563
+2026-12-16,husband-wife-and-others,"Husband , Wife and Others",45,550341
+2026-12-16,husband-wife-and-others-1,"Husband, Wife and Others",45,731045
+2026-12-16,husband-wife-aur-hungama,Husband Wife Aur Hungama,55,3724552
+2026-12-16,i-am-the-woman-jhiangu,I am the Woman jhiangu,96,5821
+2026-12-16,i-married-a-beggar-he-was-the-son-of-a-god,I Married a Beggar. He Was the Son of a God.,612,9260236
+2026-12-16,i-married-a-divorce-lawyer,I Married A Divorce Lawyer,20,35501
+2026-12-16,i-married-his-uncle,I Married His Uncle,49,3934387
+2026-12-16,i-rule-this-palace,I Rule This Palace,60,2392300
+2026-12-16,i-will-find-you,I Will Find You,79,2807542
+2026-12-16,ibb-aawegi-asli-boss,Ibb Aawegi Asli Boss,44,19779
+2026-12-16,ice-fire,ICE & FIRE,45,1255034
+2026-12-16,ich-heiratete-den-milliardenschweren-rivalen-meine,Ich heiratete den milliardenschweren Rivalen meine,100,151207
+2026-12-16,ich-mietete-meinen-perfekten-freund,Ich mietete meinen perfekten Freund,230,1346177
 2026-12-16,in-481-hijacked,IN 481: Hijacked,41,5001639
+2026-12-16,in-search-of-her-daughter,In Search of Her Daughter,46,465544
 2026-12-16,in-search-of-jade-1,In Search of Jade,77,751105
+2026-12-16,in-search-of-pretty-baby,In Search Of Pretty Baby,46,325135
+2026-12-16,in-search-of-pretty-baby-1,The Billionaire Baby's Real Mother,46,1028527
+2026-12-16,in-the-attic-she-stays,In The Attic She Stays,20,104671
+2026-12-16,inkar,INKAR ,61,602112
+2026-12-16,intehaan-ho-gayi-intezaar-ki,Inteha Ho Gayi Intezaar Ki,47,1312090
+2026-12-16,invincible-dev, Invincible Dev,40,7446
+2026-12-16,irma-rouba-noivo-bilionario,Irmã Rouba Noivo Bilionário,1111,8008118
+2026-12-16,iruvar,Iruvar,46,394277
 2026-12-16,ishq-bana-junoon,Ishq Bana Junoon,45,5686571
 2026-12-16,ishq-dhoka-aur-revenge,"Ishq, Dhoka aur Revenge",47,13988474
+2026-12-16,ishq-ka-contract,"Sorry, Too Late",46,3087117
+2026-12-16,ishq-ka-rang-laal,Ishq ka Rang Laal,49,1288432
 2026-12-16,ishq-mera-risky,Ishq Mera Risky,45,2477374
 2026-12-16,ishq-with-boss,Ishq With Boss,45,11360129
+2026-12-16,israel-vs-all,The Ghost Of Mossad,30,176858
+2026-12-16,jaadugar-rajkumar,Jaadugar Rajkumar,22,342797
 2026-12-16,jaadugar-romeo,Jaadugar Romeo,42,16854003
+2026-12-16,jaan-bach-gayi-billionaire-ri,Jaan Bach Gayi Billionaire Ri,44,30
+2026-12-16,jab-ray-weds-julie,Jab Ray Weds Julie,41,2052972
+2026-12-16,jab-they-met,Jab They Met!!!,62,1344137
 2026-12-16,jackpot-raja,Jackpot Raja,20,7187
 2026-12-16,jadui-healer,Jadui Healer,50,16416066
+2026-12-16,jaggu-daada-mbbs-12th-fail,Jaggu Daada MBBS 12th Fail,45,514398
+2026-12-16,jai-loue-le-petit-ami-parfait,J’ai Loué le Petit Ami Parfait,230,1080514
 2026-12-16,jail-ka-dulha-billionaire-nikla,Forced to Marry a Prisoner,45,8156413
+2026-12-16,jamai-raja-amar-rahe,Jamai Raja Amar Rahe,43,10434447
 2026-12-16,jerk-punishment-club,Jerk Punishment Club,78,338123
+2026-12-16,jerk-punishment-club-3,Jerk Punishment Club ,78,312214
 2026-12-16,jhaadoowala-billionaire-2,Billionaire Groom is my new husband,47,4041334
+2026-12-16,jhaadoowala-billionaire-6,Jhaadoowala Billionaire ,47,58840
+2026-12-16,jhadoowala-sikander,Jhadoowala Sikander,67,10478561
+2026-12-16,joker-ka-wild-card,Joker Ka Wild Card,62,14727990
+2026-12-16,kaalchakra-ka-waris,The Comeback King,87,11105151
+2026-12-16,kaavalan-story-of-billionaire-bodyguard,Kaavalan : Story of Billionaire Bodyguard,55,2316334
+2026-12-16,kadhal-countdown,Kadhal Countdown,48,336781
+2026-12-16,kadhaliyin-kanavan,Kadhaliyin Kanavan,44,2034036
+2026-12-16,kadhi-chawal-ka-pyaar,Kadhi Chawal Ka pyaar,20,470367
+2026-12-16,kalaavida-king-of-3-hearts,Kalaavida - King of 3 Hearts,50,1309393
+2026-12-16,kamwali-bani-ceo,Kamwali Bani CEO,45,9221189
+2026-12-16,kanave-kalaiyaathe,Kanave Kalaiyaathe,45,1206136
+2026-12-16,kanden-kadhalai,Kanden Kadhalai ,44,667139
+2026-12-16,karma-express,Karma Express,44,361988
+2026-12-16,karnapishachini-the-ear-whisperer,Karnapishachini - The Ear Whisperer,22,534157
+2026-12-16,karoge-yaad-toh,Karoge Yaad Toh...,45,10181682
+2026-12-16,kasak,Kasak,49,21304205
+2026-12-16,kavalaal-the-ultimate-protector,Kavalaal - The Ultimate Protector,45,3877724
+2026-12-16,kgf-raja-bhai-returns,KGF : Raja Bhai Returns ,44,771251
+2026-12-16,kharidu-mogudu-karabu-pellaam,Kharidu Mogudu Karabu Pellaam,45,2539493
+2026-12-16,khoon-ke-badle-bewafayi,Khoon Ke Badle Bewafayi,44,2316391
+2026-12-16,khoon-ke-badle-dhokha,Khoon Ke Badle Dhokha,50,460787
+2026-12-16,killer-ashiq-3,Killer Ashiq,55,4892
+2026-12-16,killer-karate-king,Killer Karate King,57,8696990
 2026-12-16,killer-sweetheart,Killer Sweetheart,45,2742954
+2026-12-16,king-of-cash,King of Cash,51,28015
+2026-12-16,kismat-ka-retake,Kismat Ka Retake,25,75720
+2026-12-16,kismat-ki-chingari,Kismat Ki Chingari,70,937978
+2026-12-16,kismat-ki-kitaab,Kismat ki Kitaab,44,1870118
+2026-12-16,kiss-and-clash,Kiss And Clash,20,101472
+2026-12-16,kiss-and-switch-the-cursed-vampire-6,Kiss and Switch - The Cursed Vampire,64,39599
+2026-12-16,kodeeswaran-reloaded,Kodeeswaran Reloaded,49,1304470
+2026-12-16,kodiguddu-vs-koteeswarudu,Kodiguddu VS Koteeswarudu,48,2878368
+2026-12-16,la-comandante-y-cinco-bestias,La Comandante y Cinco Bestias,20,6901
+2026-12-16,la-novia-del-rey-vampiro,La Novia del Rey Vampiro,20,134739
+2026-12-16,la-novia-olvidada-del-dragon,La Novia Olvidada del Dragón,20,93571
+2026-12-16,la-novia-proscrita-se-venga,La Novia Proscrita se Venga,86,417751
+2026-12-16,la-reina-loba-del-rey-vampiro, La Reina Loba del Rey Vampiro,972,6307210
+2026-12-16,laakha-di-galtiyan,Laakha Di Galtiyan,48,193247
+2026-12-16,lady-boss-returns-3,Lady Boss Returns,44,2261097
+2026-12-16,lady-singham,Lady Singham,30,973488
 2026-12-16,langda-sher,Langda Sher,42,7009058
 2026-12-16,lapata-vaaris,Lapata Vaaris,45,10675558
+2026-12-16,lapata-vaaris-rise-of-the-fallen,Lapata Vaaris,45,617771
 2026-12-16,last-72-hours,Last 72 Hours,45,5365246
+2026-12-16,last-call-for-zindagi,Last call for zindagi,39,4354733
+2026-12-16,last-scene-left,Secret Rakhwala,55,4863083
 2026-12-16,late-love-4,Late Love ,48,129529
 2026-12-16,law-of-love,Law of Love,45,383720
 2026-12-16,law-of-love-1,Law of Love,45,403024
 2026-12-16,law-of-love-2,Law of Love ,45,1069578
 2026-12-16,law-of-love-3,Law of Love,45,689112
+2026-12-16,layak-nalayak,Layak Nalayak,49,669638
+2026-12-16,layak-nalayak-1,Layak Nalayak ,49,828504
 2026-12-16,layak-nalayak-2,Layak Nalayak,49,636029
 2026-12-16,layak-nalayak-3,Layak Nalayak,49,93062
+2026-12-16,legacy,Legacy,100,337792
+2026-12-16,lies-and-legacy-5,Lies and Legacy,50,6213
+2026-12-16,lies-and-legacy-6,Lies and Legacy,50,185
+2026-12-16,lies-legacy,Lies & Legacy,42,13039
 2026-12-16,life-after-divorce,Life After Divorce,47,5427365
+2026-12-16,limit-crossed-1,Limit Crossed,42,876265
+2026-12-16,limit-crossed-2,Limit Crossed,42,609864
+2026-12-16,little-chess-god-1,Little Chess God,56,774671
+2026-12-16,little-chess-god-3,Little Chess God,56,604188
+2026-12-16,little-chess-god-4,Little Chess God,56,1151526
+2026-12-16,little-chess-master,Little Chess Master,45,1125364
+2026-12-16,london-groom-takes-the-bride-2,London Arjun Kadhal Story,54,1695237
 2026-12-16,london-wale-dulhaniya-le-jayenge,London Wale Dulhaniya Le Jayenge,54,106631441
+2026-12-16,london-wale-dulhaniya-le-jayenge-2,London Wale Dulhaniya Le Jayenge,54,1144
+2026-12-16,londonwaado-vahu-lai-gayo,Londonwaado  Vahu Lai Gayo,54,1112
 2026-12-16,looser-damad-bana-billioanire,Loser Damad Bana Billionaire,45,63279272
 2026-12-16,loser-son-in-law-is-a-billionaire-2,Loser Son-in-Law is a Billionaire  ,45,1221682
 2026-12-16,losing-my-virginity-3,Losing My Virginity ,45,351172
+2026-12-16,lost-mani-of-mahabharat,Lost Mani Of Mahabharat,45,2879261
+2026-12-16,love-and-betrayal,Love and Betrayal,42,562705
 2026-12-16,love-and-deceit,Love and Deceit ,42,1057784
+2026-12-16,love-ane-locha,Love Ane Locha,56,1985
+2026-12-16,love-beyond-rebirth,Love Beyond Rebirth,58,1532967
 2026-12-16,love-by-chance-1,Love By Chance,44,2610606
+2026-12-16,love-cocktail,Love Cocktail ,45,1716735
+2026-12-16,love-emergency-1,Love Emergency,55,591548
+2026-12-16,love-emergency-2,Love Emergency,55,668134
+2026-12-16,love-ex-aur-dhokha-1,Love Ex Aur Dhokha,56,1991
+2026-12-16,love-exposed,Love Exposed,45,772335
 2026-12-16,love-gamble,Love Gamble,44,4688617
+2026-12-16,love-gone-wrong,Love Gone Wrong,20,197221
+2026-12-16,love-in-hyderabad,Love in Hyderabad,45,2295051
+2026-12-16,love-in-paris-1,Love In Paris,52,998736
 2026-12-16,love-ka-second-dose,Love Ka Second Dose,25,445325
 2026-12-16,love-kites,Love Kites,43,1631440
+2026-12-16,love-left-to-bleed,Love Left To Bleed,54,347259
+2026-12-16,love-leni-lockdown,Love Leni Lockdown,20,3635
 2026-12-16,love-me-if-you-dare,Love Me if You Dare ,45,1277281
 2026-12-16,love-me-if-you-dare-1,Love Me If You Dare,45,1307310
 2026-12-16,love-me-if-you-dare-3,Love Me If You Dare,45,1253956
 2026-12-16,love-mera-fast-furious,Love Mera Fast & Furious.,45,4140121
+2026-12-16,love-of-life-time,Love of Life Time,59,1044723
 2026-12-16,love-on-delivery,Love on Delivery,45,22735934
+2026-12-16,love-on-duty-2,Love on Duty,55,853173
+2026-12-16,love-refresh-1,Love Refresh,43,615897
+2026-12-16,love-tease-3,Love Tease,43,803586
+2026-12-16,love-tease-4,Love Tease,43,730680
 2026-12-16,love-test-aur-dhokha,Love Test Aur Dhokha,47,49031918
+2026-12-16,love-to-hona-he-tha,Love To Hona He Tha,21,63547
+2026-12-16,love-trap-2,Love Trap,45,1758979
+2026-12-16,love-under-arrest-3,Love Under Arrest,44,516699
 2026-12-16,loving-the-alpha,Loving the Alpha,45,1221363
+2026-12-16,lsd-lash-shadi-aur-drama,"LSD-Lash, Shadi Aur Drama",57,57509
 2026-12-16,lucky-dragon-heavenly-fortune,Lucky Dragon: Heavenly Fortune,74,278017
 2026-12-16,lucky-dragon-heavenly-fortune-2, Lucky Dragon Heavenly Fortune,80,309758
 2026-12-16,ludhiana-to-london,Ludhiana to London,42,15484581
+2026-12-16,ludhiana-to-london-1,Ludhiana To London,42,424962
+2026-12-16,ma-mere-est-la-reine-de-la-mafia,Ma Mère est la Reine de la Mafia,360,1546483
+2026-12-16,maa-naanna-rahasya-jeevitham,Maa Naanna Rahasya Jeevitham ,49,2047683
+2026-12-16,maar-ke-dikha,Maar ke Dikha,20,153419
+2026-12-16,maayam-seithayo,Mayam Seithayo,45,295624
 2026-12-16,madam-dont-run-4,"Madam, Don't Run!",65,750487
 2026-12-16,madam-president-begins,Madam President Begins,45,838570
 2026-12-16,madam-your-ceo-husband-will-save-your-village-2,"Madam, Your CEO Husband Will Save Your Village",74,5737018
+2026-12-16,madam-your-ceo-husband-will-save-your-village-4,"Madam, Your CEO Husband Will Save Your Village",74,18883
 2026-12-16,madam-your-ceo-husband-will-save-your-village-6,Madam your CEO Husband will save your village,74,671625
 2026-12-16,madison-county-picked-up-a-billionaire-2,Madison County picked up a billionaire,80,37237
+2026-12-16,mafia-kings-revenge,Mafia King's Revenge,45,961367
 2026-12-16,mafia-se-mohabbat-1,Mafia se Mohabbat,45,1038258
 2026-12-16,mafia-se-mohobbat,Mafia Se Mohobbat,45,616730
+2026-12-16,mafias-innocent-bride,Mafia's Innocent Bride,45,516279
+2026-12-16,magamuni-the-saviour,Magamuni The Saviour,41,328768
+2026-12-16,magic-kid-rules-the-world,Magic Kid Rules The World,115,2800358
+2026-12-16,magic-world-ka-physics-genius,Magic World Ka Physics Genius,51,5855
+2026-12-16,magical-jeweller-1,Magical Jeweller,50,524209
+2026-12-16,magical-lipstick,Magic Lipstick,45,2763155
+2026-12-16,mahabali-ka-prahaar,Mahabali Ka Prahaar,20,68081
 2026-12-16,maharani,Maharani - The Substitute Bride,47,533882
+2026-12-16,maharani-the-substitute-bride,Maharani - The Substitute Bride,47,661947
+2026-12-16,mahayodha-ka-prahaar,Mahayodha Ka Prahaar,44,2227175
+2026-12-16,main-bhi-buddhu,Main Bhi Buddhu,43,858251
 2026-12-16,major-madam,Major Madam,45,7076246
+2026-12-16,mandi-ka-badshah,Mandi Ka Badshah,20,97108
+2026-12-16,mannin-makan,Mannin Makan,46,949825
+2026-12-16,mannina-maga,Mannina Maga,44,999563
+2026-12-16,mareas-de-blackwood,Mareas de Blackwood,20,4362
+2026-12-16,maro-avatharam-mogudu-bangaram,Maro Avatharam Mogudu Bangaram,45,670113
+2026-12-16,maro-mister-vechau-chhe,Maro Mister Vechau Chhe!,43,1142
 2026-12-16,marriage-a-debt-4,Marriage : A Debt,51,26017
+2026-12-16,marriage-of-lies,Marriage of Lies,62,1208428
 2026-12-16,married-but-available-perfume-and-moon-3,Married But Available: Perfume And Moon,80,106561
+2026-12-16,married-by-chance,Married By Chance,25,142865
 2026-12-16,married-my-boss-by-mistake,Married My Boss by Mistake,47,1644441
+2026-12-16,mass-daddy-leo,Mass Daddy Leo,83,1515260
+2026-12-16,mass-mogudu-1,Mass Mogudu,46,2040804
+2026-12-16,master-vs-billionaire,Master Vs Billionaire,45,640
+2026-12-16,mastermind-buddha,Mastermind Buddha,32,488646
+2026-12-16,math-ka-maharaj,Math ka Maharaj,62,8788310
+2026-12-16,mathe-mungaru,Mathe Mungaru,48,519463
+2026-12-16,may-i-love-you,May I Love You,95,60693
+2026-12-16,mayam-seithayo,Maayam Seithayo,20,19804
+2026-12-16,mechanic-annayya,Mechanic Annayya,48,7480911
 2026-12-16,mechanic-billa-return-of-the-racing-legend,Mechanic Billa: Return of the Racing Legend,43,884484
+2026-12-16,mechanic-brother,Mechanic Brother,48,2439753
+2026-12-16,mental-manadhil,Mental Manadhil,44,402146
+2026-12-16,mera-ashique-bana-zombie,Mera Ashique Bana Zombie,20,29673
+2026-12-16,mera-inteqaam-dekhegi,Mera Inteqaam Dekhegi,52,20114608
+2026-12-16,mera-mister-for-sale,Mera Mister For Sale,43,363
 2026-12-16,mera-pehla-pehla-pyaar,Mera Pehla Pehla Pyaar,45,3782468
 2026-12-16,mera-piya-ghar-aaya,Mera Piya Ghar Aaya,43,6916816
+2026-12-16,meri-broken-family,Meri Broken Family,46,1702985
+2026-12-16,meri-sajni-superstar,Meri Sajni Superstar,52,6020189
+2026-12-16,meu-novo-marido-e-o-rival-bilionario-do-meu-ex,Meu Novo Marido É o Rival Bilionário do Meu Ex,99,824111
+2026-12-16,migrant-workers-love-story-4,Migrant worker's love story,39,125616
+2026-12-16,million-dollar-divorce,Million Dollar Divorce,50,66161
+2026-12-16,million-dollar-mother,Divorcing My Gold Digger Wife,45,2560133
+2026-12-16,million-dollar-mother-1,Million Dollar Mother,45,8399952
 2026-12-16,miracle-of-god-3,Miracle Of God,38,6711291
+2026-12-16,mis-varma,Mis Varma,45,1265629
 2026-12-16,miss-marriage-mayhem,"Miss, Marriage & Mayhem",66,2488425
 2026-12-16,mohabbat-manzil,Mohabbat Manzil,45,2065507
 2026-12-16,mom-of-three-billionaires,Mom of three Billionaires,43,1184304
+2026-12-16,momo-chutni-ka-pyaar,Momo Chutni ka pyaar,20,149096
 2026-12-16,mother-in-law-was-in-a-car-accident,Mother-in-law was in a car accident,35,207718
 2026-12-16,mr-aflatoon,Mr. Aflatoon,50,81
+2026-12-16,mr-billionaires-heart-is-mine,Crorepati ki Contract Wife,45,5443170
 2026-12-16,mr-jee-i-am-not-your-bodyguard,Mr Jee I am not your bodyguard,88,14999960
+2026-12-16,mr-ji-see-clearly-im-your-bodyguard-2,"Mr. Ji, See Clearly, I'm Your Bodyguard",88,1633983
 2026-12-16,mr-ji-see-clearly-im-your-bodyguard-3,"Mr. Ji, See Clearly, I'm Your Bodyguard",88,764322
+2026-12-16,mr-serious-ms-chaos,Mr. Serious & Ms. Chaos,95,12535614
+2026-12-16,mrfu-spoils-his-wife-too-much,Mr.Fu Spoils His Wife Too Much,94,728175
+2026-12-16,mrs-by-mistake,Mrs. by Mistake,47,6018738
+2026-12-16,mrs-golddigger-5,Mrs. Golddigger,49,373
+2026-12-16,mrs-pie-wants-to-return-to-the-countryside,Mrs. Pie Wants To return to the countryside,68,18691080
+2026-12-16,mrsantai-want-you-1,"Mr.Santa,I Want You!",65,108399
+2026-12-16,mujhe-meri-ceo-se-bachao,"Yes Boss, No Boss",46,4472434
+2026-12-16,mumbai-delhi-mumbai,MUMBAI DELHI MUMBAI ,52,4204035
+2026-12-16,mummy-by-mistake,Mummy by Mistake,72,957985
 2026-12-16,murder-at-the-in-laws,Murder at the In-Laws,45,309898
 2026-12-16,murder-in-in-laws-home,Murder in In-Laws Home,45,278841
+2026-12-16,my-2-fiances-3, My 2 Fiances,77,84102
+2026-12-16,my-accidental-husband,My Accidental Husband,43,21056155
+2026-12-16,my-adopted-brother-stole-my-life,My Adopted Brother Stole My Life,54,1457746
 2026-12-16,my-beggar-billionaire-husband,My Beggar Billionaire Husband,45,39203009
 2026-12-16,my-billionaire-ex-wifes-affair,Empire of Betrayal,45,13210983
 2026-12-16,my-boss-is-my-vicky-donor,Boss Daddy,45,4107675
 2026-12-16,my-brother-you-cant-afford-to-mess-with-1,My Brother: You can't afford to mess with,25,185871
+2026-12-16,my-brother-you-cant-afford-to-mess-with-2," My Brother, You Can't Afford to Mess With",60,3945
+2026-12-16,my-ceo-made-me-pregnant,My CEO Made Me Pregnant,46,1141590
 2026-12-16,my-convenience-store,My Convenience Store,98,13134933
+2026-12-16,my-dad-is-a-killer,My Dad Is A Killer,72,968506
+2026-12-16,my-dad-my-hero,My Dad My Hero,51,1376507
 2026-12-16,my-dad-the-boss-1,My Dad: The Boss,45,944371
+2026-12-16,my-dad-the-boss-2,My Dad: The Boss,45,1704605
+2026-12-16,my-dads-got-trillions-of-dollars-in-assets,My dad's got trillions of dollars in assets,80,244905
+2026-12-16,my-dadthe-boss,My Dad:The boss,45,857821
 2026-12-16,my-ex-husbands-breakdown-after-divorce-1,My Ex-Husband's Breakdown After Divorce,90,1629036
 2026-12-16,my-ex-husbands-breakdown-after-divorce-4,My Ex-Husband's Breakdown After Divorce,90,1384827
 2026-12-16,my-fake-billionaire-boyfriend,My Fake Billionaire Boyfriend,45,19741642
+2026-12-16,my-fake-pondatti,My Fake Pondatti,45,3369555
 2026-12-16,my-groom-a-beggar-or-billionaire,My Groom - A Beggar or Billionaire,45,5488364
 2026-12-16,my-groom-a-billionaire-2,My Groom A Billionaire,45,772658
 2026-12-16,my-groom-a-billionaire-3,My Groom A Billionaire,45,1460828
 2026-12-16,my-handsome-bodyguard-4,My Handsome Bodyguard,91,1137705
+2026-12-16,my-husbands-secret-wife-5,My Husband’s Secret Wife,20,28359
+2026-12-16,my-lucky-star-1,My Lucky Star,46,1694598
+2026-12-16,my-lucky-star-3,My Lucky Star,46,757334
+2026-12-16,my-mechanic-brother-runs-the-universe,My Mechanic Brother Runs The Universe,48,41679108
+2026-12-16,my-mechanic-brother-runs-the-universe-3,My Mechanic Brother Runs The Universe,48,27714
+2026-12-16,my-mom-is-a-secret-don,My Mom is a Secret Don,45,8763370
+2026-12-16,my-mother-is-a-mafia-boss,My Mother Is A Mafia Boss,861,24449197
+2026-12-16,my-mothers-lover,My Mother's Lover,44,674988
+2026-12-16,my-secret-billionaire-boyfriend,Billionaire Bana Fake boyfriend,45,126520099
 2026-12-16,my-secret-billionaire-boyfriend-1,Kanden Kathalai,45,2474486
 2026-12-16,my-secret-billionaire-boyfriend-2,My secret Billionaire Boyfriend,45,1561749
+2026-12-16,my-sniper-husband-1,My Sniper Husband,50,207220
+2026-12-16,my-soldier-purushan,My Soldier Purushan,20,27763
 2026-12-16,my-tycoon-husband-spoils-me-5,My Tycoon Husband Spoils Me,97,298201
+2026-12-16,my-undercover-husband-4,My Undercover Husband,44,910307
+2026-12-16,my-wife-behind-bars,My Wife Behind Bars,38,2417826
+2026-12-16,my-wife-chose-the-gym-trainer,My Wife Chose The Gym Trainer,44,376554
+2026-12-16,my-wifes-secret,My Wife's Secret,53,1714280
+2026-12-16,mystery-wala-chef,Mystery Wala Chef,20,209045
+2026-12-16,naa-bharye-naa-shatruvu,Naa Bharye Naa Shatruvu,46,185224
+2026-12-16,naagalogam,Naagalogam,29,198472
+2026-12-16,naagaloka,Naagaloka,29,216326
+2026-12-16,naagamani-the-snake-crown,Naagamani: The Snake Crown,20,56023
+2026-12-16,naaglok-reino-das-serpentes,Naaglok: Reino das Serpentes,29,189692
+2026-12-16,naayagi,Naayagi ,45,242095
+2026-12-16,nakili-doctor,Nakili Doctor,53,473409
+2026-12-16,nanna-fake-hendthi,Nanna Fake Hendthi,45,887944
+2026-12-16,narak-se-hero,Narak Ka Hero,74,1737434
+2026-12-16,neeli-the-vampire-beauty,Neeli: The Vampire Beauty,20,51432
+2026-12-16,neenu-thriller-nanu-killer,Neenu Thriller Nanu Killer,53,332557
+2026-12-16,nene-raju-nene-bichagadu,Nene Raju Nene Bichagadu,43,1931508
+2026-12-16,nenjam-marappathillai,Nenjam Marappathillai,43,2976807
 2026-12-16,nerd-queen,Nerd Queen,45,1850893
+2026-12-16,ninakkai-mathram,Ninakkai Mathram,45,780645
+2026-12-16,ninja,Ninja,52,5424516
+2026-12-16,nishaanebaz-king,Nishaanebaz King,72,670392
+2026-12-16,no-more-mrnice-house-husband,No More Mr.Nice House Husband,46,807368
+2026-12-16,no-way-back,No Way Back,44,9500610
+2026-12-16,noiva-comprada-do-chefao,Noiva Comprada do Chefão,56,1633563
 2026-12-16,not-a-gully-boy,Not a Gully Boy,47,887841
+2026-12-16,not-your-family-man,Not Your Family Man,45,19553686
+2026-12-16,not-your-heir,Not Your Heir,80,4665068
+2026-12-16,notice-period-kadhal,Notice Period Kadhal,45,298551
+2026-12-16,novio-de-alquiler,Novio de Alquiler,991,7753815
+2026-12-16,o-aluno-novo-que-vale-trilhoes,O Aluno Novo que Vale Trilhões,20,40560
+2026-12-16,o-bilionario-esta-atras-do-meu-poder,O Bilionário Está Atrás do Meu Poder,47,275920
+2026-12-16,o-guardiao-do-acervo,O Guardião do Acervo,36,32194
+2026-12-16,obsessed-gold-digger,Obsessed Gold Digger,47,3085156
+2026-12-16,obsessed-with-you,Obsessed With You,74,182199
+2026-12-16,officer-on-duty,Officer On Duty,51,483200
+2026-12-16,oka-paaru-iddaru-devadasulu,Oka Paaru Iddaru Devadasulu,50,338774
+2026-12-16,ondu-delivery-eradu-hrudaya,"Ondu Delivery, Eradu Hrudaya",49,1207289
+2026-12-16,one-forbidden-night,One Forbidden Night,95,2538034
+2026-12-16,one-night-with-the-alpha,One Night with the Alpha,42,2268838
+2026-12-16,onn-cab,Aakhri OTP,48,8650233
 2026-12-16,oops-it-was-my-husband,"Oops, It Was My Husband",45,8771837
 2026-12-16,oops-my-husband-is-mafia-boss,Oops My Husband is Mafia Boss,49,1446361
+2026-12-16,oops-my-husband-is-mafia-boss-1,Oops My Husband is Mafia Boss,49,682800
 2026-12-16,oops-my-husband-is-mafia-boss-2,Oops My Husband is Mafia Boss,49,615509
 2026-12-16,oops-my-husband-is-mafia-boss-3,Oops My Husband is Mafia Boss,49,7119890
 2026-12-16,operation-ex-lover,Operation Ex-Lover,46,6824227
+2026-12-16,oru-second-class-yathra,Oru Second Class Yathra,44,389829
+2026-12-16,oru-sundari-manavatti,Oru Sundari Manavatti,53,1545137
+2026-12-16,palace-secrets,PALACE SECRETS,38,681240
 2026-12-16,paralysed-dulha,Paralysed Dulha,45,3863309
+2026-12-16,pardes-walo-dulho,Pardes Walo Dulho,54,5
+2026-12-16,parents-tears,Parents Tears,49,723953
+2026-12-16,past-ka-secret-link,Past Ka Secret Link,72,1673027
+2026-12-16,pati-ke-arabpati,Pati Ke Arabpati,50,2876
 2026-12-16,patience-will-lead-to-a-brighter-outcome-1,Patience will lead to a brighter outcome,73,1160740
+2026-12-16,patience-will-lead-to-a-brighter-outcome-3,Patience will lead to a brighter outcome ,73,983872
+2026-12-16,pehli-nazar-ka-pyaar,Pehli Nazar Ka Pyaar,43,30431180
 2026-12-16,peony-blossoms,Peony blossoms,80,4558219
+2026-12-16,perfect-house-the-affair,Forbidden Affair,30,506403
+2026-12-16,phir-se-paisa,Dabang Daddy,46,12211654
+2026-12-16,phoolon-ka-taaron-ka-1,Phoolon ka Taaron Ka,45,467568
+2026-12-16,pichaikaran-to-boss,Pichaikaran to Boss,43,1528771
+2026-12-16,pirata-que-nunca-afunda,Pirata que Nunca Afunda,20,125456
 2026-12-16,poor-beggar-billionaire,Poor Beggar Billionaire ,54,2209359
+2026-12-16,power-game,Power Game,45,3246104
+2026-12-16,pranaya-theeram,Pranaya theeram,46,810558
+2026-12-16,pregnancy-ne-banaya-billionaire,Pregnancy Ne Banaya Billionaire,55,13369685
 2026-12-16,pregnant-by-my-boss,Pregnant By My Boss,50,1903601
+2026-12-16,prema-khaidi,Prema Khaidi,44,1104945
+2026-12-16,pretty-thief-lover-of-the-mafia-boss,Pretty Thief Lover of the Mafia Boss,53,5388455
+2026-12-16,pretty-thief-lover-of-the-mafia-boss-1,Pretty Thief Lover of the Mafia Boss,53,621537
+2026-12-16,princesa-de-nieve,Princesa de Nieve,38,16124
+2026-12-16,princess-of-wealth,Princess of Wealth,88,26781
+2026-12-16,protarok-ex,Protarok Ex,56,272216
+2026-12-16,protocolo-sombra-cura-mortal,Protocolo Sombra: Cura Mortal,20,54276
+2026-12-16,protocolo-supremo,Protocolo Supremo,75,163979
 2026-12-16,punarjanm-ghar-ki-hukumat,Punarjanm - Ghar Ki Hukumat ,46,2182863
+2026-12-16,pyaar-aur-andhera,Dhokhe Se mohabbat,45,5472122
+2026-12-16,pyaar-ka-pastry,Secret Billionaire Delivery Lover,45,56256814
 2026-12-16,pyaar-ka-price,Pyaar ka Price,45,66044381
 2026-12-16,pyaar-ka-qatal,Pyaar Ka Qatal,48,8465903
 2026-12-16,pyaar-ke-liye-bana-billionaire,Pyaar Ke Liye Bana Arabpati,41,21140121
 2026-12-16,pyaar-pistol-aur-power,"Pyaar, Pistol aur Power ",43,10027168
+2026-12-16,pyaar-to-hona-hi-tha-1,Pyaar To Hona Hi Tha,48,13841836
 2026-12-16,pyaar-ya-pagalpan,Pyaar Ya Pagalpan,43,8475005
+2026-12-16,qabool-hai,Qabool Hai,53,9249007
+2026-12-16,queens-comeback,Queen's Comeback,50,1303061
+2026-12-16,queens-jackpot-vision,Queen's Jackpot Vision,55,7149966
 2026-12-16,raakasi,Raakasi,46,474136
+2026-12-16,rab-ne-bana-di-galat-jodi,Rab Ne Bana Di Galat Jodi,41,1192361
+2026-12-16,rajavin-parvaiyile,Rajavin Parvaiyile ,42,1294632
+2026-12-16,rajneeti-no-khel,Rajneeti No Khel,40,2921
+2026-12-16,raktbeej-ka-aagman,Raktbeej Ka Aagman,20,54254
+2026-12-16,ravana-mavanda,Ravana Mavanda,44,1042055
 2026-12-16,raw-agent-vs-delivery-boy,Raw Agent vs Delivery Boy,49,2237002
 2026-12-16,raw-agent-vs-delivery-boy-1,Raw Agent vs Delivery Boy,49,1604660
 2026-12-16,real-king-kaun,Real King Kaun?,51,7000965
 2026-12-16,rebirth-hunting-crimes-album-2,Rebirth: Hunting Crimes Album,35,44795
 2026-12-16,rebirth-of-the-citys-mad-doctor,Rebirth of the City's Mad Doctor,100,672874
+2026-12-16,reborn-as-kid-dads-own-mastermind,Reborn as Kid,34,4780989
+2026-12-16,reborn-the-doctors-second-chance-at-love,Reborn- The Doctor's Second Chance at Love,83,1195460
+2026-12-16,reborn-to-save-my-wife,Reborn To Save My Wife,214,231262
 2026-12-16,reborn-to-the-1970s,Reborn to the 1970s,98,2056682
+2026-12-16,red-flag-husband,Red Flag Husband,51,121526
+2026-12-16,regret-of-the-divine,Regret of the Divine,39,3001425
+2026-12-16,rei-odiado-de-marte,Rei Odiado de Marte,20,34893
+2026-12-16,rent-a-boyfriend,Rent A Boyfriend,991,33629968
 2026-12-16,rented-husband,Rented Husband,46,197132707
 2026-12-16,rented-husband-4,Rented Husband,46,144044
+2026-12-16,return-for-revenge-1,Return For Revenge,40,896590
+2026-12-16,return-gift,Return Gift ,42,1394306
+2026-12-16,return-of-a-legend,Return of a Legend,45,1247517
+2026-12-16,return-of-heiress,Return of Heiress,45,2547377
 2026-12-16,return-of-the-missing-son,Return of the Missing Son,37,1200335
 2026-12-16,return-of-the-pearl-heiress,Return of the Pearl Heiress,87,2545487
+2026-12-16,return-of-the-racing-king,Return Of The Racing King,53,6844316
 2026-12-16,revenge-from-a-gold-digger,Revenge from a Gold Digger,45,3768284
+2026-12-16,revenge-of-chanakya-1,Revenge Of Chanakya,51,760586
 2026-12-16,revenge-of-chanakya-3,Revenge of Chanakya,56,803909
+2026-12-16,revenge-of-xxl-husband-1,Revenge of XXL Husband,45,763134
+2026-12-16,revenge-of-xxl-husband-2,Revenge of XXL Husband,45,1386448
+2026-12-16,rey-odiado-de-marte,Rey Odiado de Marte,20,7387
 2026-12-16,rich-kid-poor-family,Rich Kid Poor Family,45,6055380
+2026-12-16,rise-of-the-beast-king,Rise of the Beast King,64,11408
+2026-12-16,rise-of-the-sword-king,Rise of the Sword King,71,5103014
+2026-12-16,rishte-restart,Rishte Restart,48,15297819
+2026-12-16,robo-a-mi-novio,Robó a mi Novio,1111,4463307
+2026-12-16,rocket-tycoon-1,Rocket Tycoon,51,968781
+2026-12-16,rocketwala-billionaire-1,Rocketwala Billionaire,51,749720
 2026-12-16,romance-with-my-vampire-brother-4,Romance With My Vampire Brother,69,191794
 2026-12-16,romantic-reddy,Romantic Reddy,37,885515
+2026-12-16,roubaram-o-sol,Roubaram o Sol,50,223295
+2026-12-16,rowdy-ramulamma,Rowdy Ramulamma,43,3318986
+2026-12-16,royal-affair-2,Royal Affair ,25,576836
 2026-12-16,royal-betrayal,Royal Betrayal,45,5299151
+2026-12-16,royal-betrayal-3,Royal Betrayal,45,309994
+2026-12-16,royal-ghudsawar,Royal Ghudsawar,130,3027713
+2026-12-16,royal-prince-returns-1,Royal Prince Returns,42,1469534
+2026-12-16,royal-prince-returns-2,Royal Prince Returns,42,1134807
+2026-12-16,royal-strangers-2,Royal Strangers,48,372867
+2026-12-16,royal-village-girl,Royal Village Girl,43,2217232
+2026-12-16,royal-village-girl-1,Royal Village Girl,43,2514704
+2026-12-16,rudra-simha,Rudra Simha,20,12721
 2026-12-16,rudraroop-revenge-of-richierich-sons,Rudraroop - Revenge of Richierich Sons,47,5854502
+2026-12-16,rudraroop-revenge-of-richierich-sons-2,Rudraroop - Revenge of Richierich Sons,47,364015
 2026-12-16,rudraroop-revenge-of-richierich-sons-3,Rudraroop - Revenge of Richierich Sons,47,264262
+2026-12-16,saas-ko-shock,Saas Bahu aur Drama,60,1096284
+2026-12-16,sakalakala-vaidya,Sakalakala Vaidya,50,684022
+2026-12-16,sakshi-par-hamla,Sakshi Par Hamla,46,656573
+2026-12-16,samajavaragamana,Samajavaragamana,45,305636
+2026-12-16,samandar-ka-badshah,Samandar Ka Badshah,66,112963
 2026-12-16,sangeet-ka-phoenix,Sangeet ka Phoenix,51,1736
+2026-12-16,sangue-de-ouro-o-despertar-do-soberano,Sangue de Ouro: O Despertar do Soberano,30,33721
+2026-12-16,sanskari-daku,Sanskari Daku,60,634020
+2026-12-16,sarfira-ameerzada,Sarfira Ameerzada,49,3830985
 2026-12-16,sarphira-saiyaara,Sarphira Saiyara,42,3430472
 2026-12-16,sasural-murder-ka-1,Sasural Murder Ka,45,262696
+2026-12-16,sauda-biwi-ka,Sauda Biwi Ka,20,248363
+2026-12-16,saving-prince-charming,Saving Prince Charming,49,33639507
+2026-12-16,saving-prince-charming-1,Saving Prince Charming,49,1141601
+2026-12-16,saving-prince-charming-2,Saving Prince Charming,49,1070557
 2026-12-16,saviour-piya,Saviour Piya,45,11435071
+2026-12-16,say-i-love-you-when-we-meet-again-3,Say I Love You When We Meet Again,73,566696
+2026-12-16,say-you-remember-say-you-love-3,"Say You Remember, Say You Love",68,143582
+2026-12-16,say-you-remember-say-you-love-5,"Say You Remember, Say You Love ",68,88159
+2026-12-16,school-of-the-dead,School Of The Dead,55,61635
+2026-12-16,second-class-billionaire,Second Class Billionaire,51,3122576
+2026-12-16,second-spark-in-my-life,Second Spark in My Life,53,7546937
+2026-12-16,secret-adhikaari,Secret Adhikaari,50,589602
+2026-12-16,secret-billionaire-villager-1,Secret billionaire Villager,45,630016
+2026-12-16,secret-chronicles-of-the-republic, Secret Chronicles of the Republic,70,4768
+2026-12-16,secret-don-1,Secret Don,103,532134
+2026-12-16,secret-heartbeat,Secret Heartbeat,20,104355
 2026-12-16,secret-husband-3,MY MYSTERIOUS PATIDEV,45,9979723
 2026-12-16,secret-legend-1,Secret Legend,41,1106984
+2026-12-16,secret-legend-2,Secret Legend,41,1087224
+2026-12-16,secret-legend-4,Secret Legend,41,1848618
 2026-12-16,secret-mrs-ceo,Secret Mrs CEO,45,55764376
 2026-12-16,secret-mrs-ceo-1,Secret Mrs CEO,45,2288390
+2026-12-16,secret-rajkumar,Secret Rajkumar,42,2336754
+2026-12-16,secret-shailoo,Secret Shailoo,48,309273
+2026-12-16,secret-srimanthudu,Secret Srimanthudu,45,1898267
+2026-12-16,segredos-a-luz-do-neon-vermelho,Segredos à Luz do Neon Vermelho,22,53100
+2026-12-16,seven-wonders,Seven Wonders,74,3338306
+2026-12-16,shaadi-by-mistake,Shadi by Mistake,46,5693521
+2026-12-16,shaadi-goals-101,Shaadi Goals 101,45,2282659
+2026-12-16,shadow-protocol-the-cleaners-cure,Shadow Protocol : The Cleaner's Cure,55,591389
+2026-12-16,shani-ka-pratisodh,SHANI KA PRATISODH,20,74085
+2026-12-16,shani-the-dark-destiny,SHANI — The Dark Destiny,20,50234
+2026-12-16,sharabi-fighter-1,Sharaabi Fighter,45,34908817
 2026-12-16,she-called-him-uncle,She Called Him Uncle,41,5826676
+2026-12-16,she-is-a-billionaire,She Is A Billionaire,45,16186549
+2026-12-16,she-refused-the-don-1,She Refused the Don,65,1683103
+2026-12-16,shehzaada,Shehzaada,44,5775777
+2026-12-16,shraapit-apsara,Shraapit Apsara,23,91042
+2026-12-16,shraapit-rajkumar,Shraapit Rajkumaar,22,381109
 2026-12-16,silent-power,Dabangg Damad,45,25357873
+2026-12-16,silent-revenge,Silent Revenge,45,1375762
+2026-12-16,simhasanam,Simhasanam,45,997437
 2026-12-16,sinful-love,Sinful Love,45,6589383
 2026-12-16,sinful-ties,Veil of Vows,45,2918735
+2026-12-16,siraa-arsh-al-sharikah,Siraa' Arsh Al-Sharikah,49,5248
+2026-12-16,sitaron-ka-raja,Sitaron Ka Raja,65,40916
+2026-12-16,skeleton-king-game-over,Skeleton King: Game Over!,40,5039
+2026-12-16,snow-princess-and-a-fiery-phoenix,Snow Princess and a Fiery Phoenix,45,516220
+2026-12-16,sold-to-the-djinn,Sold to the Djinn,45,10061105
 2026-12-16,sold-to-underworld,Sold To Underworld,45,7858714
+2026-12-16,son-of-an-mp-1,SON OF AN MP,46,300172
+2026-12-16,son-of-don,Son of Don,43,483770
 2026-12-16,special-ops-commander,Special OPS Commander,99,2941454
 2026-12-16,star-moon-romance-rejected-and-reborn-as-alpha-4,Star Moon Romance: Rejected And Reborn As Alpha,79,120813
+2026-12-16,star-moon-romance-rejected-reborn-as-alpha,Star Moon Romance: Rejected & Reborn as Alpha ,79,142439
+2026-12-16,step-sister-stole-my-diamond-empire-2,Lupenreine Rache,50,54695
+2026-12-16,stop-pretending-miss-gu-will-expose-everything-3,Stop Pretending! Miss Gu will Expose Everything,87,147182
+2026-12-16,substitute-bride,Substitute Bride,88,14650
+2026-12-16,sugar-daddy,Sugar Daddy,46,5004317
+2026-12-16,super-badshah,Super Badshah,47,5099825
+2026-12-16,super-dad-sunil-tyagi,Super Dad Sunil Tyagi,47,10323174
+2026-12-16,super-surya,Super Surya,46,873419
 2026-12-16,supreme-5,Supreme,96,125278012
+2026-12-16,supreme-billionaire,Supreme Billionaire,43,26396194
+2026-12-16,supreme-grandmaster,Supreme Grandmaster,55,9981520
 2026-12-16,supreme-lord,Supreme Lord,98,839819
 2026-12-16,supreme-master-asks-you-to-believe-in-science-1,Supreme Master Asks You to Believe in Science,89,2164535
 2026-12-16,supreme-master-asks-you-to-believe-in-science-3,Supreme Master Asks You to Believe in Science,89,1253521
+2026-12-16,suryagarh-2050,Suryagarh 2050,38,438159
+2026-12-16,taaza-taaza-kharbein,Taaza Taaza Khabrein,47,3427159
+2026-12-16,tadap-5,Tadap,50,2192237
 2026-12-16,talent-in-the-shadows,Talent in the Shadows,40,3125577
+2026-12-16,tapri-no-sheth,Tapri No Sheth!,45,456
+2026-12-16,taxi-driver-1,Taxi driver,41,759812
+2026-12-16,taxi-king-1,Taxi King,48,1099516
+2026-12-16,tea-stall-to-marriage-hall-2,Tea Stall To Marriage Hall,43,1302538
+2026-12-16,teacher-vs-billionaire-1,Teacher Vs Billionaire ,45,985
+2026-12-16,techie-wife-her-romeo,Techie Wife & Her Romeo,49,636987
+2026-12-16,tedhi-medhi-kahani,Tedhi Medhi Kahani,24,764923
+2026-12-16,thanthonni-the-rebel,Thanthonni: The Rebel,48,2866735
+2026-12-16,the-18-year-old-is-my-grandpa,The 18 Year Old is My Grandpa,46,2752784
+2026-12-16,the-arrival,The Arrival,46,753979
+2026-12-16,the-arrival-of-a-young-lady,The arrival of a young lady,76,225022
+2026-12-16,the-arrival-of-the-young-lady-1,The Arrival of the Young Lady,76,6312
+2026-12-16,the-awakening,The Awakening,46,10773536
+2026-12-16,the-awakening-2,The Awakening,46,560391
+2026-12-16,the-awakening-4,The Awakening ,46,793489
+2026-12-16,the-awakening-6,The Awakening,46,572434
+2026-12-16,the-bads-of-boardroom-2,The Ba***ds of Boardroom,49,4356270
+2026-12-16,the-beggar-prince,THE BEGGAR PRINCE,100,809450
+2026-12-16,the-big-bull-returns,Share Bazaar Ka Secret Billionaire,45,19779246
+2026-12-16,the-big-shots-wife,The Big Shot’s Wife,42,1740517
+2026-12-16,the-billionaire-behind-bars-4,The Billionaire Behind Bars,41,3033177
+2026-12-16,the-billionaire-behind-bars-7,The Billionaire Behind Bars,41,271
+2026-12-16,the-billionaire-father-in-laws-revenge,The Billionaire Father-in-Law's Revenge,48,2250127
+2026-12-16,the-billionaire-in-disguise,The Billionaire in Disguise,184,5554955
 2026-12-16,the-billionaire-servant,The Billionaire Servant,46,4194965
+2026-12-16,the-billionaire-waiter-she-dumped,The Billionaire Waiter She Dumped,41,16158512
+2026-12-16,the-billionaire-wife-returns,The Billionaire Wife Returns,46,23017194
+2026-12-16,the-billionaires-accidental-wife,The Billionaire’s Accidental Wife,45,2489697
+2026-12-16,the-billionaires-deal-2,The Billionaire's Deal ,62,1364596
+2026-12-16,the-billionaires-deal-3,The Billionaire's Deal,62,1788590
 2026-12-16,the-billionaires-ex,The Billionaire’s Ex,46,15120120
 2026-12-16,the-billionaires-fake-boyfriend,My Secret Billionaire Boyfriend,45,3611772
+2026-12-16,the-billionaires-ice-queen-1,The Billionaire's Ice Queen,140,835606
 2026-12-16,the-billionaires-revange,The Billionaire's Revange,45,348190
+2026-12-16,the-billionaires-revenge,The Billionaire's Revenge,45,591038
+2026-12-16,the-billionaires-second-chance-love,The Billionaire's Second Chance Love,51,131407
+2026-12-16,the-blackwood-creek,The Blackwood Creek,40,141739
+2026-12-16,the-blind-husbands-revenge,The Blind Husband's Revenge,48,9513102
+2026-12-16,the-bowl-that-prints-money,The Bowl That Prints Money,53,2097830
 2026-12-16,the-boy-who-beat-the-board,The Boy Who Beat The Board,45,15364987
 2026-12-16,the-broken-billionaire,The Broken Billionaire ,45,102162184
+2026-12-16,the-broken-billionaire-4,The Broken Billionaire,45,2379613
+2026-12-16,the-ceo-intern,The Intern Who Owns The Company,40,1235351
 2026-12-16,the-ceo-she-ignored-1,The CEO She Ignored ,44,1408052
 2026-12-16,the-ceo-she-ignored-2,The CEO She Ignored,44,1049256
+2026-12-16,the-ceos-favorite,The CEO’s Favorite,45,4993554
 2026-12-16,the-ceos-secret-wife,The CEO’s Secret Wife,45,14818830
 2026-12-16,the-chief,The Chief,45,21209285
 2026-12-16,the-chosen-one,The Chosen One,45,10223216
+2026-12-16,the-chosen-survivor,The Chosen Survivor,66,31673
+2026-12-16,the-couple-came-from-hell-1,The Couple Came From Hell,50,252112
+2026-12-16,the-couple-came-from-hell-2,The Couple Came from Hell,50,190841
+2026-12-16,the-crowned-consort-of-the-empress,The Crowned Consort Of The Empress,60,29616
+2026-12-16,the-cursed-prince,The Cursed Prince ,26,278481
+2026-12-16,the-dark-emperor,The Dark Emperor,105,2366415
+2026-12-16,the-daughter-in-law-who-married-far-away,The Daughter-in-Law Who Married Far Away,30,361616
+2026-12-16,the-daughter-in-law-who-married-far-away-2,The Daughter-in-Law Who Married Far Away,30,148935
+2026-12-16,the-deadshot-sniper,The Deadshot Sniper,11,38271
+2026-12-16,the-dna-that-broke-everything,The DNA That Broke Everything,44,7034525
+2026-12-16,the-doctor-billionaire-battle,The Doctor Billionaire Battle,20,361185
+2026-12-16,the-dog-date-1,The Dog Date,56,924321
+2026-12-16,the-dog-date-mix-up,The Dog Date Mix-Up,56,13833480
+2026-12-16,the-dragon-returns-to-his-homeland-3,The Dragon Returns to His Homeland ,69,163642
 2026-12-16,the-end-of-us,The End of Us,45,5887772
+2026-12-16,the-end-of-us-2,The End of us,45,6443278
+2026-12-16,the-end-of-us-3,The End of Us,45,10830628
+2026-12-16,the-fearless-father,The Fearless Father,47,940276
 2026-12-16,the-female-lead-is-the-strongest-mouthpiece-substitute-2,The Female Lead is the Strongest Mouthpiece Substitute,80,474300
+2026-12-16,the-fifth-clan,The Fifth Clan,25,48842
 2026-12-16,the-final-badla,The Final Badla,43,7252298
+2026-12-16,the-final-betrayal-10,The Final Betrayal,96,28447
 2026-12-16,the-final-betrayal-4,Final Betrayal,46,3072455
 2026-12-16,the-final-waris,The Final Waris,48,8627826
+2026-12-16,the-flash-marriage-husband-is-a-billionaire,Sorry Not a Gold Digger,45,189520654
+2026-12-16,the-fraud-genius,The Fraud Genius,64,4461416
+2026-12-16,the-future-is-streaming,The Future Is Streaming,45,14455326
 2026-12-16,the-girl-who-chases-the-wind,The Girl Who Chases the Wind,44,179011
+2026-12-16,the-great-indian-cook,The Great Indian Cook,43,1274976
+2026-12-16,the-greatest-game-changer,The Greatest Game Changer,45,7136682
+2026-12-16,the-hacker-jamaai,The Hacker Jamaai,52,8229080
+2026-12-16,the-hacking-game,The Hacking Game,40,103488
+2026-12-16,the-healers-secret,The Healer's Secret,48,5726498
+2026-12-16,the-hidden-dragon-returns-to-the-village,The Hidden Dragon Returns to the Village,81,866620
+2026-12-16,the-hidden-hero-1,The Hidden Hero,45,2182502
+2026-12-16,the-hidden-hero-3,The Hidden Hero,45,1525990
+2026-12-16,the-hidden-iron-king,The Hidden Iron King,59,2135083
 2026-12-16,the-hidden-king,The Hidden King,44,22543619
+2026-12-16,the-hidden-king-2,The Hidden King,44,646782
 2026-12-16,the-hidden-king-3,The Hidden King,44,411472
+2026-12-16,the-hidden-king-5,The Hidden King ,63,2264828
+2026-12-16,the-honeymoon-saga-1,Avalum Naanum,50,1294453
+2026-12-16,the-house-she-inherited,The House She Inherited,55,34089
+2026-12-16,the-ice-queen-chose-a-delivery-guy-1,The Ice Queen Chose a Delivery Guy,91,711857
 2026-12-16,the-immortal-emperor-returns,The Immortal Emperor Returns,100,2061205
 2026-12-16,the-immortal-emperor-returns-my-wife-pulled-out-my-oxygen-tube,The Immortal Emperor Returns My Wife Pulled Out My Oxygen Tube,100,688662
+2026-12-16,the-karate-legend,The Karate Legend,48,4712722
+2026-12-16,the-king-of-network-marketing,The King of Network Marketing,46,1334495
 2026-12-16,the-last-goodbye,Ek Galat Fehmi,40,13770736
 2026-12-16,the-last-recipe-2,The Last Recipe,45,541000
+2026-12-16,the-last-recipe-3,The Last Recipe,45,300072
+2026-12-16,the-little-boy,The Little Boy ,47,919790
+2026-12-16,the-little-pool-master,The Little Pool Master,45,19638849
 2026-12-16,the-long-road-of-the-world,The Long Road Of The World,52,622982
+2026-12-16,the-lost-heir-rises-2,The Lost Heir Rises,45,309274
+2026-12-16,the-lost-prince,The Lost Prince,46,5809075
+2026-12-16,the-love-that-kills-1,The Love That Kills,30,270522
 2026-12-16,the-love-that-kills-4,The Love that Kills,30,364746
 2026-12-16,the-magical-husband-3,The Magical Husband,49,1560296
 2026-12-16,the-magical-shepherd,The Magical shepherd,76,18752043
+2026-12-16,the-man-with-no-mercy,Hidden CEO Returns,45,1686968
+2026-12-16,the-mistaken-child,The Mistaken Child,45,10157281
 2026-12-16,the-mistaken-girl,The Mistaken Girl,45,24544878
+2026-12-16,the-monk-man,The Monk Man,45,1893637
+2026-12-16,the-monster-i-married,The Monster I Married,20,101468
 2026-12-16,the-mysterious-master-chef,The Mysterious Master Chef 🌶️,36,108936104
+2026-12-16,the-night-ceo,The Night CEO,43,2393180
+2026-12-16,the-olympic-generation-of-ball-gods,The Olympic generation of ball gods,57,752791
+2026-12-16,the-outcast-wizard-claims-her-body-soul-1,Der Seelenfresser,25,29716
+2026-12-16,the-poet-who-built-an-empire,The Poet Who Built an Empire,82,1417574
+2026-12-16,the-pregnant-king,The Pregnant King,50,230923
+2026-12-16,the-queen-of-the-mehfil,The Queen of the Mehfil,47,2123778
 2026-12-16,the-queens,The Queens,36,555019
+2026-12-16,the-queens-second-fate,The Queen's Second Fate,75,329116
+2026-12-16,the-raven-kings-bride,The Raven King's Bride,49,911314
+2026-12-16,the-real-accidental-waaris,The Real Accidental Waaris,50,2014446
+2026-12-16,the-real-deal-1,The Real Deal,45,455287
 2026-12-16,the-return-of-the-kingtriumphant-return,The Return of the King：Triumphant Return,87,267110
+2026-12-16,the-return-of-the-ultimate-mom,The Return of the Ultimate Mom,60,1485023
+2026-12-16,the-rise-begins-with-perspective,The Rise Begins With Perspective,75,2054702
+2026-12-16,the-rising-son-from-shame-to-supremacy,The Rising Son - From Shame to Supremacy,52,7439075
+2026-12-16,the-rogue-king,The Rogue King,47,10270193
+2026-12-16,the-royal-betrayal,The Royal Betrayal,45,346121
+2026-12-16,the-royal-betrayal-1,THE ROYAL BETRAYAL,45,391793
+2026-12-16,the-royal-outsider,The Royal Outsider,103,940249
+2026-12-16,the-royal-secret,The Royal Secret,45,20162452
+2026-12-16,the-scars-from-the-past,The Scars From the Past,30,117931
+2026-12-16,the-sea-kings-bride-4,The Sea King’s Bride,45,51795
+2026-12-16,the-second-beggining,The Second Beginning,48,627689
+2026-12-16,the-second-promise,The Second Promise,51,1172425
+2026-12-16,the-secret-king-revenge-of-betrayed-husband-2,GEHEIMER KÖNIG: RACHE DES BETROGENEN MANNES,100,300654
+2026-12-16,the-secret-of-kimi,The Secret of Kimi,84,5773471
+2026-12-16,the-secret-son-of-a-trillionaire,The Secret Son of a Trillionaire,63,3589115
+2026-12-16,the-secret-yoddha-returns,The Secret Yoddha Returns,12,84474
+2026-12-16,the-shadow-king,The Shadow King,48,8024750
 2026-12-16,the-shadows-counter-attack-4,The Shadows Counter attack ,31,148523
+2026-12-16,the-shakthi-secret,The Shakthi Secret,49,1909549
 2026-12-16,the-silent-billionaire,The Silent Billionaire,42,4598014
+2026-12-16,the-silent-bull,The Silent Bull,41,990096
+2026-12-16,the-silent-lie,The Silent Lie,42,832845
+2026-12-16,the-solar-outcast-rebirth-of-the-eclipse,The Solar Outcast: Rebirth of the Eclipse,36,393698
+2026-12-16,the-spoiled-billionaire,The Spoiled Billionaire ,100,5206193
 2026-12-16,the-substitute-bride-2,The Substitute Bride,88,2087565
 2026-12-16,the-substitute-bride-unveiling-her-countless-secrets-1,The Substitute Bride: Unveiling Her Secrets,85,694380
 2026-12-16,the-substitute-bride-unveiling-her-countless-secrets-3,The Substitute Bride: Unveiling Her Countless Secrets,85,1637755
+2026-12-16,the-sweeper-billionaire-1,The Sweeper Billionaire ,51,2149948
+2026-12-16,the-sweeper-billionaire-2,The Sweeper Billionaire,51,12772138
 2026-12-16,the-ultimate-boss,The Ultimate Boss,48,106566988
+2026-12-16,the-ultimate-payback,The Ultimate Payback,40,1160583
 2026-12-16,the-ultimate-return,The Ultimate Return,52,27418497
+2026-12-16,the-ultimate-return-1,The Ultimate Return,52,1174492
+2026-12-16,the-ultimate-return-3,The Ultimate Return,52,1157597
 2026-12-16,the-ultimate-yoddha,The Ultimate Yoddha,40,7830721
+2026-12-16,the-undercover-bodyguard,The Undercover Bodyguard,50,9366415
+2026-12-16,the-undercover-lady-ceo-2,The Undercover Lady CEO,48,2151136
+2026-12-16,the-undercover-lady-ceo-3,The Undercover Lady CEO,48,2011110
+2026-12-16,the-underworld-teacher-returns,The Underworld Teacher Returns,46,2274228
+2026-12-16,the-unyielding-peasant-wang-xiaoer,The Unyielding Peasant Wang Xiaoer,50,832420
+2026-12-16,the-vampire-kings-cursed-bride,The Vampire King's Cursed Bride,38,1225580
+2026-12-16,the-warlords-revenge,The Warlord's Revenge,77,128844
+2026-12-16,the-westward-1,The Westward ,106,2368724
+2026-12-16,the-westward-anime-season-1,The Westward Anime Season 1,16,16125
+2026-12-16,the-westward-anime-season-1-1,The Westward Anime Season 1,16,8086
+2026-12-16,the-westward-anime-season-2-2,The Westward Anime Season 2,22,6479
+2026-12-16,the-whole-country,The Whole Country,97,51930
+2026-12-16,the-wife-behind-the-empire,The Wife Behind the Empire,45,6893446
+2026-12-16,the-wolf-queen-of-the-vampire-king-2,Die Wolfskönigin,340,891860
+2026-12-16,the-wonderful-life-after-a-flash-marriage-1,The Wonderful Life After a Flash Marriage ,62,212901
+2026-12-16,the-wrong-womb,The Wrong Womb,45,7443012
 2026-12-16,the-wronged-husband,The Wronged Husband,45,3051234
+2026-12-16,theo-the-last-weaver,My Useless Husband is actually a God,55,1957653
+2026-12-16,they-chose-the-wrong-enemy,They Chose the Wrong Enemy,42,2347493
+2026-12-16,they-humiliated-the-billionaires-parents,They Humiliated the Billionaire's Parents,45,130796
+2026-12-16,they-lost-him-forever,They Lost Him Forever,61,506665
 2026-12-16,this-girl-is-a-martial-master,This Girl Is a Martial Master,73,1671980
 2026-12-16,this-girl-is-a-martial-master-2,This Girl Is a Martial Master,73,573043
+2026-12-16,this-medical-saint-is-not-to-be-provoked-2,This Medical Saint is Not to Be Provoked ,62,408224
+2026-12-16,this-time-she-knows,"This Time, She Knows",81,580561
 2026-12-16,three-elder-brothers,Three Elder Brothers,25,361743
+2026-12-16,three-lives-ring-4,Three Lives Ring,70,169455
+2026-12-16,thudakam-20,Thudakam 2.0,51,997787
 2026-12-16,thugs-of-ghaziabad-1,Thugs of Ghaziabad,52,642216
+2026-12-16,time-travel-delivery-boy,Time Travel Delivery Boy,20,85812
+2026-12-16,time-traveling-cute-baby-1,Time Traveling Cute Baby,90,397672
+2026-12-16,time-travelling-cute-baby,Time-Travelling Cute Baby,90,502543
 2026-12-16,too-heavy-to-handle-1,Too Heavy To Handle,48,623014
+2026-12-16,too-late-to-love,Too Late To Love,61,1046368
 2026-12-16,toofani-bodyguard,Toofani Bodyguard,46,40955894
+2026-12-16,toofani-bodyguard-1,Toofani Bodyguard ,46,673423
 2026-12-16,toot-gaya-rakhi-ka-bandhan,Toot Gaya Rakhi Ka Bandhan,45,1731077
+2026-12-16,toxic-love-story,Toxic Love Story,44,879706
 2026-12-16,travel-back-in-time-1991-4,Travel Back in Time 1991,102,105349
+2026-12-16,triplets-one-billionaire-pilot-one-secret-2,Drillinge über den Wolken,100,563635
 2026-12-16,true-and-false-dragon-commander,True and False Dragon Commander,81,10951684
+2026-12-16,true-and-false-dragon-commander-2,True and False Dragon Commander,81,253960
+2026-12-16,tuition-diairies,Tuition Diairies,26,51048
+2026-12-16,tum-woh-nahi,Tum Woh Nahi,46,1422820
+2026-12-16,twin-trouble-love,Judwa Billionaire,45,3016804
 2026-12-16,ultimate-boxer,Ultimate Boxer,45,8303430
 2026-12-16,ultimate-dangal,Ultimate Dangal,38,2019829
+2026-12-16,ultimate-hacker-ro-hamlo,Ultimate Hacker Ro Hamlo,42,1
+2026-12-16,ultimate-hacker-vs-billionaire,Ultimate Hacker vs Billionaire,42,963
+2026-12-16,ultimate-hacker-vs-billionaires-4,Ultimate Hacker vs Billionaires,42,312196
 2026-12-16,ultimate-love-1,Billionaire Beggar,54,2459857
 2026-12-16,ultimate-love-2,Ultimate Love,54,2223438
+2026-12-16,ultimate-minister,Ultimate minister,48,2271336
+2026-12-16,ultimate-minister-1,Ultimate Minister,48,350656
+2026-12-16,ultimate-minister-4,Ultimate Minister,48,339143
+2026-12-16,ultimate-revenge,Ultimate Revenge,45,1625145
+2026-12-16,unknown-connection-3,Unknown Connection,45,795867
+2026-12-16,unknown-connection-4,Unknown Connection,45,1061813
+2026-12-16,unnodu-naan-irundhal,Unnodu Naan Irundhal,46,924504
+2026-12-16,unwed-but-pregnant-an-unexpected-husband-4,Unwed but Pregnant An Unexpected Husband,50,354109
 2026-12-16,use-and-throw-boyfriend,Use and Throw Boyfriend,45,2646173
+2026-12-16,vaidya-se-daitya,Vaidya se Daitya,45,6407044
 2026-12-16,vamperifica-2,Vamperifica,29,35821
+2026-12-16,vana-raja,Vana Raja,27,300526
+2026-12-16,vanarajan,Vanarajan,27,234478
+2026-12-16,vanaraju,Vanaraju,27,607274
+2026-12-16,varisu-the-prince-returns,Varisu : The Prince Returns,40,2110854
 2026-12-16,vash-aur-vinaash,Vash aur Vinaash,41,1843116
+2026-12-16,veera-purushan,Veera Purushan,46,492289
+2026-12-16,vimaanamlo-aadapilla,Vimaanamlo Aadapilla,45,459950
+2026-12-16,viral-stars,Viral Stars,39,118270
+2026-12-16,vishwamitra-ka-pratisodh,VISHWAMITRA KA PRATISODH,20,170445
+2026-12-16,vision-unleashed-the-forgotten-master,The forgotten Master,45,129897
+2026-12-16,vivegam-return-of-the-racing-king,Vivegam - Return of the Racing King,53,630024
+2026-12-16,volt-raja,Volt Raja,54,1022350
 2026-12-16,waiting-for-love-2,Waiting for Love ❤️,45,3437644
 2026-12-16,waiting-for-love-4,Waiting for Love ❤️,45,1920384
+2026-12-16,war-god-ki-wapasi,War God Ki Wapasi,44,22599509
+2026-12-16,waris-ki-ghar-wapsi,Waris Ki Ghar Wapsi,45,2477272
+2026-12-16,waspada-perceraian-dimulai,Waspada! Perceraian Dimulai,50,10221
+2026-12-16,wasseypur-ka-mafia,Wasseypur Ka Mafia,46,659562
+2026-12-16,watan-ka-sauda,Forgotten Hero,45,999582
 2026-12-16,we-the-emperor,"We, the Emperor",90,29763763
+2026-12-16,wheelchair-wale-ki-contract-dulhaniya,Wheelchair Wale Ki Contract Dulhaniya,38,36968
+2026-12-16,when-a-billionaire-met-a-mafia-family-on-a-train,When a Billionaire Met a Mafia Family On a Train,44,399282
+2026-12-16,when-silence-breaks-1,When Silence Breaks,45,1559214
+2026-12-16,when-soulmates-meet-again,When Soulmates meet again,45,548604
 2026-12-16,when-soulmates-meet-again-1,When soulmates meet again,45,588767
+2026-12-16,when-soulmates-meet-again-3,When Soulmates Meet Again,45,589107
+2026-12-16,where-love-fades-away,Where Love Fades Away,31,127497
+2026-12-16,where-love-fades-away-2,Where Love Fades Away,31,332980
+2026-12-16,who-killed-my-bride,Who Killed My Bride?,61,1150169
 2026-12-16,why-must-the-boss-contractually-marry-3,Why Must the Boss Contractually Marry,81,255070
+2026-12-16,wife-on-papers,Wife on Papers,45,2553526
+2026-12-16,women-can-hold-up-half-the-sky-3, Women Can Hold Up Half The Sky,82,161332
+2026-12-16,x-ray-aankhon-wala-saiyaan,X Ray Aankhon Wala Saiyaan,40,3889269
 2026-12-16,ye-ishq-nhi-asaan,Ye Ishq nhi asaan,44,3834169
+2026-12-16,ye-meri-zameen-hai,Ye Meri Zameen Hai,20,100748
 2026-12-16,you-are-like-a-star,You Are Like a star,80,2865883
+2026-12-16,you-are-like-the-wind-passing-by-my-pillow-3,You Are like the Wind Passing by My Pillow,77,221925
+2026-12-16,you-are-like-the-wind-passing-by-my-pillow-4,You Are Like The Wind Passing by My Pillow ,78,50877
 2026-12-16,you-are-mine-1,Big Bull Hai Mera Aashiq,44,2363986
 2026-12-16,you-are-the-only-one-in-the-world,You Are The Only One In The World,80,1047056
+2026-12-16,youre-hired-mr-ghost,"You're Hired, Mr. Ghost",30,7513
+2026-12-16,yuga-purushan,Yuga Purushan,41,307884
+2026-12-16,zero-to-hero-3,Zero to Hero,47,27454689
 2026-12-16,ziddi-ishq,Ziddi Ishq,45,2216257
 2026-12-16,zindagi-mil-gayi-dobara,Zindagi Mil Gayi Dobara ,70,32047053
