@@ -1,28 +1,28 @@
 ﻿dimension,category,KukuTV_shows,QuickTV_shows,KukuTV_share,QuickTV_share
-AI-generated vs Non-AI,Non-AI,4335,536,0.89,0.9728
-AI-generated vs Non-AI,AI-generated,536,15,0.11,0.0272
-Region (content supply),North,2226,278,0.457,0.5045
-Region (content supply),South,2046,214,0.42,0.3884
-Region (content supply),Other / International,339,59,0.0696,0.1071
-Region (content supply),East,260,0,0.0534,0.0
-Indian vs Non-Indian,Indian,3522,320,0.7231,0.5808
-Indian vs Non-Indian,Non-Indian,641,231,0.1316,0.4192
-Indian vs Non-Indian,Unclear,422,0,0.0866,0.0
+AI-generated vs Non-AI,Non-AI,4334,536,0.8888,0.9728
+AI-generated vs Non-AI,AI-generated,542,15,0.1112,0.0272
+Region (content supply),North,2227,278,0.4567,0.5045
+Region (content supply),South,2050,214,0.4204,0.3884
+Region (content supply),Other / International,339,59,0.0695,0.1071
+Region (content supply),East,260,0,0.0533,0.0
+Indian vs Non-Indian,Indian,3525,320,0.7229,0.5808
+Indian vs Non-Indian,Non-Indian,640,231,0.1313,0.4192
+Indian vs Non-Indian,Unclear,425,0,0.0872,0.0
 Indian vs Non-Indian,Mixed / adapted,286,0,0.0587,0.0
-By language,Hindi,2009,278,0.4124,0.5045
-By language,Tamil,560,66,0.115,0.1198
-By language,Telugu,550,62,0.1129,0.1125
-By language,Malayalam,483,40,0.0992,0.0726
-By language,Kannada,453,46,0.093,0.0835
-By language,Bengali,260,0,0.0534,0.0
-By language,English,143,22,0.0294,0.0399
+By language,Hindi,2010,278,0.4122,0.5045
+By language,Tamil,561,66,0.1151,0.1198
+By language,Telugu,550,62,0.1128,0.1125
+By language,Malayalam,485,40,0.0995,0.0726
+By language,Kannada,454,46,0.0931,0.0835
+By language,Bengali,260,0,0.0533,0.0
+By language,English,143,22,0.0293,0.0399
 By language,Spanish,79,0,0.0162,0.0
 By language,Gujarati,51,0,0.0105,0.0
-By language,Punjabi,48,0,0.0099,0.0
+By language,Punjabi,48,0,0.0098,0.0
 By language,Arabic,30,15,0.0062,0.0272
 By language,Rajasthani,32,0,0.0066,0.0
 By language,Bhojpuri,30,0,0.0062,0.0
-By language,Haryanvi,29,0,0.006,0.0
+By language,Haryanvi,29,0,0.0059,0.0
 By language,Marathi,27,0,0.0055,0.0
 By language,Thai,25,0,0.0051,0.0
 By language,German,22,0,0.0045,0.0
@@ -32,25 +32,25 @@ By language,French,12,0,0.0025,0.0
 By language,Japanese,10,0,0.0021,0.0
 By language,Korean,4,0,0.0008,0.0
 By language,Oriya,1,0,0.0002,0.0
-By genre (top 20),Family Drama,1118,61,0.2295,0.1107
-By genre (top 20),Revenge,619,98,0.1271,0.1779
-By genre (top 20),Billionaire,647,0,0.1328,0.0
-By genre (top 20),Romance,333,24,0.0684,0.0436
-By genre (top 20),Thriller,323,6,0.0663,0.0109
+By genre (top 20),Family Drama,1119,61,0.2295,0.1107
+By genre (top 20),Revenge,619,98,0.1269,0.1779
+By genre (top 20),Billionaire,647,0,0.1327,0.0
+By genre (top 20),Romance,334,24,0.0685,0.0436
+By genre (top 20),Thriller,323,6,0.0662,0.0109
 By genre (top 20),Crime,272,0,0.0558,0.0
-By genre (top 20),Fantasy,220,41,0.0452,0.0744
-By genre (top 20),Drama,251,3,0.0515,0.0054
+By genre (top 20),Fantasy,220,41,0.0451,0.0744
+By genre (top 20),Drama,253,3,0.0519,0.0054
 By genre (top 20),Supernatural,217,2,0.0445,0.0036
-By genre (top 20),Politics,205,0,0.0421,0.0
+By genre (top 20),Politics,204,0,0.0418,0.0
 By genre (top 20),Mystery,133,17,0.0273,0.0309
 By genre (top 20),Hidden Identity,0,144,0.0,0.2613
 By genre (top 20),Forbidden Love,111,0,0.0228,0.0
 By genre (top 20),Hidden Talent,94,0,0.0193,0.0
+By genre (top 20),Mythology,73,1,0.015,0.0018
 By genre (top 20),Rebirth,73,0,0.015,0.0
-By genre (top 20),Mythology,71,1,0.0146,0.0018
 By genre (top 20),Sci-Fi,57,0,0.0117,0.0
 By genre (top 20),Sports,40,0,0.0082,0.0
 By genre (top 20),Action,24,5,0.0049,0.0091
 By genre (top 20),Betrayal,0,20,0.0,0.0363
-North vs South only,North,2226,278,0.5211,0.565
-North vs South only,South,2046,214,0.4789,0.435
+North vs South only,North,2227,278,0.5207,0.565
+North vs South only,South,2050,214,0.4793,0.435
