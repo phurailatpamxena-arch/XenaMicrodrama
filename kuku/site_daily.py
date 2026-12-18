@@ -45,8 +45,8 @@ def _build_queue(entries, master, today, refresh_days):
         m = master.get(e["slug"])
         if m is None or not m.get("last_fetched"):
             new.append(e)
-        elif m.get("page_status") in ("not_found", "unparsed"):
-            recheck.append(e)  # may have been a rate-limit page, not a dead show
+        elif m.get("page_status") == "unparsed":
+            recheck.append(e)  # may have been a blocked page, not a real show page
         elif e["sitemap_lastmod"] and e["sitemap_lastmod"] != m.get("lastmod_at_fetch"):
             changed.append(e)
         else:
@@ -57,11 +57,22 @@ def _build_queue(entries, master, today, refresh_days):
     return new, recheck, changed, [e for _, e in stale]
 
 
-def run(region_map, max_pages=2500, max_minutes=240, delay=2.0, refresh_days=7, log=print) -> dict:
+def run(region_map, max_pages=2500, max_minutes=240, delay=2.0, refresh_days=7, log=print,
+        data_dir=SITE, list_fn=list_shows, enrich=None, min_entries=100) -> dict:
+    """Crawl one KUKU-family site. kukutv.app by default; kuku_family.py passes Storizz / FreeDrama settings."""
+    global SHOWS, HISTORY, DAILY
+    SHOWS, HISTORY, DAILY = data_dir / "shows.csv", data_dir / "episode_history.csv", data_dir / "daily_splits.csv"
+    try:
+        return _run(region_map, max_pages, max_minutes, delay, refresh_days, log, list_fn, enrich, min_entries)
+    finally:
+        SHOWS, HISTORY, DAILY = SITE / "shows.csv", SITE / "episode_history.csv", SITE / "daily_splits.csv"
+
+
+def _run(region_map, max_pages, max_minutes, delay, refresh_days, log, list_fn, enrich, min_entries) -> dict:
     today = today_ist()
-    entries = list_shows()
+    entries = list_fn()
     log(f"Sitemaps list {len(entries)} shows")
-    if len(entries) < 100:
+    if len(entries) < min_entries:
         raise RuntimeError(f"Only {len(entries)} shows in sitemaps; site layout may have changed. Aborting so data isn't marked removed.")
 
     master = {r["slug"]: r for r in read_csv(SHOWS)}
@@ -107,7 +118,10 @@ def run(region_map, max_pages=2500, max_minutes=240, delay=2.0, refresh_days=7, 
                 log(f"  rate-limited by kukutv.app; pausing {backoff}s (delay now {delay:.1f}s)")
                 time.sleep(backoff)
             try:
-                rec = classify(fetch_show(e), region_map)
+                raw = fetch_show(e)
+                if enrich and raw.get("page_status") == "ok":
+                    raw = enrich(raw)
+                rec = classify(raw, region_map)
                 break
             except RateLimited:
                 rate_limits += 1

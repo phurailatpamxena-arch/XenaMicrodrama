@@ -33,6 +33,15 @@ def load_platforms() -> dict[str, list[dict]]:
             "episodes": r["episodes"], "published": r["published_on"], "first_seen": r["first_seen"],
             "on_site": r["on_site"], "url": r["url"],
         } for r in live_fetched(kuku)]
+    for name, folder in (("Storizz", "storizz"), ("FreeDrama", "freedrama")):
+        rows = read_csv(DATA / folder / "shows.csv")
+        if rows:
+            out[name] = [{
+                "platform": name, "show_id": r["slug"], "title": r["title"], "language": r["language"],
+                "region": r["region"], "origin": r["origin"], "ai_generated": r["ai_generated"], "genre": r["genre"],
+                "episodes": r["episodes"], "published": r["published_on"], "first_seen": r["first_seen"],
+                "on_site": r["on_site"], "url": r["url"],
+            } for r in live_fetched(rows)]
     qt = read_csv(DATA / "quicktv" / "shows.csv")
     if qt:
         out["QuickTV"] = [{

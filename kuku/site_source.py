@@ -62,9 +62,9 @@ def _get(url: str, timeout=60, retries=3, check_rate_limit=False) -> str:
 
 
 # ---- sitemaps (allowed by robots.txt) -----------------------------------------
-def list_shows() -> list[dict]:
+def list_shows(index_url: str = SITEMAP_INDEX) -> list[dict]:
     """Every show URL in the sitemaps, with its lastmod date."""
-    index = ET.fromstring(_get(SITEMAP_INDEX))
+    index = ET.fromstring(_get(index_url))
     maps = [loc.text.strip() for loc in index.findall(".//sm:sitemap/sm:loc", NS)]
     shows, seen = [], set()
     for sm in maps:
@@ -121,7 +121,7 @@ def _json_object_at(text: str, start: int):
 
 
 def _show_object(flight: str, slug: str) -> dict | None:
-    for m in re.finditer(r'"show":\{"id":\d+,"slug":"' + re.escape(slug) + '"', flight):
+    for m in re.finditer(r'"show":\{"id":"?\d+"?,"slug":"' + re.escape(slug) + '"', flight):
         try:
             obj = _json_object_at(flight, m.start() + len('"show":'))
             if obj:
@@ -147,6 +147,15 @@ def _lang(code: str) -> str:
     return LANG_NAMES.get((code or "").lower().strip(), (code or "").title())
 
 
+def _genre_name(genre: dict) -> str:
+    """English genre name; Storizz shows genre titles in Hindi, so fall back to the English slug."""
+    title = (genre.get("title") or "").strip()
+    if title and title.isascii():
+        return title
+    slug = (genre.get("slug") or "").strip("_- ")
+    return slug.replace("-", " ").replace("_", " ").title() if slug else title
+
+
 def parse_show_page(page: str, slug: str) -> dict:
     if re.search(r"<title>\s*Show Not Found", page, re.I):
         return {"page_status": "not_found", "parsed_from": "none"}
@@ -154,6 +163,8 @@ def parse_show_page(page: str, slug: str) -> dict:
     show = _show_object(_flight_text(page), slug) or {}
     meta = show.get("metaData") or {}
     genre = show.get("genre") or {}
+    if isinstance(genre, str):  # freedrama.app gives the genre as plain text
+        genre = {"title": genre}
     ctype = show.get("contentType") or {}
     lang_obj = show.get("lang") or {}
     country = (ld.get("countryOfOrigin") or {}).get("name", "") if isinstance(ld.get("countryOfOrigin"), dict) else ""
@@ -168,18 +179,18 @@ def parse_show_page(page: str, slug: str) -> dict:
         "language": language,
         "language_label": show.get("languageLabel", ""),
         "alternate_languages": "; ".join(_lang(a.get("slug") or a.get("title", "")) if isinstance(a, dict) else str(a) for a in alt),
-        "genre": genre.get("title") or (ld_genres[0] if ld_genres else ""),
+        "genre": _genre_name(genre) or (ld_genres[0] if ld_genres else ""),
         "tropes": "; ".join(show.get("tropes") or []),
         "ai_warning": show.get("aiWarning") or "",
         "indian_context": meta.get("indianContext", ""),
         "ip_source": meta.get("ipSource", ""),
-        "vo_type": meta.get("voType", ""),
+        "vo_type": meta.get("voType") or ("dubbed" if isinstance(show.get("credits"), dict) and show["credits"].get("dubbingStudios") else ""),
         "country_of_origin": country,
         "content_type": ctype.get("title", ""),
         "show_type": show.get("showType", ""),
         "status": show.get("status", ""),
         "completion": show.get("completionStatusLabel", ""),
-        "episodes": show.get("nEpisodes") or show.get("totalEpisodes") or ld.get("numberOfEpisodes", ""),
+        "episodes": show.get("nEpisodes") or show.get("totalEpisodes") or show.get("episodeCount") or ld.get("numberOfEpisodes", ""),
         "views": show.get("nListens") or (ld.get("interactionStatistic") or {}).get("userInteractionCount", ""),
         "duration_hours": round(show["durationS"] / 3600, 1) if show.get("durationS") else "",
         "is_premium": show.get("isPremium", ""),
@@ -212,6 +223,38 @@ def fetch_show(entry: dict) -> dict:
 
 
 
+_CHINESE = re.compile(r"\b(Zhong|Bai|Li|Wang|Zhang|Chen|Lin|Liu|Yang|Huang|Zhao|Wu|Zhou|Xu|Sun|Zhu|Hu|Guo|Gao|Luo|"
+                      r"Xiao|Qin|Shen|Ye|Gu|Su|Jiang|Han|Tang|Song|Xia|Mo|Fu|Qiao|Jiang|Lu|Feng|Yun|Ling|Xue|"
+                      r"Ming|Wei|Jun|Hao|Yan|Xin|Yu|Long|Tian|Kim|Park|Lee|Choi|Jung|Kang|Yoon)\b")
+_WESTERN = re.compile(r"\b(George|Catherine|James|John|Michael|David|William|Robert|Richard|Charles|Thomas|Daniel|"
+                      r"Matthew|Andrew|Henry|Edward|Alexander|Sebastian|Lucas|Ethan|Liam|Noah|Oliver|Jack|Ryan|"
+                      r"Emma|Olivia|Sophia|Isabella|Emily|Grace|Chloe|Lily|Mia|Ava|Charlotte|Amelia|Elizabeth|"
+                      r"Victoria|Rose|Anna|Sarah|Jessica|Rachel|Laura|Julia|Hannah|Natalie|Vivian|Ivy|Stella|"
+                      r"Luna|Elena|Claire|Diana|Helen|Lucy|Alice|Kate|Nina|Jasper|Adrian|Damian|Vincent)\b")
+_INDIAN = re.compile(r"\b(Raj|Rahul|Rohan|Arjun|Vikram|Aditya|Karan|Kabir|Aryan|Ravi|Suresh|Ramesh|Mahesh|Shiva|"
+                     r"Krishna|Ram|Shyam|Mohan|Vijay|Ajay|Sanjay|Amit|Ankit|Abhay|Dev|Veer|Yash|Kunal|Nikhil|"
+                     r"Priya|Meera|Anjali|Kavya|Ananya|Pooja|Neha|Riya|Radha|Lakshmi|Sita|Gauri|Parvati|Durga|"
+                     r"Shreya|Divya|Sneha|Nandini|Tara|Isha|Simran|Kiran|Aarti|Kajal|Rani|Raja|Thakur|"
+                     r"Kumar|Singh|Sharma|Verma|Gupta|Reddy|Rao|Nair|Iyer|Pillai|Menon|Das|Khan|Malhotra|"
+                     r"Kapoor|Mehra|Chauhan|Rathore|Agarwal|Patel|Shah|Joshi|Mishra|Pandey|Tiwari|Yadav|"
+                     r"Chaudhary|Banerjee|Chatterjee|Mukherjee|Bose|Sen|Ghosh|Murthy|Naidu|Gowda|"
+                     r"sindoor|mangalsutra|haveli|panchayat|village|Mumbai|Delhi|Kolkata|Chennai|Hyderabad)\b")
+
+
+def origin_from_names(title: str, synopsis: str) -> tuple[str, str]:
+    """Indian vs non-Indian from the names/places in the English synopsis (used where the site gives no score)."""
+    blob = f"{title} {synopsis}"
+    ind = _INDIAN.findall(blob)
+    fgn = _CHINESE.findall(blob) + _WESTERN.findall(blob)
+    if not ind and not fgn:
+        return "Unclear", "heuristic: no names in synopsis"
+    if len(ind) > len(fgn):
+        return "Indian", f"heuristic: Indian names ({', '.join(sorted(set(ind))[:3])})"
+    if len(fgn) > len(ind):
+        return "Non-Indian", f"heuristic: foreign names ({', '.join(sorted(set(fgn))[:3])})"
+    return "Mixed / adapted", "heuristic: mixed names"
+
+
 def classify(rec: dict, region_map: dict) -> dict:
     lang = rec.get("language") or "Unknown"
     region = next((r for r, langs in region_map.items() if lang in langs), "Other / International" if lang != "Unknown" else "Unknown")
@@ -237,6 +280,9 @@ def classify(rec: dict, region_map: dict) -> dict:
         origin, why = "Mixed / adapted", f"indianContext={ic}"
 
     ip_type = {"original": "Original", "acquired_paid": "Acquired (licensed)"}.get(ip, ip.replace("_", " ").title() or "Unknown")
+    if ic_val is None and country in ("", "IN", "INDIA") and not ip:
+        # sites without KUKU's Indian-context score (Storizz): judge by the character names in the synopsis
+        origin, why = origin_from_names(rec.get("title", ""), rec.get("synopsis", ""))
     ai = "AI-generated" if rec.get("ai_warning") else "Non-AI"
     return dict(rec, region=region, origin=origin, origin_evidence=why, ip_type=ip_type, ai_generated=ai)
 

@@ -23,10 +23,13 @@ from kuku.config import load_config
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--only", choices=["quicktv", "kukutv", "report"], help="run a single step")
+    ap.add_argument("--only", choices=["quicktv", "kukutv", "storizz", "freedrama", "report"], help="run a single step")
     ap.add_argument("--kuku-max-pages", type=int, default=2500)
     ap.add_argument("--kuku-max-minutes", type=float, default=230)
     ap.add_argument("--kuku-delay", type=float, default=2.0)
+    ap.add_argument("--storizz-max-pages", type=int, default=1300)
+    ap.add_argument("--freedrama-max-pages", type=int, default=1500)
+    ap.add_argument("--freedrama-max-minutes", type=float, default=75)
     args = ap.parse_args()
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     region_map = load_config()["region_map"]
@@ -53,6 +56,15 @@ def main() -> int:
         from kuku import site_daily
         step("KukuTV catalogue (kukutv.app)", lambda: site_daily.run(
             region_map, max_pages=args.kuku_max_pages, max_minutes=args.kuku_max_minutes,
+            delay=args.kuku_delay, log=log))
+    if args.only in (None, "storizz"):
+        from kuku import kuku_family
+        step("Storizz catalogue (storizz.kukufm.com)", lambda: kuku_family.run_storizz(
+            region_map, max_pages=args.storizz_max_pages, delay=args.kuku_delay, log=log))
+    if args.only in (None, "freedrama"):
+        from kuku import kuku_family
+        step("FreeDrama catalogue (freedrama.app)", lambda: kuku_family.run_freedrama(
+            region_map, max_pages=args.freedrama_max_pages, max_minutes=args.freedrama_max_minutes,
             delay=args.kuku_delay, log=log))
     from kuku import master_report, site_report
     step("KukuTV report", lambda: log(site_report.build()))

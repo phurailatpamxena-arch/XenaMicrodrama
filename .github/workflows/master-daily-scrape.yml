@@ -23,7 +23,7 @@ concurrency:
 jobs:
   scrape:
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
 
@@ -35,7 +35,7 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Scrape all platforms and build reports
-        run: python master_scrape.py --kuku-max-pages "${{ github.event.inputs.kuku_max_pages || '2500' }}" --kuku-max-minutes 230
+        run: python master_scrape.py --kuku-max-pages "${{ github.event.inputs.kuku_max_pages || '2500' }}" --kuku-max-minutes 150
 
       - name: Commit results
         if: always()
