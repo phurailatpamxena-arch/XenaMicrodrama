@@ -1,33 +1,33 @@
 ﻿dimension,category,shows,share
-AI-generated vs Non-AI,Non-AI,4329,0.8871
-AI-generated vs Non-AI,AI-generated,551,0.1129
-Region: North vs South content supply,North,2229,0.4568
-Region: North vs South content supply,South,2047,0.4195
-Region: North vs South content supply,Other / International,344,0.0705
-Region: North vs South content supply,East,260,0.0533
-Indian vs Non-Indian,Indian,3526,0.7225
-Indian vs Non-Indian,Non-Indian,639,0.1309
-Indian vs Non-Indian,Unclear,429,0.0879
-Indian vs Non-Indian,Mixed / adapted,286,0.0586
-Original vs Acquired,Original,3060,0.627
-Original vs Acquired,Acquired (licensed),1452,0.2975
-Original vs Acquired,Unknown,366,0.075
+AI-generated vs Non-AI,Non-AI,4329,0.8858
+AI-generated vs Non-AI,AI-generated,558,0.1142
+Region: North vs South content supply,North,2230,0.4563
+Region: North vs South content supply,South,2052,0.4199
+Region: North vs South content supply,Other / International,345,0.0706
+Region: North vs South content supply,East,260,0.0532
+Indian vs Non-Indian,Indian,3529,0.7221
+Indian vs Non-Indian,Non-Indian,641,0.1312
+Indian vs Non-Indian,Unclear,431,0.0882
+Indian vs Non-Indian,Mixed / adapted,286,0.0585
+Original vs Acquired,Original,3065,0.6272
+Original vs Acquired,Acquired (licensed),1450,0.2967
+Original vs Acquired,Unknown,370,0.0757
 Original vs Acquired,Acquired Barter,2,0.0004
-By genre,Family Drama,1118,0.2291
-By genre,Billionaire,645,0.1322
-By genre,Revenge,619,0.1268
-By genre,Romance,334,0.0684
-By genre,Thriller,323,0.0662
+By genre,Family Drama,1118,0.2288
+By genre,Billionaire,645,0.132
+By genre,Revenge,619,0.1267
+By genre,Romance,334,0.0683
+By genre,Thriller,324,0.0663
 By genre,Crime,273,0.0559
-By genre,Drama,256,0.0525
-By genre,Fantasy,221,0.0453
-By genre,Supernatural,218,0.0447
-By genre,Politics,204,0.0418
-By genre,Mystery,133,0.0273
+By genre,Drama,258,0.0528
+By genre,Fantasy,223,0.0456
+By genre,Supernatural,219,0.0448
+By genre,Politics,204,0.0417
+By genre,Mystery,133,0.0272
 By genre,Forbidden Love,110,0.0225
-By genre,Hidden Talent,93,0.0191
-By genre,Mythology,73,0.015
-By genre,Rebirth,73,0.015
+By genre,Hidden Talent,94,0.0192
+By genre,Mythology,73,0.0149
+By genre,Rebirth,73,0.0149
 By genre,Sci-Fi,59,0.0121
 By genre,Sports,41,0.0084
 By genre,Action,24,0.0049
@@ -42,19 +42,19 @@ By genre,Historical,2,0.0004
 By genre,Spirituality,1,0.0002
 By genre,Docu-drama,1,0.0002
 By genre,Comedy,1,0.0002
-By language,Hindi,2012,0.4123
-By language,Tamil,561,0.115
-By language,Telugu,547,0.1121
-By language,Malayalam,484,0.0992
-By language,Kannada,455,0.0932
-By language,Bengali,260,0.0533
+By language,Hindi,2013,0.4119
+By language,Tamil,562,0.115
+By language,Telugu,550,0.1125
+By language,Malayalam,484,0.099
+By language,Kannada,456,0.0933
+By language,Bengali,260,0.0532
 By language,English,148,0.0303
 By language,Spanish,79,0.0162
-By language,Gujarati,51,0.0105
+By language,Gujarati,51,0.0104
 By language,Punjabi,48,0.0098
-By language,Rajasthani,32,0.0066
+By language,Rajasthani,32,0.0065
+By language,Arabic,31,0.0063
 By language,Bhojpuri,30,0.0061
-By language,Arabic,30,0.0061
 By language,Haryanvi,29,0.0059
 By language,Marathi,27,0.0055
 By language,Thai,25,0.0051
@@ -64,15 +64,15 @@ By language,French,12,0.0025
 By language,Japanese,10,0.002
 By language,Korean,4,0.0008
 By language,Oriya,1,0.0002
-By content type,Series,3916,0.8025
-By content type,Story,823,0.1686
-By content type,Unknown,139,0.0285
+By content type,Series,3923,0.8027
+By content type,Story,823,0.1684
+By content type,Unknown,139,0.0284
 By content type,Movie,1,0.0002
 By content type,Entertainment,1,0.0002
-By release status,Completed,4202,0.8611
-By release status,Ongoing,319,0.0654
-By release status,Unknown,296,0.0607
+By release status,Completed,4208,0.8611
+By release status,Ongoing,320,0.0655
+By release status,Unknown,296,0.0606
 By release status,Coming Soon,48,0.0098
 By release status,Daily,15,0.0031
-North vs South only,North,2229,0.5213
-North vs South only,South,2047,0.4787
+North vs South only,North,2230,0.5208
+North vs South only,South,2052,0.4792

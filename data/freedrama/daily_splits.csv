@@ -1,0 +1,53 @@
+﻿date,dimension,category,shows
+2026-12-19,total,live shows analysed,470
+2026-12-19,ai_generated,Non-AI,411
+2026-12-19,ai_generated,AI-generated,59
+2026-12-19,region,North,285
+2026-12-19,region,South,115
+2026-12-19,region,Other / International,61
+2026-12-19,region,East,9
+2026-12-19,origin,Indian,337
+2026-12-19,origin,Non-Indian,104
+2026-12-19,origin,Unclear,24
+2026-12-19,origin,Mixed / adapted,5
+2026-12-19,ip_type,Original,365
+2026-12-19,ip_type,Acquired (licensed),82
+2026-12-19,ip_type,Unknown,23
+2026-12-19,genre,Family Drama,101
+2026-12-19,genre,Billionaire,71
+2026-12-19,genre,Revenge,62
+2026-12-19,genre,Thriller,39
+2026-12-19,genre,Romance,36
+2026-12-19,genre,Drama,24
+2026-12-19,genre,Crime,22
+2026-12-19,genre,Supernatural,18
+2026-12-19,genre,Politics,18
+2026-12-19,genre,Mystery,14
+2026-12-19,genre,Rebirth,13
+2026-12-19,genre,Fantasy,12
+2026-12-19,genre,Forbidden Love,12
+2026-12-19,genre,Sports,6
+2026-12-19,genre,Mythology,5
+2026-12-19,genre,Sci-Fi,4
+2026-12-19,genre,Period drama,3
+2026-12-19,genre,Hidden Talent,3
+2026-12-19,genre,Love,2
+2026-12-19,genre,Action,2
+2026-12-19,genre,Horror,2
+2026-12-19,genre,Adventure,1
+2026-12-19,language,Hindi,285
+2026-12-19,language,Telugu,31
+2026-12-19,language,Tamil,31
+2026-12-19,language,Kannada,30
+2026-12-19,language,Malayalam,23
+2026-12-19,language,English,21
+2026-12-19,language,Spanish,15
+2026-12-19,language,Portuguese,14
+2026-12-19,language,Bengali,9
+2026-12-19,language,German,7
+2026-12-19,language,French,3
+2026-12-19,language,Arabic,1
+2026-12-19,content_type,Series,394
+2026-12-19,content_type,Story,75
+2026-12-19,content_type,Unknown,1
+2026-12-19,completion,Unknown,470
