@@ -62,7 +62,7 @@ def _get(url: str, timeout=60, retries=3, check_rate_limit=False) -> str:
 
 
 # ---- sitemaps (allowed by robots.txt) -----------------------------------------
-def list_shows(index_url: str = SITEMAP_INDEX) -> list[dict]:
+def list_shows(index_url: str = SITEMAP_INDEX, marker: str = "/show/", url_fn=None) -> list[dict]:
     """Every show URL in the sitemaps, with its lastmod date."""
     index = ET.fromstring(_get(index_url))
     maps = [loc.text.strip() for loc in index.findall(".//sm:sitemap/sm:loc", NS)]
@@ -73,13 +73,13 @@ def list_shows(index_url: str = SITEMAP_INDEX) -> list[dict]:
         root = ET.fromstring(_get(sm))
         for url in root.findall("sm:url", NS):
             loc = url.findtext("sm:loc", default="", namespaces=NS).strip()
-            if "/show/" not in loc:
+            if marker not in loc:
                 continue
             slug = loc.rstrip("/").rsplit("/", 1)[-1]
             if slug in seen:
                 continue
             seen.add(slug)
-            shows.append({"slug": slug, "url": loc, "sitemap_lastmod": url.findtext("sm:lastmod", default="", namespaces=NS)})
+            shows.append({"slug": slug, "url": url_fn(slug) if url_fn else loc, "sitemap_lastmod": url.findtext("sm:lastmod", default="", namespaces=NS)})
     return shows
 
 
