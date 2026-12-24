@@ -312,3 +312,73 @@
 2026-12-23,matched_from,KukuTV,1800
 2026-12-23,matched_from,Storizz,388
 2026-12-23,matched_from,FreeDrama page,208
+2026-12-24,total,live shows analysed,2397
+2026-12-24,ai_generated,Non-AI,2080
+2026-12-24,ai_generated,AI-generated,317
+2026-12-24,region,North,1096
+2026-12-24,region,Other / International,579
+2026-12-24,region,South,481
+2026-12-24,region,Unknown,208
+2026-12-24,region,East,33
+2026-12-24,origin,Indian,1291
+2026-12-24,origin,Unclear,561
+2026-12-24,origin,Non-Indian,523
+2026-12-24,origin,Mixed / adapted,22
+2026-12-24,ip_type,Original,1357
+2026-12-24,ip_type,Unknown,733
+2026-12-24,ip_type,Acquired (licensed),307
+2026-12-24,genre,Family Drama,504
+2026-12-24,genre,Billionaire,294
+2026-12-24,genre,Revenge,288
+2026-12-24,genre,Unknown,208
+2026-12-24,genre,Romance,160
+2026-12-24,genre,Thriller,157
+2026-12-24,genre,Drama,114
+2026-12-24,genre,Crime,102
+2026-12-24,genre,Fantasy,99
+2026-12-24,genre,Supernatural,97
+2026-12-24,genre,Politics,70
+2026-12-24,genre,Mystery,50
+2026-12-24,genre,Forbidden Love,48
+2026-12-24,genre,Rebirth,46
+2026-12-24,genre,Hidden Talent,38
+2026-12-24,genre,Sci-Fi,30
+2026-12-24,genre,Sports,28
+2026-12-24,genre,Mythology,24
+2026-12-24,genre,Action,12
+2026-12-24,genre,Period drama,8
+2026-12-24,genre,Sci Fi,5
+2026-12-24,genre,Love,4
+2026-12-24,genre,Adventure,3
+2026-12-24,genre,Horror,3
+2026-12-24,genre,Action 1,3
+2026-12-24,genre,Paranormal,2
+2026-12-24,language,Hindi,1095
+2026-12-24,language,English,333
+2026-12-24,language,Unknown,208
+2026-12-24,language,Tamil,141
+2026-12-24,language,Telugu,122
+2026-12-24,language,Kannada,111
+2026-12-24,language,Malayalam,107
+2026-12-24,language,Spanish,96
+2026-12-24,language,Bahasa-Indonesia,74
+2026-12-24,language,French,44
+2026-12-24,language,Bengali,33
+2026-12-24,language,German,22
+2026-12-24,language,Japanese,7
+2026-12-24,language,Arabic,2
+2026-12-24,language,Punjabi,1
+2026-12-24,language,Br-Portuguese,1
+2026-12-24,content_type,Series,1472
+2026-12-24,content_type,शृंखला,362
+2026-12-24,content_type,Story,329
+2026-12-24,content_type,Unknown,208
+2026-12-24,content_type,कहानी,26
+2026-12-24,completion,Completed,1469
+2026-12-24,completion,Unknown,693
+2026-12-24,completion,Ongoing,217
+2026-12-24,completion,Daily,13
+2026-12-24,completion,Coming Soon,5
+2026-12-24,matched_from,KukuTV,1801
+2026-12-24,matched_from,Storizz,388
+2026-12-24,matched_from,FreeDrama page,208
