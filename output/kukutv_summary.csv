@@ -1,39 +1,39 @@
 ﻿dimension,category,shows,share
-AI-generated vs Non-AI,Non-AI,4345,0.8788
-AI-generated vs Non-AI,AI-generated,599,0.1212
-Region: North vs South content supply,North,2254,0.4559
-Region: North vs South content supply,South,2077,0.4201
-Region: North vs South content supply,Other / International,353,0.0714
-Region: North vs South content supply,East,260,0.0526
-Indian vs Non-Indian,Indian,3569,0.7219
-Indian vs Non-Indian,Non-Indian,648,0.1311
-Indian vs Non-Indian,Unclear,441,0.0892
+AI-generated vs Non-AI,Non-AI,4345,0.8776
+AI-generated vs Non-AI,AI-generated,606,0.1224
+Region: North vs South content supply,North,2254,0.4553
+Region: North vs South content supply,South,2084,0.4209
+Region: North vs South content supply,Other / International,353,0.0713
+Region: North vs South content supply,East,260,0.0525
+Indian vs Non-Indian,Indian,3576,0.7223
+Indian vs Non-Indian,Non-Indian,648,0.1309
+Indian vs Non-Indian,Unclear,441,0.0891
 Indian vs Non-Indian,Mixed / adapted,286,0.0578
-Original vs Acquired,Original,3089,0.6248
-Original vs Acquired,Acquired (licensed),1460,0.2953
-Original vs Acquired,Unknown,393,0.0795
+Original vs Acquired,Original,3094,0.6249
+Original vs Acquired,Acquired (licensed),1461,0.2951
+Original vs Acquired,Unknown,394,0.0796
 Original vs Acquired,Acquired Barter,2,0.0004
-By genre,Family Drama,1125,0.2275
-By genre,Billionaire,647,0.1309
-By genre,Revenge,620,0.1254
-By genre,Romance,339,0.0686
-By genre,Thriller,324,0.0655
-By genre,Drama,275,0.0556
-By genre,Crime,273,0.0552
+By genre,Family Drama,1128,0.2278
+By genre,Billionaire,647,0.1307
+By genre,Revenge,620,0.1252
+By genre,Romance,339,0.0685
+By genre,Thriller,324,0.0654
+By genre,Drama,278,0.0562
+By genre,Crime,273,0.0551
 By genre,Fantasy,233,0.0471
-By genre,Supernatural,220,0.0445
-By genre,Politics,204,0.0413
+By genre,Supernatural,220,0.0444
+By genre,Politics,204,0.0412
 By genre,Mystery,137,0.0277
 By genre,Forbidden Love,110,0.0222
 By genre,Hidden Talent,96,0.0194
-By genre,Rebirth,74,0.015
-By genre,Mythology,73,0.0148
+By genre,Rebirth,74,0.0149
+By genre,Mythology,73,0.0147
 By genre,Sci-Fi,64,0.0129
 By genre,Sports,41,0.0083
-By genre,Action,24,0.0049
+By genre,Action,24,0.0048
 By genre,Period drama,17,0.0034
+By genre,Horror,11,0.0022
 By genre,Love,10,0.002
-By genre,Horror,10,0.002
 By genre,Entertainment,8,0.0016
 By genre,Paranormal,7,0.0014
 By genre,Adventure,4,0.0008
@@ -42,13 +42,13 @@ By genre,Historical,2,0.0004
 By genre,Spirituality,1,0.0002
 By genre,Docu-drama,1,0.0002
 By genre,Comedy,1,0.0002
-By language,Hindi,2037,0.412
-By language,Tamil,570,0.1153
-By language,Telugu,559,0.1131
-By language,Malayalam,489,0.0989
-By language,Kannada,459,0.0928
-By language,Bengali,260,0.0526
-By language,English,156,0.0316
+By language,Hindi,2037,0.4114
+By language,Tamil,572,0.1155
+By language,Telugu,562,0.1135
+By language,Malayalam,489,0.0988
+By language,Kannada,461,0.0931
+By language,Bengali,260,0.0525
+By language,English,156,0.0315
 By language,Spanish,79,0.016
 By language,Gujarati,51,0.0103
 By language,Punjabi,48,0.0097
@@ -57,22 +57,22 @@ By language,Arabic,31,0.0063
 By language,Bhojpuri,30,0.0061
 By language,Haryanvi,29,0.0059
 By language,Marathi,27,0.0055
-By language,Thai,25,0.0051
+By language,Thai,25,0.005
 By language,German,22,0.0044
 By language,Bahasa-Indonesia,13,0.0026
 By language,French,12,0.0024
 By language,Japanese,10,0.002
 By language,Korean,4,0.0008
 By language,Oriya,1,0.0002
-By content type,Series,3980,0.805
-By content type,Story,823,0.1665
+By content type,Series,3987,0.8053
+By content type,Story,823,0.1662
 By content type,Unknown,139,0.0281
 By content type,Movie,1,0.0002
 By content type,Entertainment,1,0.0002
-By release status,Completed,4249,0.8594
-By release status,Ongoing,326,0.0659
-By release status,Unknown,303,0.0613
+By release status,Completed,4255,0.8594
+By release status,Ongoing,326,0.0658
+By release status,Unknown,303,0.0612
 By release status,Coming Soon,49,0.0099
-By release status,Daily,17,0.0034
-North vs South only,North,2254,0.5204
-North vs South only,South,2077,0.4796
+By release status,Daily,18,0.0036
+North vs South only,North,2254,0.5196
+North vs South only,South,2084,0.4804
