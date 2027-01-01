@@ -1292,3 +1292,79 @@
 2026-12-31,completion,Unknown,303
 2026-12-31,completion,Coming Soon,49
 2026-12-31,completion,Daily,18
+2027-01-01,total,live shows analysed,4957
+2027-01-01,ai_generated,Non-AI,4346
+2027-01-01,ai_generated,AI-generated,611
+2027-01-01,region,North,2256
+2027-01-01,region,South,2088
+2027-01-01,region,Other / International,353
+2027-01-01,region,East,260
+2027-01-01,origin,Indian,3582
+2027-01-01,origin,Non-Indian,648
+2027-01-01,origin,Unclear,441
+2027-01-01,origin,Mixed / adapted,286
+2027-01-01,ip_type,Original,3098
+2027-01-01,ip_type,Acquired (licensed),1462
+2027-01-01,ip_type,Unknown,395
+2027-01-01,ip_type,Acquired Barter,2
+2027-01-01,genre,Family Drama,1129
+2027-01-01,genre,Billionaire,648
+2027-01-01,genre,Revenge,620
+2027-01-01,genre,Romance,339
+2027-01-01,genre,Thriller,324
+2027-01-01,genre,Drama,282
+2027-01-01,genre,Crime,273
+2027-01-01,genre,Fantasy,233
+2027-01-01,genre,Supernatural,220
+2027-01-01,genre,Politics,204
+2027-01-01,genre,Mystery,137
+2027-01-01,genre,Forbidden Love,110
+2027-01-01,genre,Hidden Talent,96
+2027-01-01,genre,Rebirth,74
+2027-01-01,genre,Mythology,73
+2027-01-01,genre,Sci-Fi,64
+2027-01-01,genre,Sports,41
+2027-01-01,genre,Action,24
+2027-01-01,genre,Period drama,17
+2027-01-01,genre,Horror,11
+2027-01-01,genre,Love,10
+2027-01-01,genre,Entertainment,8
+2027-01-01,genre,Paranormal,7
+2027-01-01,genre,Adventure,4
+2027-01-01,genre,Reality,4
+2027-01-01,genre,Historical,2
+2027-01-01,genre,Spirituality,1
+2027-01-01,genre,Docu-drama,1
+2027-01-01,genre,Comedy,1
+2027-01-01,language,Hindi,2039
+2027-01-01,language,Tamil,573
+2027-01-01,language,Telugu,562
+2027-01-01,language,Malayalam,491
+2027-01-01,language,Kannada,462
+2027-01-01,language,Bengali,260
+2027-01-01,language,English,156
+2027-01-01,language,Spanish,79
+2027-01-01,language,Gujarati,51
+2027-01-01,language,Punjabi,48
+2027-01-01,language,Rajasthani,32
+2027-01-01,language,Arabic,31
+2027-01-01,language,Bhojpuri,30
+2027-01-01,language,Haryanvi,29
+2027-01-01,language,Marathi,27
+2027-01-01,language,Thai,25
+2027-01-01,language,German,22
+2027-01-01,language,Bahasa-Indonesia,13
+2027-01-01,language,French,12
+2027-01-01,language,Japanese,10
+2027-01-01,language,Korean,4
+2027-01-01,language,Oriya,1
+2027-01-01,content_type,Series,3993
+2027-01-01,content_type,Story,823
+2027-01-01,content_type,Unknown,139
+2027-01-01,content_type,Movie,1
+2027-01-01,content_type,Entertainment,1
+2027-01-01,completion,Completed,4260
+2027-01-01,completion,Ongoing,327
+2027-01-01,completion,Unknown,303
+2027-01-01,completion,Coming Soon,49
+2027-01-01,completion,Daily,18
