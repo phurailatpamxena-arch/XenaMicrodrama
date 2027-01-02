@@ -1,31 +1,31 @@
 ﻿dimension,category,shows,share
-AI-generated vs Non-AI,Non-AI,4346,0.8767
-AI-generated vs Non-AI,AI-generated,611,0.1233
-Region: North vs South content supply,North,2256,0.4551
-Region: North vs South content supply,South,2088,0.4212
-Region: North vs South content supply,Other / International,353,0.0712
-Region: North vs South content supply,East,260,0.0525
-Indian vs Non-Indian,Indian,3582,0.7226
-Indian vs Non-Indian,Non-Indian,648,0.1307
-Indian vs Non-Indian,Unclear,441,0.089
-Indian vs Non-Indian,Mixed / adapted,286,0.0577
-Original vs Acquired,Original,3098,0.625
-Original vs Acquired,Acquired (licensed),1462,0.2949
-Original vs Acquired,Unknown,395,0.0797
+AI-generated vs Non-AI,Non-AI,4346,0.8759
+AI-generated vs Non-AI,AI-generated,616,0.1241
+Region: North vs South content supply,North,2257,0.4549
+Region: North vs South content supply,South,2088,0.4208
+Region: North vs South content supply,Other / International,357,0.0719
+Region: North vs South content supply,East,260,0.0524
+Indian vs Non-Indian,Indian,3583,0.7221
+Indian vs Non-Indian,Non-Indian,648,0.1306
+Indian vs Non-Indian,Unclear,445,0.0897
+Indian vs Non-Indian,Mixed / adapted,286,0.0576
+Original vs Acquired,Original,3099,0.6245
+Original vs Acquired,Acquired (licensed),1462,0.2946
+Original vs Acquired,Unknown,399,0.0804
 Original vs Acquired,Acquired Barter,2,0.0004
-By genre,Family Drama,1129,0.2278
-By genre,Billionaire,648,0.1307
-By genre,Revenge,620,0.1251
-By genre,Romance,339,0.0684
-By genre,Thriller,324,0.0654
-By genre,Drama,282,0.0569
-By genre,Crime,273,0.0551
-By genre,Fantasy,233,0.047
-By genre,Supernatural,220,0.0444
-By genre,Politics,204,0.0412
+By genre,Family Drama,1129,0.2275
+By genre,Billionaire,648,0.1306
+By genre,Revenge,620,0.1249
+By genre,Romance,340,0.0685
+By genre,Thriller,324,0.0653
+By genre,Drama,284,0.0572
+By genre,Crime,273,0.055
+By genre,Fantasy,235,0.0474
+By genre,Supernatural,220,0.0443
+By genre,Politics,204,0.0411
 By genre,Mystery,137,0.0276
 By genre,Forbidden Love,110,0.0222
-By genre,Hidden Talent,96,0.0194
+By genre,Hidden Talent,96,0.0193
 By genre,Rebirth,74,0.0149
 By genre,Mythology,73,0.0147
 By genre,Sci-Fi,64,0.0129
@@ -42,20 +42,20 @@ By genre,Historical,2,0.0004
 By genre,Spirituality,1,0.0002
 By genre,Docu-drama,1,0.0002
 By genre,Comedy,1,0.0002
-By language,Hindi,2039,0.4113
-By language,Tamil,573,0.1156
-By language,Telugu,562,0.1134
-By language,Malayalam,491,0.0991
-By language,Kannada,462,0.0932
-By language,Bengali,260,0.0525
-By language,English,156,0.0315
+By language,Hindi,2040,0.4111
+By language,Tamil,573,0.1155
+By language,Telugu,562,0.1133
+By language,Malayalam,491,0.099
+By language,Kannada,462,0.0931
+By language,Bengali,260,0.0524
+By language,English,160,0.0322
 By language,Spanish,79,0.0159
 By language,Gujarati,51,0.0103
 By language,Punjabi,48,0.0097
-By language,Rajasthani,32,0.0065
-By language,Arabic,31,0.0063
-By language,Bhojpuri,30,0.0061
-By language,Haryanvi,29,0.0059
+By language,Rajasthani,32,0.0064
+By language,Arabic,31,0.0062
+By language,Bhojpuri,30,0.006
+By language,Haryanvi,29,0.0058
 By language,Marathi,27,0.0054
 By language,Thai,25,0.005
 By language,German,22,0.0044
@@ -64,15 +64,15 @@ By language,French,12,0.0024
 By language,Japanese,10,0.002
 By language,Korean,4,0.0008
 By language,Oriya,1,0.0002
-By content type,Series,3993,0.8055
-By content type,Story,823,0.166
+By content type,Series,3998,0.8057
+By content type,Story,823,0.1659
 By content type,Unknown,139,0.028
 By content type,Movie,1,0.0002
 By content type,Entertainment,1,0.0002
-By release status,Completed,4260,0.8594
-By release status,Ongoing,327,0.066
+By release status,Completed,4265,0.8595
+By release status,Ongoing,327,0.0659
 By release status,Unknown,303,0.0611
 By release status,Coming Soon,49,0.0099
 By release status,Daily,18,0.0036
-North vs South only,North,2256,0.5193
-North vs South only,South,2088,0.4807
+North vs South only,North,2257,0.5194
+North vs South only,South,2088,0.4806

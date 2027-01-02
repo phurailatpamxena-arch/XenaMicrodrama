@@ -1097,3 +1097,64 @@
 2027-01-01,language,English,22
 2027-01-01,language,Indonesian,22
 2027-01-01,language,Arabic,15
+2027-01-02,total,live shows analysed,551
+2027-01-02,ai_generated,Non-AI,536
+2027-01-02,ai_generated,AI-generated,15
+2027-01-02,region,North,278
+2027-01-02,region,South,214
+2027-01-02,region,Other / International,59
+2027-01-02,origin,Indian,320
+2027-01-02,origin,Non-Indian,231
+2027-01-02,type,Original,307
+2027-01-02,type,Dubbed,229
+2027-01-02,type,AI,15
+2027-01-02,genre,Hidden Identity,144
+2027-01-02,genre,Revenge,98
+2027-01-02,genre,Family Drama,61
+2027-01-02,genre,Fantasy,41
+2027-01-02,genre,Romance,24
+2027-01-02,genre,Betrayal,20
+2027-01-02,genre,Family Bond,18
+2027-01-02,genre,Mystery,17
+2027-01-02,genre,Superpower,14
+2027-01-02,genre,Couple Drama,11
+2027-01-02,genre,Sweet Love,10
+2027-01-02,genre,Emotional,9
+2027-01-02,genre,Betrayal in Love,8
+2027-01-02,genre,Action Thriller,8
+2027-01-02,genre,CEO-Millionaire,7
+2027-01-02,genre,Thriller,6
+2027-01-02,genre,Marriage Drama,6
+2027-01-02,genre,Action,5
+2027-01-02,genre,Relationship Drama,5
+2027-01-02,genre,Sports Drama,5
+2027-01-02,genre,Comedy,4
+2027-01-02,genre,Drama,3
+2027-01-02,genre,Comeback,2
+2027-01-02,genre,Redemption,2
+2027-01-02,genre,Ancient Culture,2
+2027-01-02,genre,Revenge Thriller,2
+2027-01-02,genre,Love Story,2
+2027-01-02,genre,Supernatural,2
+2027-01-02,genre,Mother-Son Bonding,2
+2027-01-02,genre,RoadClash,1
+2027-01-02,genre,Urban Life,1
+2027-01-02,genre,Forgotten Love,1
+2027-01-02,genre,Rags to Riches,1
+2027-01-02,genre,Mythology,1
+2027-01-02,genre,Sci Fi,1
+2027-01-02,genre,Nationalism,1
+2027-01-02,genre,Ancient,1
+2027-01-02,genre,all,1
+2027-01-02,genre,WeakToStrong,1
+2027-01-02,genre,Humiliation,1
+2027-01-02,genre,Wedlock Romance,1
+2027-01-02,genre,Marriage Affair,1
+2027-01-02,language,Hindi,278
+2027-01-02,language,Tamil,66
+2027-01-02,language,Telugu,62
+2027-01-02,language,Kannada,46
+2027-01-02,language,Malayalam,40
+2027-01-02,language,English,22
+2027-01-02,language,Indonesian,22
+2027-01-02,language,Arabic,15
